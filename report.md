@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets\Chapter-1\logoUPC.png" alt="Universidad Peruana de Ciencias Aplicadas" width="80">
+  <img src="assets/Chapter-1/logoUPC.png" alt="Universidad Peruana de Ciencias Aplicadas" width="80">
 </p>
 
 <h3 align="center">Universidad Peruana de Ciencias Aplicadas</h3>
@@ -109,6 +109,10 @@
 | v3.0 | 11/11/2026 | Vasquez Llave, Oscar Lizandro | Integración y cierre del AV2: elaboración de Aspect Leaders and Collaborators, del tablero de Trello del Sprint 3 y de las secciones 5.2.3.5 a 5.2.3.8 (ejecución, documentación del API con Swagger UI, despliegue en Aiven y Render y colaboración), y actualización del Registro de Versiones, del Student Outcome, de las Conclusiones y de los Anexos con el avance del Sprint 3. |
 | v3.1 | 12/11/2026 | Diaz Villalba, Diego Alonso | Elaboración de las Evaluaciones según heurísticas (5.3.3), con la escala de severidad y los 10 problemas de usabilidad encontrados en la Web Application. |
 | v3.2 | 12/11/2026 | Vasquez Llave, Oscar Lizandro | Elaboración del Diseño de Entrevistas y del Registro de Entrevistas de validación (5.3.1 y 5.3.2), con las cinco entrevistas realizadas por los integrantes del equipo, y actualización del Registro de Versiones, del Student Outcome, de las Conclusiones y del Anexo C. |
+| v3.3 | 28/11/2026 | Diaz Villalba, Diego Alonso | Correcciones del AV2: reestimación del Sprint Backlog 3 con tareas de 4 a 8 horas vinculadas a sus User Stories (5.2.3.3), nombres de los videos según la nomenclatura del enunciado, integración del video de validación en el Registro de Entrevistas (5.3.2), reubicación del Video About-the-Product en la sección 5.4 y del Video About-the-Team dentro de Conclusiones, renumeración de figuras y tablas, corrección de las rutas de las imágenes y de la ortografía. |
+| v3.4 | 28/11/2026 | Diaz Villalba, Diego Alonso | Elaboración del Sprint 4 (5.2.4.1 a 5.2.4.8): Sprint Planning 4, Aspect Leaders and Collaborators, Sprint Backlog 4, commits de la Web Application y del Landing Page, evidencia de ejecución, endpoints consumidos, despliegue de la versión final y colaboración del equipo. |
+| v3.5 | 28/11/2026 | Diaz Villalba, Diego Alonso | Seguimiento de los problemas de la evaluación heurística en el Sprint 4 (5.3.3) y redacción de Conclusiones y recomendaciones con el contraste de los assumptions y las hipótesis frente a la validación y el roadmap del producto. |
+| v4.0 | 28/11/2026 | Diaz Villalba, Diego Alonso | Integración y cierre del TB2: actualización del Registro de Versiones, del Project Report Collaboration Insights, del Student Outcome, de la tabla de Contenido y de los Anexos. |
 
 ---
 
@@ -116,7 +120,7 @@
 
 # Project Report Collaboration Insights
 
-El informe del AV2 se redactó de forma colaborativa en un repositorio de la organización pública de GitHub del equipo, de modo que cada aporte quede registrado con su autor y su fecha. La organización del proyecto es la siguiente:
+El informe se redactó de forma colaborativa durante las cuatro entregas (AV1, TB1, AV2 y TB2) en un repositorio de la organización pública de GitHub del equipo, de modo que cada aporte quede registrado con su autor y su fecha. La organización del proyecto es la siguiente:
 
 Organización en GitHub: https://github.com/Performily-OpenSource
 
@@ -128,14 +132,16 @@ Repositorio del Web Application: https://github.com/Performily-OpenSource/flowbo
 
 El trabajo se distribuyó por secciones según el reparto declarado en el Registro de Versiones. Cada integrante trabajó su sección en una rama propia y la integró mediante Pull Request, de manera que el historial del repositorio permite verificar qué parte del informe elaboró cada persona y en qué momento del ciclo lo hizo.
 
+Para el TB2, el trabajo sobre el informe se concentró en dos frentes. El primero fue aplicar las correcciones de la retroalimentación del AV2: la estimación de las tareas del Sprint Backlog 3, los nombres y la ubicación de los videos, la numeración de figuras y tablas y las rutas de las imágenes. El segundo fue redactar la sección del Sprint 4 con la información que cada integrante reportó sobre su trabajo, es decir, sus commits y sus tareas, y cerrar las secciones finales del informe, como las Conclusiones, el Student Outcome y los Anexos. La integración de esos cambios estuvo a cargo del team leader, y quedó registrada en el Registro de Versiones desde la v3.3 hasta la v4.0.
+
 
 **Figura 1:** *Analíticos de colaboración del repositorio del informe: vista Contributors.*
-![imagen](assets\Chapter-1\colaboradoresRepositorio.png)
+![imagen](assets/Chapter-1/colaboradoresRepositorio.png)
 
 *Nota.* Captura de la pestaña Insights del repositorio del informe. Elaboración propia.
 
-**Figura 2:** *Commits por integrante en el repositorio del informe: vista Commits.
-![imagen](assets\Chapter-1\commits.png)
+**Figura 2:** *Commits por integrante en el repositorio del informe: vista Commits.*
+![imagen](assets/Chapter-1/commits.png)
 
 *Nota.* Captura de la pestaña Insights del repositorio del informe. Elaboración propia.
 
@@ -145,12 +151,12 @@ El trabajo se distribuyó por secciones según el reparto declarado en el Regist
 
 # Student Outcome
 
-El curso Desarrollo de Aplicaciones Open Source contribuye al logro del Student Outcome 3 del criterio ABET – EAC, que establece la capacidad de comunicarse efectivamente con un rango de audiencias. En esta sección cada integrante del equipo declara las acciones concretas que realizó durante la elaboración del AV1, del TB1 y del AV2 para desarrollar ese resultado, junto con las conclusiones grupales de cada avance.
+El curso Desarrollo de Aplicaciones Open Source contribuye al logro del Student Outcome 3 del criterio ABET – EAC, que establece la capacidad de comunicarse efectivamente con un rango de audiencias. En esta sección cada integrante del equipo declara las acciones concretas que realizó durante la elaboración del AV1, del TB1, del AV2 y del TB2 para desarrollar ese resultado, junto con las conclusiones grupales de cada avance. Las conclusiones del TB2 resumen cómo el trabajo de todo el proyecto sustenta el logro de este Student Outcome.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | ----- | ----- | ----- |
-| Comunica oralmente sus ideas con efectividad a diferentes rangos de audiencia. | **Ávila De La Cruz, Darío Fabián:** **AV1:** condujo tres de las seis entrevistas de investigación con representantes reales de los dos segmentos, adaptando el vocabulario del guion al perfil de cada entrevistado y evitando preguntas dirigidas. Expuso ante el equipo los hallazgos del Needfinding y sustentó la elección de los arquetipos. **TB1:** explicó al equipo cómo funcionan el inicio de sesión, los roles y la restricción de acceso de IAM, y cómo se calculan los registros de asistencia en Attendance, usando términos de recursos humanos cuando la explicación era para quienes no desarrollaban esos módulos. **AV2:** explicó al equipo cómo el API de IAM emite y valida el token JWT y cómo el cierre de sesión revoca el token, y cómo Attendance expone las marcaciones, los reportes y los horarios, adaptando el nivel de detalle a quienes iban a consumir esos endpoints desde el frontend. También condujo una entrevista de validación con una colaboradora del área administrativa y la guio en la creación de una solicitud, la consulta de beneficios y la revisión de su perfil. <br> **Diaz Villalba, Diego Alonso:** **AV1:** presentó al equipo el Big Picture Event Storming y explicó la división del dominio en siete bounded contexts, traduciendo vocabulario técnico de Domain-Driven Design a términos del negocio de recursos humanos. **TB1:** preparó y presentó el Sprint Planning 2, con el resumen del Sprint 1, las oportunidades de mejora y el objetivo del Sprint 2, y explicó al equipo cómo Request consulta a Benefits y a Workspace mediante capas anticorrupción. **AV2:** preparó y presentó el Sprint Planning 3, con el resumen y la retrospectiva del Sprint 2 y el objetivo de construir el RESTful API y conectarlo con la Web Application, y explicó al equipo cómo Request obtiene a los solicitantes y aprobadores de Workspace mediante una capa anticorrupción en el backend. También condujo una entrevista de validación con una persona de Recursos Humanos y recogió sus observaciones sobre las solicitudes y el registro de colaboradores. <br> **Galvez Meza, Salym Pool:** **AV1:** sustentó ante el equipo la propuesta de Ubiquitous Language y los criterios de traducción de los términos del dominio al inglés, y explicó el avance del Sprint 1 en la reunión de Sprint Review. **TB1:** explicó al equipo cómo se calcula el saldo de vacaciones en Benefits y qué datos necesita Request para validar una solicitud de vacaciones. **AV2:** explicó al equipo cómo el API acumula cada mes el saldo de vacaciones y qué endpoints expone Benefits para que la aplicación consulte los saldos y las asignaciones de beneficios. También condujo la primera entrevista de validación, con una persona que probó el rol de Recursos Humanos, y le explicó la navegación del Landing Page y de la Web Application a alguien que la veía por primera vez. <br> **Li Gayoso, Diana Carolina:** **AV1:** expuso la guía de estilo y la arquitectura de información, justificando las decisiones de color, tipografía y etiquetado ante un equipo con distinto nivel de formación en diseño. **TB1:** explicó al equipo el flujo de boletas de pago, desde la carga hasta el control del estado de pago, y el panel de indicadores ambientales de bienestar laboral y cómo se leen sus umbrales. **AV2:** explicó al equipo cómo el API guarda las boletas de pago y cómo Wellbeing siembra el inventario de dispositivos y simula las lecturas ambientales, y qué endpoints consume el panel de bienestar. También condujo una entrevista de validación con una colaboradora del área de marketing, y le pidió crear una solicitud de vacaciones y consultar su saldo. <br> **Vasquez Llave, Oscar Lizandro:** **AV1:** condujo las reuniones de planificación del equipo y presentó el Lean UX Canvas y los segmentos objetivo, ajustando el nivel de detalle según se tratara de una audiencia de diseño o de desarrollo. **TB1:** explicó al equipo la estructura base del frontend, con el layout, el cambio de idioma y la sesión compartida, y cómo el contexto Workspace sirve de base para los demás módulos. **AV2:** explicó al equipo la documentación del API en Swagger UI, con la ruta, el método y los códigos de respuesta de cada endpoint, y los pasos del despliegue del web service en Render y de la base de datos en Aiven con sus variables de entorno. También condujo una entrevista de validación con una asistente de reclutamiento y selección, y la guio en el registro de un colaborador y en la consulta de asistencia. | **AV1:** El equipo comprobó que la comunicación oral efectiva depende de identificar primero el perfil de la audiencia. Las entrevistas mostraron que el vocabulario técnico del proyecto no es comprensible para el personal de Recursos Humanos, y que hay que traducirlo a los términos que esa persona usa en su trabajo diario. Las reuniones internas mostraron lo contrario: dentro del equipo, la precisión técnica evita retrabajo. Queda pendiente para la siguiente entrega la exposición formal ante el docente, que es la audiencia con mayor exigencia de rigor. **TB1:** En el Sprint 2 cada integrante tuvo que explicar su bounded context a compañeros que trabajaban en otros módulos, y eso obligó a hablar sin asumir que el otro conocía el detalle. Se comprobó que las explicaciones funcionaron mejor cuando se partía de lo que el otro módulo necesitaba, como el saldo de vacaciones para las solicitudes o la jerarquía de Workspace para el ruteo, y no de cómo estaba construido el propio. La reunión de Sprint Planning 2 también mostró que revisar con el equipo lo que salió bien y lo que se debía mejorar permitió acordar cambios concretos, como el documento de responsabilidades. Queda pendiente la exposición formal ante el docente y la presentación a usuarios reales para recoger su opinión. **AV2:** En el Sprint 3 la audiencia de las explicaciones fue el propio equipo, que debía consumir los endpoints de otros módulos sin conocer su código. Se comprobó que Swagger UI funcionó como lenguaje común: explicar un endpoint por su ruta, su método, sus parámetros y sus códigos de respuesta permitió que quien integraba el frontend entendiera el contrato sin leer el backend. Las explicaciones del despliegue funcionaron mejor cuando se mostraban los pasos en el orden en que se ejecutaron y se nombraban las variables de entorno, porque cada integrante pudo reproducirlos. Las entrevistas de validación con personas de los dos segmentos mostraron además que conducir una prueba exige guiar sin dar la respuesta: cuando la persona no encontraba una opción, como el botón de nuevo colaborador, hubo que orientarla por su ubicación en el menú y no por el nombre técnico del componente. Queda pendiente la exposición formal ante el docente. |
-| Comunica por escrito sus ideas con efectividad a diferentes rangos de audiencia. | **Ávila De La Cruz, Darío Fabián:** **AV1:** redactó el registro y el análisis de las entrevistas con porcentajes verificables, y documentó los User Personas, el User Task Matrix, los User Journey Maps y los Empathy Maps, además del Impact Mapping. **TB1:** implementó los bounded contexts IAM y Attendance, correspondientes a las historias US01 a US07 y US21 a US25, redactó los textos de la interfaz en inglés y español, y registró sus commits en Conventional Commits y sus 29 tareas del Sprint Backlog 2. **AV2:** implementó en el backend la seguridad con JWT, el inicio y cierre de sesión y la gestión de cuentas de IAM, el bounded context Attendance y su integración con el frontend, y registró sus commits en Conventional Commits y sus 10 tareas del Sprint Backlog 3. <br> **Diaz Villalba, Diego Alonso:** **AV1:** redactó el diseño de entrevistas, las User Stories con criterios de aceptación en estructura Gherkin, el Product Backlog priorizado y toda la documentación de la arquitectura orientada al dominio, incluidos los diagramas C4, de clases y de base de datos. **TB1:** implementó el bounded context Request (US26 a US36), redactó el README del frontend, el documento de User Stories con su matriz de trazabilidad, los diagramas de clases por bounded context, el Sprint Planning 2 y el Sprint Backlog 2 con sus 127 tareas, que también organizó en el tablero de Trello, y registró sus commits y sus 25 tareas. **AV2:** implementó en el backend el bounded context Request (T166 a T174), apuntó Swagger UI y la Web Application desplegada al API real, redactó el Sprint Planning 3 y registró sus commits y sus 11 tareas del Sprint Backlog 3. También elaboró la evaluación según heurísticas (5.3.3). <br> **Galvez Meza, Salym Pool:** **AV1:** redactó el Ubiquitous Language, los User Flow Diagrams con su objetivo de usuario declarado y el Capítulo V completo de implementación, validación y despliegue. **TB1:** implementó el bounded context Benefits (US37 a US42), redactó los textos de la interfaz del módulo y registró sus commits y sus 16 tareas del Sprint Backlog 2. **AV2:** implementó en el backend el bounded context Benefits, con la acumulación mensual de vacaciones y los datos iniciales, conectó el módulo de la Web Application con el API y registró sus commits y sus 8 tareas del Sprint Backlog 3. <br> **Li Gayoso, Diana Carolina:** **AV1**: redactó la guía de estilo general y web y la arquitectura de información completa, sustentando cada decisión con el criterio de accesibilidad WCAG 2.1 correspondiente. **TB1**: implementó los bounded contexts Payroll y Wellbeing (US43 a US51), redactó sus textos de interfaz y mensajes de validación en inglés y español, y registró sus commits en Conventional Commits y sus 22 tareas del Sprint Backlog 2. **AV2:** implementó en el backend los bounded contexts Payroll y Wellbeing, agregó los mensajes de error de Payroll en español, conectó ambos módulos de la Web Application con el API y registró sus commits y sus 12 tareas del Sprint Backlog 3. <br> **Vasquez Llave, Oscar Lizandro:** **AV1:** redactó el Capítulo I completo, el análisis competitivo y las estrategias frente a competidores, el diseño del Landing Page y de los wireframes de la Web Application, y realizó la integración y revisión de coherencia del informe. **TB1:** implementó el bounded context Workspace (US08 a US20) y la base del módulo Shared, redactó los textos de la interfaz en inglés y español, y registró sus commits y sus 35 tareas del Sprint Backlog 2. **AV2:** implementó en el backend el bounded context Workspace y la base del módulo Shared (OpenAPI y Swagger UI, manejador global de excepciones, mensajes e idioma, ensambladores y filtros), documentó los códigos de respuesta por endpoint, creó el Dockerfile, la base de datos en Aiven y el web service en Render, redactó la sección del Sprint 3 y registró sus commits y sus 25 tareas del Sprint Backlog 3. También redactó el diseño y el registro de las entrevistas de validación (5.3.1 y 5.3.2). | **AV1:** El equipo verificó que el informe se dirige a dos audiencias con necesidades distintas. El docente evalúa rigor metodológico y trazabilidad entre capítulos, por lo que exige que cada afirmación tenga respaldo en una fuente citable o en un dato primario del levantamiento propio. El equipo de desarrollo, en cambio, necesita precisión operativa: códigos de pantalla, identificadores de historia y nombres de contexto que no cambien entre secciones. Mantener un solo vocabulario en los cinco capítulos resultó ser la decisión que más redujo ambigüedad. Queda pendiente reforzar la citación en formato APA de las fuentes que todavía no tienen entrada en la bibliografía. **TB1:** En el Sprint 2 el equipo escribió para tres audiencias a la vez. Para el usuario final, los textos de la interfaz en inglés y español. Para el propio equipo, los mensajes de commit en Conventional Commits y las tareas del Sprint Backlog con una descripción concreta, que permiten saber quién hizo qué. Y para el docente, el README, las User Stories con su matriz de trazabilidad y los diagramas de clases, que muestran cómo cada historia llegó al código. Se comprobó que mantener los mismos identificadores de historia, de tarea y de bounded context en todos los documentos facilita revisar el trabajo de cada integrante. Queda pendiente reforzar la citación en formato APA y documentar las pruebas con usuarios reales cuando estén disponibles. **AV2:** En el Sprint 3 el equipo escribió para tres audiencias. Para quien consume el API, la documentación con OpenAPI y Swagger UI, con los códigos de respuesta de cada endpoint y los mensajes de error en español e inglés. Para quien despliega, los pasos con capturas y la tabla de variables de entorno del web service. Y para el docente, el Sprint Backlog 3 con 66 tareas, sus commits por bounded context y la evidencia de ejecución, que permiten ver cómo cada tarea llegó al código y al despliegue. Mantener los mismos identificadores de tarea, de historia y de bounded context entre el backlog, los commits y los endpoints facilitó revisar el aporte de cada integrante. Con la validación se sumó una cuarta audiencia, el usuario final que probó la plataforma, para quien el guion se redactó con palabras de su trabajo diario y no con los términos del proyecto. Queda pendiente reforzar la citación en formato APA. |
+| Comunica oralmente sus ideas con efectividad a diferentes rangos de audiencia. | **Ávila De La Cruz, Darío Fabián:** **AV1:** condujo tres de las seis entrevistas de investigación con representantes reales de los dos segmentos, adaptando el vocabulario del guion al perfil de cada entrevistado y evitando preguntas dirigidas. Expuso ante el equipo los hallazgos del Needfinding y sustentó la elección de los arquetipos. **TB1:** explicó al equipo cómo funcionan el inicio de sesión, los roles y la restricción de acceso de IAM, y cómo se calculan los registros de asistencia en Attendance, usando términos de recursos humanos cuando la explicación era para quienes no desarrollaban esos módulos. **AV2:** explicó al equipo cómo el API de IAM emite y valida el token JWT y cómo el cierre de sesión revoca el token, y cómo Attendance expone las marcaciones, los reportes y los horarios, adaptando el nivel de detalle a quienes iban a consumir esos endpoints desde el frontend. También condujo una entrevista de validación con una colaboradora del área administrativa y la guio en la creación de una solicitud, la consulta de beneficios y la revisión de su perfil. **TB2:** explicó al equipo cómo la nueva vista "Olvidé mi contraseña" orienta al colaborador para pedir una contraseña temporal a Recursos Humanos, y cómo se exportan a CSV los reportes de asistencia, y presenta en la sustentación final la demostración de IAM y Attendance. <br> **Diaz Villalba, Diego Alonso:** **AV1:** presentó al equipo el Big Picture Event Storming y explicó la división del dominio en siete bounded contexts, traduciendo vocabulario técnico de Domain-Driven Design a términos del negocio de recursos humanos. **TB1:** preparó y presentó el Sprint Planning 2, con el resumen del Sprint 1, las oportunidades de mejora y el objetivo del Sprint 2, y explicó al equipo cómo Request consulta a Benefits y a Workspace mediante capas anticorrupción. **AV2:** preparó y presentó el Sprint Planning 3, con el resumen y la retrospectiva del Sprint 2 y el objetivo de construir el RESTful API y conectarlo con la Web Application, y explicó al equipo cómo Request obtiene a los solicitantes y aprobadores de Workspace mediante una capa anticorrupción en el backend. También condujo una entrevista de validación con una persona de Recursos Humanos y recogió sus observaciones sobre las solicitudes y el registro de colaboradores. **TB2:** preparó y presentó el Sprint Planning 4, con el resumen del Sprint 3, los problemas de la evaluación heurística y las observaciones de la rúbrica del AV2, y acordó con el equipo enfocar el último sprint en completar la Web Application. También explicó cómo el nuevo diálogo de detalle muestra el historial de cada solicitud y presenta en la sustentación final la demostración de Request y las correcciones realizadas. <br> **Galvez Meza, Salym Pool:** **AV1:** sustentó ante el equipo la propuesta de Ubiquitous Language y los criterios de traducción de los términos del dominio al inglés, y explicó el avance del Sprint 1 en la reunión de Sprint Review. **TB1:** explicó al equipo cómo se calcula el saldo de vacaciones en Benefits y qué datos necesita Request para validar una solicitud de vacaciones. **AV2:** explicó al equipo cómo el API acumula cada mes el saldo de vacaciones y qué endpoints expone Benefits para que la aplicación consulte los saldos y las asignaciones de beneficios. También condujo la primera entrevista de validación, con una persona que probó el rol de Recursos Humanos, y le explicó la navegación del Landing Page y de la Web Application a alguien que la veía por primera vez. **TB2:** (completar con el aporte de Salym en el TB2). <br> **Li Gayoso, Diana Carolina:** **AV1:** expuso la guía de estilo y la arquitectura de información, justificando las decisiones de color, tipografía y etiquetado ante un equipo con distinto nivel de formación en diseño. **TB1:** explicó al equipo el flujo de boletas de pago, desde la carga hasta el control del estado de pago, y el panel de indicadores ambientales de bienestar laboral y cómo se leen sus umbrales. **AV2:** explicó al equipo cómo el API guarda las boletas de pago y cómo Wellbeing siembra el inventario de dispositivos y simula las lecturas ambientales, y qué endpoints consume el panel de bienestar. También condujo una entrevista de validación con una colaboradora del área de marketing, y le pidió crear una solicitud de vacaciones y consultar su saldo. **TB2:** explicó al equipo cómo funciona la paginación compacta que creó en Shared, para que los demás módulos la reutilicen en sus listados, y presenta en la sustentación final la demostración de Payroll y Wellbeing. <br> **Vasquez Llave, Oscar Lizandro:** **AV1:** condujo las reuniones de planificación del equipo y presentó el Lean UX Canvas y los segmentos objetivo, ajustando el nivel de detalle según se tratara de una audiencia de diseño o de desarrollo. **TB1:** explicó al equipo la estructura base del frontend, con el layout, el cambio de idioma y la sesión compartida, y cómo el contexto Workspace sirve de base para los demás módulos. **AV2:** explicó al equipo la documentación del API en Swagger UI, con la ruta, el método y los códigos de respuesta de cada endpoint, y los pasos del despliegue del web service en Render y de la base de datos en Aiven con sus variables de entorno. También condujo una entrevista de validación con una asistente de reclutamiento y selección, y la guio en el registro de un colaborador y en la consulta de asistencia. **TB2:** explicó al equipo la nueva organización del menú lateral, de la barra superior y del dashboard de Recursos Humanos, y las nuevas secciones del Landing Page, y presenta en la sustentación final la demostración del Landing Page y de Workspace. | **AV1:** El equipo comprobó que la comunicación oral efectiva depende de identificar primero el perfil de la audiencia. Las entrevistas mostraron que el vocabulario técnico del proyecto no es comprensible para el personal de Recursos Humanos, y que hay que traducirlo a los términos que esa persona usa en su trabajo diario. Las reuniones internas mostraron lo contrario: dentro del equipo, la precisión técnica evita retrabajo. Queda pendiente para la siguiente entrega la exposición formal ante el docente, que es la audiencia con mayor exigencia de rigor. **TB1:** En el Sprint 2 cada integrante tuvo que explicar su bounded context a compañeros que trabajaban en otros módulos, y eso obligó a hablar sin asumir que el otro conocía el detalle. Se comprobó que las explicaciones funcionaron mejor cuando se partía de lo que el otro módulo necesitaba, como el saldo de vacaciones para las solicitudes o la jerarquía de Workspace para el ruteo, y no de cómo estaba construido el propio. La reunión de Sprint Planning 2 también mostró que revisar con el equipo lo que salió bien y lo que se debía mejorar permitió acordar cambios concretos, como el documento de responsabilidades. Queda pendiente la exposición formal ante el docente y la presentación a usuarios reales para recoger su opinión. **AV2:** En el Sprint 3 la audiencia de las explicaciones fue el propio equipo, que debía consumir los endpoints de otros módulos sin conocer su código. Se comprobó que Swagger UI funcionó como lenguaje común: explicar un endpoint por su ruta, su método, sus parámetros y sus códigos de respuesta permitió que quien integraba el frontend entendiera el contrato sin leer el backend. Las explicaciones del despliegue funcionaron mejor cuando se mostraban los pasos en el orden en que se ejecutaron y se nombraban las variables de entorno, porque cada integrante pudo reproducirlos. Las entrevistas de validación con personas de los dos segmentos mostraron además que conducir una prueba exige guiar sin dar la respuesta: cuando la persona no encontraba una opción, como el botón de nuevo colaborador, hubo que orientarla por su ubicación en el menú y no por el nombre técnico del componente. Queda pendiente la exposición formal ante el docente. **TB2:** Al cerrar el proyecto, el equipo comprobó que adaptó su comunicación oral a tres audiencias distintas. Con los usuarios de los dos segmentos, en las entrevistas de investigación y de validación, aprendió a preguntar y a guiar con palabras de su trabajo diario. Dentro del equipo, aprendió a explicar cada módulo a partir de lo que necesitaban los demás, primero con los wireframes, luego con los contratos del API y al final con los componentes compartidos. Y ante el docente, en las exposiciones de cada entrega, aprendió a ordenar la presentación según la rúbrica y a sustentar las decisiones con evidencias. Con estas acciones el equipo considera logrado el criterio de comunicarse oralmente con efectividad a diferentes rangos de audiencia. |
+| Comunica por escrito sus ideas con efectividad a diferentes rangos de audiencia. | **Ávila De La Cruz, Darío Fabián:** **AV1:** redactó el registro y el análisis de las entrevistas con porcentajes verificables, y documentó los User Personas, el User Task Matrix, los User Journey Maps y los Empathy Maps, además del Impact Mapping. **TB1:** implementó los bounded contexts IAM y Attendance, correspondientes a las historias US01 a US07 y US21 a US25, redactó los textos de la interfaz en inglés y español, y registró sus commits en Conventional Commits y sus 29 tareas del Sprint Backlog 2. **AV2:** implementó en el backend la seguridad con JWT, el inicio y cierre de sesión y la gestión de cuentas de IAM, el bounded context Attendance y su integración con el frontend, y registró sus commits en Conventional Commits y sus 7 tareas del Sprint Backlog 3. **TB2:** implementó la vista "Olvidé mi contraseña", mostró el correo de la cuenta en el menú de perfil, mejoró el diálogo de justificación de asistencia y agregó la exportación a CSV de los reportes de asistencia, y registró sus commits y sus 4 tareas del Sprint Backlog 4. <br> **Diaz Villalba, Diego Alonso:** **AV1:** redactó el diseño de entrevistas, las User Stories con criterios de aceptación en estructura Gherkin, el Product Backlog priorizado y toda la documentación de la arquitectura orientada al dominio, incluidos los diagramas C4, de clases y de base de datos. **TB1:** implementó el bounded context Request (US26 a US36), redactó el README del frontend, el documento de User Stories con su matriz de trazabilidad, los diagramas de clases por bounded context, el Sprint Planning 2 y el Sprint Backlog 2 con sus 127 tareas, que también organizó en el tablero de Trello, y registró sus commits y sus 25 tareas. **AV2:** implementó en el backend el bounded context Request (T166 a T174), apuntó Swagger UI y la Web Application desplegada al API real, redactó el Sprint Planning 3 y registró sus commits y sus 6 tareas del Sprint Backlog 3. También elaboró la evaluación según heurísticas (5.3.3). **TB2:** implementó el diálogo de detalle de las solicitudes en la bandeja y en el historial del colaborador, aplicó las correcciones del AV2 en el informe, redactó la sección del Sprint 4, las Conclusiones y recomendaciones y el seguimiento de la evaluación heurística, y registró sus commits y sus 3 tareas del Sprint Backlog 4. <br> **Galvez Meza, Salym Pool:** **AV1:** redactó el Ubiquitous Language, los User Flow Diagrams con su objetivo de usuario declarado y el Capítulo V completo de implementación, validación y despliegue. **TB1:** implementó el bounded context Benefits (US37 a US42), redactó los textos de la interfaz del módulo y registró sus commits y sus 16 tareas del Sprint Backlog 2. **AV2:** implementó en el backend el bounded context Benefits, con la acumulación mensual de vacaciones y los datos iniciales, conectó el módulo de la Web Application con el API y registró sus commits y sus 6 tareas del Sprint Backlog 3. **TB2:** (completar con el aporte de Salym en el TB2). <br> **Li Gayoso, Diana Carolina:** **AV1**: redactó la guía de estilo general y web y la arquitectura de información completa, sustentando cada decisión con el criterio de accesibilidad WCAG 2.1 correspondiente. **TB1**: implementó los bounded contexts Payroll y Wellbeing (US43 a US51), redactó sus textos de interfaz y mensajes de validación en inglés y español, y registró sus commits en Conventional Commits y sus 22 tareas del Sprint Backlog 2. **AV2:** implementó en el backend los bounded contexts Payroll y Wellbeing, agregó los mensajes de error de Payroll en español, conectó ambos módulos de la Web Application con el API y registró sus commits y sus 10 tareas del Sprint Backlog 3. **TB2:** creó la paginación compacta compartida y la aplicó en el listado de pagos y en las boletas, permitió abrir el visor de la boleta desde el nombre del colaborador y agregó las etiquetas de paginación en inglés y español, y registró sus commits y sus 3 tareas del Sprint Backlog 4. <br> **Vasquez Llave, Oscar Lizandro:** **AV1:** redactó el Capítulo I completo, el análisis competitivo y las estrategias frente a competidores, el diseño del Landing Page y de los wireframes de la Web Application, y realizó la integración y revisión de coherencia del informe. **TB1:** implementó el bounded context Workspace (US08 a US20) y la base del módulo Shared, redactó los textos de la interfaz en inglés y español, y registró sus commits y sus 35 tareas del Sprint Backlog 2. **AV2:** implementó en el backend el bounded context Workspace y la base del módulo Shared (OpenAPI y Swagger UI, manejador global de excepciones, mensajes e idioma, ensambladores y filtros), documentó los códigos de respuesta por endpoint, creó el Dockerfile, la base de datos en Aiven y el web service en Render, redactó la sección del Sprint 3 y registró sus commits y sus 15 tareas del Sprint Backlog 3. También redactó el diseño y el registro de las entrevistas de validación (5.3.1 y 5.3.2). **TB2:** rediseñó el dashboard de Recursos Humanos, creó el menú lateral compacto, simplificó la barra superior, unificó el diseño de las páginas y presentó el organigrama como árbol. En el Landing Page agregó las secciones del producto, de las entrevistas y del equipo con sus textos en inglés y español, y registró sus commits y sus 9 tareas del Sprint Backlog 4. | **AV1:** El equipo verificó que el informe se dirige a dos audiencias con necesidades distintas. El docente evalúa rigor metodológico y trazabilidad entre capítulos, por lo que exige que cada afirmación tenga respaldo en una fuente citable o en un dato primario del levantamiento propio. El equipo de desarrollo, en cambio, necesita precisión operativa: códigos de pantalla, identificadores de historia y nombres de contexto que no cambien entre secciones. Mantener un solo vocabulario en los cinco capítulos resultó ser la decisión que más redujo ambigüedad. Queda pendiente reforzar la citación en formato APA de las fuentes que todavía no tienen entrada en la bibliografía. **TB1:** En el Sprint 2 el equipo escribió para tres audiencias a la vez. Para el usuario final, los textos de la interfaz en inglés y español. Para el propio equipo, los mensajes de commit en Conventional Commits y las tareas del Sprint Backlog con una descripción concreta, que permiten saber quién hizo qué. Y para el docente, el README, las User Stories con su matriz de trazabilidad y los diagramas de clases, que muestran cómo cada historia llegó al código. Se comprobó que mantener los mismos identificadores de historia, de tarea y de bounded context en todos los documentos facilita revisar el trabajo de cada integrante. Queda pendiente reforzar la citación en formato APA y documentar las pruebas con usuarios reales cuando estén disponibles. **AV2:** En el Sprint 3 el equipo escribió para tres audiencias. Para quien consume el API, la documentación con OpenAPI y Swagger UI, con los códigos de respuesta de cada endpoint y los mensajes de error en español e inglés. Para quien despliega, los pasos con capturas y la tabla de variables de entorno del web service. Y para el docente, el Sprint Backlog 3 con 44 tareas, sus commits por bounded context y la evidencia de ejecución, que permiten ver cómo cada tarea llegó al código y al despliegue. Mantener los mismos identificadores de tarea, de historia y de bounded context entre el backlog, los commits y los endpoints facilitó revisar el aporte de cada integrante. Con la validación se sumó una cuarta audiencia, el usuario final que probó la plataforma, para quien el guion se redactó con palabras de su trabajo diario y no con los términos del proyecto. Queda pendiente reforzar la citación en formato APA. **TB2:** Al cerrar el proyecto, el equipo comprobó que el informe, el código y los productos desplegados comunican el mismo trabajo a audiencias distintas. Para el docente, el informe mantiene la trazabilidad desde las entrevistas hasta los commits, y en esta entrega se corrigió lo que la retroalimentación señaló, como la estimación de las tareas, los nombres de los videos y la numeración de figuras y tablas. Para los usuarios, la aplicación y el Landing Page presentan sus textos en inglés y español, y el Landing Page explica el producto con videos y testimonios. Para quien mantenga el producto, los commits en Conventional Commits y la documentación del API permiten entender cada cambio. Con estas acciones el equipo considera logrado el criterio de comunicarse por escrito con efectividad a diferentes rangos de audiencia. |
 
 <div style="page-break-after: always;"></div>
 
@@ -255,14 +261,23 @@ El curso Desarrollo de Aplicaciones Open Source contribuye al logro del Student 
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+  - [5.4. Video About-the-Product](#54-video-about-the-product)
 - [Conclusiones](#conclusiones)
-- [Video About-the-Product](#video-about-the-product)
-- [Video App Validation](#video-app-validation)
-- [Video About-the-Team](#video-about-the-team)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
   - [Anexo A. Enlace de los servicios desplegados](#anexo-a-enlace-de-los-servicios-desplegados)
@@ -297,23 +312,23 @@ table, tr, td, th { page-break-inside: avoid; }
 
 | Darío Ávila De La Cruz (u202412270): Ingeniería de software |   |
 | --- | --- |
-| ![Foto de Darío Ávila](assets\Chapter-1\equipo-dario-avila.jpg) | Mi nombre es Darío Ávila, soy estudiante universitario de la carrera de Ingeniería de Software, cursando el 6.º ciclo. Cuento con conocimientos en lenguajes de programación C++ y Python, lo que me permite desarrollar soluciones técnicas eficientes y adaptables. Practico la escucha activa para comprender a fondo las necesidades tanto del equipo como de los clientes, asegurando que los objetivos se alineen con las expectativas. Además, busco soluciones innovadoras que integren distintas perspectivas, fomentando la colaboración y la creatividad. Soy flexible ante cambios inesperados en los proyectos, adaptándome rápidamente a nuevas prioridades o requerimientos. |
+| ![Foto de Darío Ávila](assets/Chapter-1/equipo-dario-avila.jpg) | Mi nombre es Darío Ávila, soy estudiante universitario de la carrera de Ingeniería de Software, cursando el 6.º ciclo. Cuento con conocimientos en lenguajes de programación C++ y Python, lo que me permite desarrollar soluciones técnicas eficientes y adaptables. Practico la escucha activa para comprender a fondo las necesidades tanto del equipo como de los clientes, asegurando que los objetivos se alineen con las expectativas. Además, busco soluciones innovadoras que integren distintas perspectivas, fomentando la colaboración y la creatividad. Soy flexible ante cambios inesperados en los proyectos, adaptándome rápidamente a nuevas prioridades o requerimientos. |
 
 | Diego Alonso Diaz Villalba (u202412663): Ingeniería de software |   |
 | --- | --- |
-| ![Foto de Diego Diaz](assets\Chapter-1\equipo-diego-diaz.png) | Cuento con formación en Psicología y actualmente curso la carrera de Ingeniería de Software, lo que me permite integrar habilidades humanas con conocimientos técnicos. Tengo experiencia en la conducción de entrevistas, la identificación de necesidades mediante observación y escucha activa, así como en la toma de decisiones fundamentadas. Me interesa especialmente el diseño de software, con énfasis en el análisis de requerimientos, la experiencia de usuario (UX), la interfaz de usuario (UI) y la usabilidad de las aplicaciones. Me motiva crear soluciones tecnológicas que no solo sean funcionales, sino también intuitivas y accesibles para los usuarios. |
+| ![Foto de Diego Diaz](assets/Chapter-1/equipo-diego-diaz.png) | Cuento con formación en Psicología y actualmente curso la carrera de Ingeniería de Software, lo que me permite integrar habilidades humanas con conocimientos técnicos. Tengo experiencia en la conducción de entrevistas, la identificación de necesidades mediante observación y escucha activa, así como en la toma de decisiones fundamentadas. Me interesa especialmente el diseño de software, con énfasis en el análisis de requerimientos, la experiencia de usuario (UX), la interfaz de usuario (UI) y la usabilidad de las aplicaciones. Me motiva crear soluciones tecnológicas que no solo sean funcionales, sino también intuitivas y accesibles para los usuarios. |
 
 | Salym Pool Galvez Meza (u202419655): Ingeniería de Software |   |
 | --- | --- |
-| ![Foto de Salym Galvez](assets\Chapter-1\equipo-salym-galvez.png) | Soy Salym Galvez, una persona con sólidas habilidades blandas como el pensamiento crítico y la escucha activa, lo que me permite analizar situaciones para encontrar soluciones efectivas y potenciar el trabajo en equipo. Me adapto con facilidad a distintos entornos, soy proactivo, responsable y orientado a resultados. En el aspecto técnico, cuento con conocimientos en C++ enfocados en la optimización de recursos, así como en el levantamiento de bases de datos y el desarrollo de sitios web utilizando JavaScript, HTML y CSS. Busco siempre aprender cosas nuevas para crecer profesionalmente y aportar valor práctico y técnico en cada proyecto en el que participo. |
+| ![Foto de Salym Galvez](assets/Chapter-1/equipo-salym-galvez.png) | Soy Salym Galvez, una persona con sólidas habilidades blandas como el pensamiento crítico y la escucha activa, lo que me permite analizar situaciones para encontrar soluciones efectivas y potenciar el trabajo en equipo. Me adapto con facilidad a distintos entornos, soy proactivo, responsable y orientado a resultados. En el aspecto técnico, cuento con conocimientos en C++ enfocados en la optimización de recursos, así como en el levantamiento de bases de datos y el desarrollo de sitios web utilizando JavaScript, HTML y CSS. Busco siempre aprender cosas nuevas para crecer profesionalmente y aportar valor práctico y técnico en cada proyecto en el que participo. |
 
 | Diana Carolina Li Gayoso (u202415749): Ingeniería de Software |   |
 | --- | --- |
-| ![Foto de Diana Li](assets\Chapter-1\equipo-diana-li.jpg) | Soy Diana Li Gayoso, tengo 19 años, estudio Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Cuento con conocimientos en arquitectura de software y desarrollo backend, así como en SQL y C++. Me considero una persona responsable, disciplinada y perseverante, con capacidad para afrontar retos y adaptarme a diferentes situaciones. Me caracterizo por mi compromiso, resiliencia y puntualidad, además de mi constante interés por seguir aprendiendo y mejorar mis habilidades. |
+| ![Foto de Diana Li](assets/Chapter-1/equipo-diana-li.jpg) | Soy Diana Li Gayoso, tengo 19 años, estudio Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Cuento con conocimientos en arquitectura de software y desarrollo backend, así como en SQL y C++. Me considero una persona responsable, disciplinada y perseverante, con capacidad para afrontar retos y adaptarme a diferentes situaciones. Me caracterizo por mi compromiso, resiliencia y puntualidad, además de mi constante interés por seguir aprendiendo y mejorar mis habilidades. |
 
 | Oscar Lizandro Vasquez Llave (u202410478): Ingeniería de Software |   |
 | --- | --- |
-| ![Foto de Oscar Vasquez](assets\Chapter-1\equipo-oscar-vasquez.png) | Soy estudiante de Ingeniería de Software con formación en desarrollo de aplicaciones y gestión de proyectos tecnológicos. Cuento con conocimientos en C++, HTML, CSS, JavaScript, diseño de interfaces de usuario con Figma y uso de herramientas de control de versiones como Git. Me destaco por mi compromiso para aprender nuevas tecnologías, además de mis habilidades para trabajar en equipo y adaptarme a diferentes entornos. Tengo capacidad para analizar y resolver problemas técnicos de forma eficiente. Poseo iniciativa para proponer mejoras, disposición para colaborar en proyectos multidisciplinarios y motivación por adquirir nuevos conocimientos que fortalezcan mi desarrollo profesional. |
+| ![Foto de Oscar Vasquez](assets/Chapter-1/equipo-oscar-vasquez.png) | Soy estudiante de Ingeniería de Software con formación en desarrollo de aplicaciones y gestión de proyectos tecnológicos. Cuento con conocimientos en C++, HTML, CSS, JavaScript, diseño de interfaces de usuario con Figma y uso de herramientas de control de versiones como Git. Me destaco por mi compromiso para aprender nuevas tecnologías, además de mis habilidades para trabajar en equipo y adaptarme a diferentes entornos. Tengo capacidad para analizar y resolver problemas técnicos de forma eficiente. Poseo iniciativa para proponer mejoras, disposición para colaborar en proyectos multidisciplinarios y motivación por adquirir nuevos conocimientos que fortalezcan mi desarrollo profesional. |
 
 ## 1.2. Solution Profile
 
@@ -687,7 +702,7 @@ Esta división en dos segmentos se corresponde con la arquitectura de la soluci�
 | Competitive Analysis Landscape |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- |
 | ¿Por qué llevar a cabo este análisis? | Se está llevando a cabo este Competitive Analysis Landscape para entender el mercado al que nos enfrentaremos como también para definir una estrategia para diferenciarnos de la competencia. |   |   |   |   |
-| Nombres de los competidores |   | ![Flowboard](assets\Chapter-2\competidor-flowboard.png) Flowboard | ![Buk](assets\Chapter-2\competidor-buk.png) Buk | ![Factorial](assets\Chapter-2\competidor-flowboard.png) Factorial | ![Rex+](assets\Chapter-2\competidor-rex.png) Rex+ |
+| Nombres de los competidores |   | ![Flowboard](assets/Chapter-2/competidor-flowboard.png) Flowboard | ![Buk](assets/Chapter-2/competidor-buk.png) Buk | ![Factorial](assets/Chapter-2/competidor-flowboard.png) Factorial | ![Rex+](assets/Chapter-2/competidor-rex.png) Rex+ |
 | Perfil | Overview | Solución tecnológica centralizada, diseñada para organizaciones que migran de procesos manuales a un entorno digital. La plataforma consolida en un único registro la ficha del colaborador, la estructura organizacional, el control de asistencia, la remuneración asignada, los beneficios y las solicitudes de licencia y vacaciones, y expone esa información directamente al trabajador mediante un módulo de autogestión. Coexiste con el sistema contable o de planilla que la organización ya utiliza, sin exigir su reemplazo. | Software de gestión de personas diseñado para centralizar todas las necesidades de los colaboradores en una sola plataforma. Automatiza desde el cálculo y pago de planillas hasta el desarrollo profesional, encuestas de clima y selección de personal. Su objetivo es la creación de lugares de trabajo más felices mediante la reducción de la carga administrativa. | Plataforma orientada a la automatización de procesos de recursos humanos para pequeñas y medianas empresas. Su enfoque principal es la eliminación de hojas de cálculo a través de herramientas digitales para el control de asistencia, gestión de ausencias, firma electrónica de documentos y un portal de autogestión que facilita la comunicación directa entre la empresa y el empleado. | Sistema de gestión de recursos humanos especializado en la automatización de remuneraciones y el cumplimiento de las normativas laborales locales. Ofrece una solución robusta para el procesamiento masivo de planillas, gestión de contratos y administración de expedientes digitales. Esto permite que las organizaciones optimicen sus ciclos de pago y reduzcan la tasa de errores manuales en los registros del personal. |
 | Perfil | Ventaja competitiva ¿Qué valor ofrece a los clientes? | Una fuente única de verdad sobre el vínculo laboral, con la ficha del colaborador, la jerarquía, la asistencia, los beneficios y las solicitudes en un solo registro, lo que elimina los archivos paralelos. Autogestión real para el colaborador, que consulta su remuneración, sus beneficios y su saldo de vacaciones sin intermediación del área de Recursos Humanos. Aprobaciones ruteadas según la estructura organizacional declarada en el sistema, con estado visible y trazable para quien solicita. Operación íntegramente vía navegador, sin reemplazar el sistema contable existente. | Ofrece una solución que abarca todo el ciclo de vida del colaborador. Proporciona herramientas integrales como encuestas de clima y evaluaciones de desempeño. Centraliza múltiples países en una sola plataforma, ideal para empresas con presencia en distintos puntos de la región | Ofrece una interfaz diseñada específicamente para facilitar la adopción tecnológica en pequeñas y medianas empresas. Incluye un sistema de firma electrónica legalmente vinculante que agiliza la gestión de contratos y documentos. Permite una administración de ausencias y turnos que facilita la planificación de equipos en tiempo real. | Ofrece un motor de cálculo de remuneraciones especializado en las normativas laborales y tributarias locales. Proporciona una infraestructura sólida para el procesamiento masivo de datos de nómina en empresas con estructuras complejas. Garantiza un alto nivel de seguridad en la administración de expedientes digitales y el resguardo de la información histórica del personal. |
 | Perfil de Marketing | Mercado objetivo | Organizaciones en proceso de expansión y analistas de recursos humanos que enfrentan una saturación administrativa por el uso de métodos manuales, los cuales buscan migrar hacia una plataforma centralizada que facilite la autogestión de sus colaboradores | Grandes corporaciones y empresas multinacionales con presencia en Latinoamérica que buscan una solución de gestión humana de alto nivel. | Pequeñas y medianas empresas (pymes) modernas que desean la digitalización de sus departamentos de recursos humanos. | Empresas consolidadas con nóminas complejas y un alto volumen de transacciones que requieren un motor de cálculo robusto. |
@@ -862,7 +877,7 @@ Timing donde inicia la entrevista: 00:00
 Duración completa de la entrevista: 4 minutos 54 segundos 
 
 **Figura 3:** *Captura de entrevista al segmento de Recursos Humanos, entrevista 1*
-![Entrevista](assets\Chapter-2\entrevista-rrhh1.png)
+![Entrevista](assets/Chapter-2/entrevista-rrhh1.png)
 *Nota.* Elaboración propia.
 
 **Resumen de la entrevista:**
@@ -886,7 +901,7 @@ Timing donde inicia la entrevista: 04:54
 Duración completa de la entrevista: 4 minutos 49 segundos
 
 **Figura 4:** *Captura de entrevista al segmento de Recursos Humanos, entrevista 2*
-![Entrevista](assets\Chapter-2\entrevista-rrhh2.png)
+![Entrevista](assets/Chapter-2/entrevista-rrhh2.png)
 *Nota.* Elaboración propia.
 
 **Resumen de la entrevista:**
@@ -910,7 +925,7 @@ Timing donde inicia la entrevista: 09:43
 Duración completa de la entrevista: 4 minutos 41 segundos
 
 **Figura 5:** *Captura de entrevista al segmento de Recursos Humanos, entrevista 3*
-![Entrevista](assets\Chapter-2\entrevista-rrhh3.png)
+![Entrevista](assets/Chapter-2/entrevista-rrhh3.png)
 *Nota.* Elaboración propia.
 
 **Resumen de la entrevista:**
@@ -937,7 +952,7 @@ Timing donde inicia la entrevista: 14:24
 Duración completa de la entrevista: 5 minutos 43 segundos
 
 **Figura 6:** *Captura de entrevista al segmento de colaboradores, entrevista 1*
-![Entrevista](assets\Chapter-2\entrevista-colaborador1.png)
+![Entrevista](assets/Chapter-2/entrevista-colaborador1.png)
 *Nota.* Elaboración propia.
 
 **Resumen de la entrevista:**
@@ -961,7 +976,7 @@ Timing donde inicia la entrevista: 20:07
 Duración completa de la entrevista: 5 minutos 2 segundos
 
 **Figura 7:** *Captura de entrevista al segmento de colaboradores, entrevista 2*
-![Entrevista](assets\Chapter-2\entrevista-colaborador2.png)
+![Entrevista](assets/Chapter-2/entrevista-colaborador2.png)
 *Nota.* Elaboración propia.
 
 **Resumen de la entrevista:**
@@ -983,7 +998,7 @@ Timing donde inicia la entrevista: 25:09
 Duración completa de la entrevista: 4 minutos 44 segundos
 
 **Figura 8:** *Captura de entrevista al segmento de colaboradores, entrevista 3*
-![Entrevista](assets\Chapter-2\entrevista-colaborador3.png)
+![Entrevista](assets/Chapter-2/entrevista-colaborador3.png)
 *Nota.* Elaboración propia.
 
 **Resumen de la entrevista:**
@@ -1061,13 +1076,13 @@ Para la construcción de los perfiles se priorizaron los hallazgos con mayor rec
 **Segmento 1: Personal de Recursos Humanos:**
 
 **Figura 9:** *User persona del segmento de personal de Recursos Humanos*
-![UserPersona](assets\Chapter-2\user-person-rrhh.png)
+![UserPersona](assets/Chapter-2/user-person-rrhh.png)
 *Nota.* Elaboración propia.
 
 **Segmento 2: Colaboradores generales:**
 
 **Figura 10:** *User persona del segmento de colaboradores generales*
-![UserPersona](assets\Chapter-2\user-person-colaborador.png)
+![UserPersona](assets/Chapter-2/user-person-colaborador.png)
 *Nota.* Elaboración propia.
 
 ### 2.3.2. User Task Matrix
@@ -1103,13 +1118,13 @@ En esta sección se presentan los User Journey Maps correspondientes a los segme
 User Person: Carlos (Personal de Recursos Humanos)
 
 **Figura 11:** *User Journey Map del segmento de personal de Recursos Humanos*
-![journeymap](assets\Chapter-2\journey-map-rrhh.png)
+![journeymap](assets/Chapter-2/journey-map-rrhh.png)
 *Nota.* Elaboración propia.
 
 User Person: Maria (Colaboradores generales)
 
 **Figura 12:** *User Journey Map del segmento de colaboradores generales*
-![journeymap](assets\Chapter-2\journey-map-colaborador.png)
+![journeymap](assets/Chapter-2/journey-map-colaborador.png)
 *Nota.* Elaboración propia.
 
 ### 2.3.4. Empathy Mapping
@@ -1117,13 +1132,13 @@ User Person: Maria (Colaboradores generales)
 Empathy Mapping: Carlos (Personal de Recursos Humanos)
 
 **Figura 13:** *Empathy Map del segmento de personal de Recursos Humanos*
-![empathymap](assets\Chapter-2\empathy-map-rrhh.png)
+![empathymap](assets/Chapter-2/empathy-map-rrhh.png)
 *Nota.* Elaboración propia.
 
 Empathy Mapping: Maria (Colaboradores generales)
 
 **Figura 14:** *Empathy Map del segmento de colaboradores generales*
-![empathymap](assets\Chapter-2\empathy-map-colaborador.png)
+![empathymap](assets/Chapter-2/empathy-map-colaborador.png)
 *Nota.* Elaboración propia.
 
 
@@ -1148,23 +1163,23 @@ El resultado de esa agrupación es la división del dominio en siete bounded con
 A continuación se presenta el tablero resultante.
 
 **Figura 15:** *Vista general del tablero de Big Picture Event Storming*
-![Big Picture Event Storming, vista general del tablero](assets\Chapter-2\event-storming-01.png)
+![Big Picture Event Storming, vista general del tablero](assets/Chapter-2/event-storming-01.png)
 *Nota.* Elaboración propia.
 
 **Figura 16:** *Eventos de dominio ordenados en la línea de tiempo, con los pivotal events marcados*
-![Big Picture Event Storming, eventos de dominio ordenados en la línea de tiempo](assets\Chapter-2\event-storming-02.png)
+![Big Picture Event Storming, eventos de dominio ordenados en la línea de tiempo](assets/Chapter-2/event-storming-02.png)
 *Nota.* Elaboración propia.
 **Figura 17:** *Comandos que producen cada evento y actores que los ejecutan*
-![Big Picture Event Storming, comandos y actores](assets\Chapter-2\event-storming-03.png)
+![Big Picture Event Storming, comandos y actores](assets/Chapter-2/event-storming-03.png)
 
 *Nota.* Elaboración propia.
 
 **Figura 18:** *Políticas, modelos de lectura y sistemas externos*
-![Big Picture Event Storming, políticas y modelos de lectura](assets\Chapter-2\event-storming-04.png)
+![Big Picture Event Storming, políticas y modelos de lectura](assets/Chapter-2/event-storming-04.png)
 *Nota.* Elaboración propia.
 
 **Figura 19:** *Agregados y fronteras de los siete bounded contexts*
-![Big Picture Event Storming, agregados y bounded contexts](assets\Chapter-2\event-storming-05.png)
+![Big Picture Event Storming, agregados y bounded contexts](assets/Chapter-2/event-storming-05.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Miro: https://miro.com/app/board/uXjVHoF1UYQ=/?share_link_id=314492633919
@@ -1307,7 +1322,7 @@ En esta sección se presentan las user stories que definen lo que Flowboard debe
 ## 3.2. Impact Mapping
 
 **Figura 20:** *Impact Mapping del proyecto Flowboard*
-![impactmap](assets\Chapter-3\Impact-map.png)
+![impactmap](assets/Chapter-3/Impact-map.png)
 *Nota.* Elaboración propia.
 
 [<u>https://drive.google.com/file/d/1h08zEKklqnNqMzO0p9CkQ8eHK_XB_sHA/view?usp=sharing</u>](https://drive.google.com/file/d/1h08zEKklqnNqMzO0p9CkQ8eHK_XB_sHA/view?usp=sharing) 
@@ -1316,9 +1331,7 @@ En esta sección se presentan las user stories que definen lo que Flowboard debe
 
 En esta sección se presenta la lista priorizada de todo el trabajo necesario para construir la solución. Para ordenar los ítems tomamos en cuenta el valor que aportan al usuario y las dependencias entre ellos. Por ejemplo, primero van las historias relacionadas al registro de colaboradores y el orden de la organización, porque casi todos los demás procesos dependen de ellos, también consideramos a las historias relacionadas al landing page ya que nos permite hacer conocer a nuestro público los beneficios de nuestra solución. A cada user story le asignamos Story Points según la serie de Fibonacci para estimar su complejidad y así poder planificar los sprints. El backlog se gestiona en Trello y se irá actualizando durante el proyecto.
 
-**Tabla 8.**
-
-*Product Backlog priorizado*
+**Tabla 8:** *Product Backlog priorizado*
 
 | # Orden | User Story Id | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8) |
 | --- | --- | --- | --- | --- |
@@ -1389,7 +1402,7 @@ En esta sección se presenta la lista priorizada de todo el trabajo necesario pa
 *Nota.* Elaboración propia.
 
 **Figura 21:** *Tablero de Trello*
-![Product Backlog en Trello](assets\Chapter-3\trello-product-backlog.png)
+![Product Backlog en Trello](assets/Chapter-3/trello-product-backlog.png)
 *Nota.* Elaboración propia.
 
 Enlace: https://trello.com/b/KZiuVfYX/flowboard-product-backlog
@@ -1443,7 +1456,7 @@ La plataforma Flowboard presenta paneles de administración y reportes de gesti�
 
 
 **Figura 22:** *Tipografía y jerarquía visual de Flowboard*
-![Tipografía y jerarquía visual de Flowboard](assets\Chapter-4\tipografia-jerarquia.png)
+![Tipografía y jerarquía visual de Flowboard](assets/Chapter-4/tipografia-jerarquia.png)
 *Nota.* Elaboración propia, selección de variantes de la fuente Inter para títulos, cuerpos de texto y tablas administrativas que garantizan legibilidad en pantallas digitales. Elaboración propia*
 
 **Colors:**
@@ -1476,7 +1489,7 @@ Nuestra paleta cromática está enfocada en la eficiencia corporativa y la gesti
 
 
 **Figura 23:** *Paleta de colores de Flowboard*
-![Paleta de colores de Flowboard](assets\Chapter-4\colores.png)
+![Paleta de colores de Flowboard](assets/Chapter-4/colores.png)
 *Nota.* Elaboración propia.
 
 >
@@ -1560,7 +1573,7 @@ La interactividad para las tareas operativas y de navegación dentro de la inter
 Todos los botones incorporan un border-radius de 20px, lo que aporta una apariencia moderna y amigable. El padding interno vertical se establece en proporciones de 10px, 20px y 30px, mientras que los espacios externos son de 16px, 25px y 50px, asegurando una adecuada separación y distribución dentro de la composición visual.
 
 **Figura 24:** *Especificación de botones*
-![Especificación de botones](assets\Chapter-4\botones.png)
+![Especificación de botones](assets/Chapter-4/botones.png)
 *Nota.* Elaboración propia, jerarquía de botones por variante (Regular, Hover, Outlined, Text Buttons), estados de interacción y especificaciones de bordes y espaciados. Elaboración propia.
 
 **Input**
@@ -1578,7 +1591,7 @@ La entrada de datos precisa dentro de la plataforma es soportada desde el compon
   - **Botón de Campo de Entrada:** Para acciones asociadas de forma directa a la entrada de texto, se utiliza un relleno sólido en color primario (#39608F) y texto en color blanco (#FFFFFF).
 
 **Figura 25:** *Especificación de campos de entrada*
-![Especificación de campos de entrada](assets\Chapter-4\campos-entrada.png)
+![Especificación de campos de entrada](assets/Chapter-4/campos-entrada.png)
 *Nota.* Elaboración propia.
 
 *Nota. Definición de variantes (Regular Input Field), estados del sistema (Focused Input, Error Input) y especificaciones visuales de bordes y mensajes de validación. Elaboración propia.*
@@ -1682,7 +1695,7 @@ El contenido de la plataforma se clasifica bajo cuatro esquemas complementarios 
 
 
 **Figura 26:** *Diagrama de sistemas de organización*
-![Diagrama de sistemas de organización](assets\Chapter-4\diagrama-sistema-organizacion.jpg)
+![Diagrama de sistemas de organización](assets/Chapter-4/diagrama-sistema-organizacion.jpg)
 *Nota.* Elaboración propia.
 
 
@@ -1832,7 +1845,7 @@ La estructura responde a la decisión de producto de atender a dos segmentos en 
 Los wireframes del Landing Page se organizan en ocho pantallas, codificadas de LP-01 a LP-08, que recorren la sección principal, la propuesta de valor por segmento, el bloque de funcionalidades, el bloque de confianza y seguridad, las preguntas frecuentes, el formulario de contacto, el pie de página y la versión móvil de la página completa.
 
 **Figura 27:** *Wireframes del Landing Page, pantallas LP-01 a LP-08*
-![Landing Page Wireframes](assets\Chapter-4\landing-wireframe.png)
+![Landing Page Wireframes](assets/Chapter-4/landing-wireframe.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Figma: https://www.figma.com/design/KJsdWA2t4Ua97beOmCOeFE/Flowboard---Wireframes-Web-Application?node-id=96-2&t=N05vJZU3xiScKWNa-1
@@ -1842,7 +1855,7 @@ Elaborado en Figma: https://www.figma.com/design/KJsdWA2t4Ua97beOmCOeFE/Flowboar
 Los mock-ups aplican sobre esos wireframes la paleta azul pizarra, la tipografía Inter y los componentes de Angular Material definidos en la sección 4.1. Se codifican de MK-01 a MK-08 y mantienen la correspondencia uno a uno con los wireframes, de modo que cualquier cambio de estructura se puede rastrear entre ambas versiones.
 
 **Figura 28:** *Mock-ups del Landing Page, pantallas MK-01 a MK-08*
-![Landing Page Mockups](assets\Chapter-4\landing-mockups.png)
+![Landing Page Mockups](assets/Chapter-4/landing-mockups.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Figma: https://www.figma.com/design/enPdopE6jbleKgX3BrgiiP/Flowboard---Mockups?node-id=0-1&t=QcPEPa0dk6D6QFZ6-1
@@ -1858,263 +1871,263 @@ Todas las pantallas se codifican con el prefijo WA y una numeración correlativa
 Se elaboraron 64 wireframes que cubren los siete bounded contexts del producto y las dos experiencias de la aplicación, administración para Recursos Humanos y autogestión para el colaborador. El conjunto incluye no solo los caminos felices, sino también los estados vacíos, los formularios con errores de validación, los bloqueos por regla de negocio y los mensajes del sistema.
 
 **Figura 29:** *Wireframe de la aplicación web, pantalla 1*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe1.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe1.png)
 *Nota.* Elaboración propia.
 
 **Figura 30:** *Wireframe de la aplicación web, pantalla 2*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe2.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe2.png)
 *Nota.* Elaboración propia.
 
 **Figura 31:** *Wireframe de la aplicación web, pantalla 3*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe3.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe3.png)
 *Nota.* Elaboración propia.
 
 **Figura 32:** *Wireframe de la aplicación web, pantalla 4*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe4.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe4.png)
 *Nota.* Elaboración propia.
 
 **Figura 33:** *Wireframe de la aplicación web, pantalla 5*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe5.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe5.png)
 *Nota.* Elaboración propia.
 
 **Figura 34:** *Wireframe de la aplicación web, pantalla 6*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe6.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe6.png)
 *Nota.* Elaboración propia.
 
 **Figura 35:** *Wireframe de la aplicación web, pantalla 7*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe7.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe7.png)
 *Nota.* Elaboración propia.
 
 **Figura 36:** *Wireframe de la aplicación web, pantalla 8*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe8.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe8.png)
 *Nota.* Elaboración propia.
 
 **Figura 37:** *Wireframe de la aplicación web, pantalla 9*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe9.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe9.png)
 *Nota.* Elaboración propia.
 
 **Figura 38:** *Wireframe de la aplicación web, pantalla 10*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe10.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe10.png)
 *Nota.* Elaboración propia.
 
 **Figura 39:** *Wireframe de la aplicación web, pantalla 11*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe11.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe11.png)
 *Nota.* Elaboración propia.
 
 **Figura 40:** *Wireframe de la aplicación web, pantalla 12*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe12.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe12.png)
 *Nota.* Elaboración propia.
 
 **Figura 41:** *Wireframe de la aplicación web, pantalla 13*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe13.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe13.png)
 *Nota.* Elaboración propia.
 
 **Figura 42:** *Wireframe de la aplicación web, pantalla 14*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe14.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe14.png)
 *Nota.* Elaboración propia.
 
 **Figura 43:** *Wireframe de la aplicación web, pantalla 15*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe15.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe15.png)
 *Nota.* Elaboración propia.
 
 **Figura 44:** *Wireframe de la aplicación web, pantalla 16*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe16.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe16.png)
 *Nota.* Elaboración propia.
 
 **Figura 45:** *Wireframe de la aplicación web, pantalla 17*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe17.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe17.png)
 *Nota.* Elaboración propia.
 
 **Figura 46:** *Wireframe de la aplicación web, pantalla 18*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe18.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe18.png)
 *Nota.* Elaboración propia.
 
 **Figura 47:** *Wireframe de la aplicación web, pantalla 19*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe19.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe19.png)
 *Nota.* Elaboración propia.
 
 **Figura 48:** *Wireframe de la aplicación web, pantalla 20*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe20.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe20.png)
 *Nota.* Elaboración propia.
 
 **Figura 49:** *Wireframe de la aplicación web, pantalla 21*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe21.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe21.png)
 *Nota.* Elaboración propia.
 
 **Figura 50:** *Wireframe de la aplicación web, pantalla 22*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe22.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe22.png)
 *Nota.* Elaboración propia.
 
 **Figura 51:** *Wireframe de la aplicación web, pantalla 23*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe23.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe23.png)
 *Nota.* Elaboración propia.
 
 **Figura 52:** *Wireframe de la aplicación web, pantalla 24*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe24.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe24.png)
 *Nota.* Elaboración propia.
 
 **Figura 53:** *Wireframe de la aplicación web, pantalla 25*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe25.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe25.png)
 *Nota.* Elaboración propia.
 
 **Figura 54:** *Wireframe de la aplicación web, pantalla 26*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe26.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe26.png)
 *Nota.* Elaboración propia.
 
 **Figura 55:** *Wireframe de la aplicación web, pantalla 27*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe27.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe27.png)
 *Nota.* Elaboración propia.
 
 **Figura 56:** *Wireframe de la aplicación web, pantalla 28*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe28.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe28.png)
 *Nota.* Elaboración propia.
 
 **Figura 57:** *Wireframe de la aplicación web, pantalla 29*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe29.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe29.png)
 *Nota.* Elaboración propia.
 
 **Figura 58:** *Wireframe de la aplicación web, pantalla 30*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe30.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe30.png)
 *Nota.* Elaboración propia.
 
 **Figura 59:** *Wireframe de la aplicación web, pantalla 31*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe31.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe31.png)
 *Nota.* Elaboración propia.
 
 **Figura 60:** *Wireframe de la aplicación web, pantalla 32*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe32.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe32.png)
 *Nota.* Elaboración propia.
 
 **Figura 61:** *Wireframe de la aplicación web, pantalla 33*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe33.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe33.png)
 *Nota.* Elaboración propia.
 
 **Figura 62:** *Wireframe de la aplicación web, pantalla 34*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe34.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe34.png)
 *Nota.* Elaboración propia.
 
 **Figura 63:** *Wireframe de la aplicación web, pantalla 35*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe35.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe35.png)
 *Nota.* Elaboración propia.
 
 **Figura 64:** *Wireframe de la aplicación web, pantalla 36*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe36.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe36.png)
 *Nota.* Elaboración propia.
 
 **Figura 65:** *Wireframe de la aplicación web, pantalla 37*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe37.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe37.png)
 *Nota.* Elaboración propia.
 
 **Figura 66:** *Wireframe de la aplicación web, pantalla 38*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe38.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe38.png)
 *Nota.* Elaboración propia.
 
 **Figura 67:** *Wireframe de la aplicación web, pantalla 39*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe39.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe39.png)
 *Nota.* Elaboración propia.
 
 **Figura 68:** *Wireframe de la aplicación web, pantalla 40*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe40.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe40.png)
 *Nota.* Elaboración propia.
 
 **Figura 69:** *Wireframe de la aplicación web, pantalla 41*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe41.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe41.png)
 *Nota.* Elaboración propia.
 
 **Figura 70:** *Wireframe de la aplicación web, pantalla 42*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe42.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe42.png)
 *Nota.* Elaboración propia.
 
 **Figura 71:** *Wireframe de la aplicación web, pantalla 43*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe43.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe43.png)
 *Nota.* Elaboración propia.
 
 **Figura 72:** *Wireframe de la aplicación web, pantalla 44*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe44.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe44.png)
 *Nota.* Elaboración propia.
 
 **Figura 73:** *Wireframe de la aplicación web, pantalla 45*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe45.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe45.png)
 *Nota.* Elaboración propia.
 
 **Figura 74:** *Wireframe de la aplicación web, pantalla 46*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe46.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe46.png)
 *Nota.* Elaboración propia.
 
 **Figura 75:** *Wireframe de la aplicación web, pantalla 47*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe47.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe47.png)
 *Nota.* Elaboración propia.
 
 **Figura 76:** *Wireframe de la aplicación web, pantalla 48*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe48.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe48.png)
 *Nota.* Elaboración propia.
 
 **Figura 77:** *Wireframe de la aplicación web, pantalla 49*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe49.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe49.png)
 *Nota.* Elaboración propia.
 
 **Figura 78:** *Wireframe de la aplicación web, pantalla 50*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe50.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe50.png)
 *Nota.* Elaboración propia.
 
 **Figura 79:** *Wireframe de la aplicación web, pantalla 51*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe51.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe51.png)
 *Nota.* Elaboración propia.
 
 **Figura 80:** *Wireframe de la aplicación web, pantalla 52*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe52.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe52.png)
 *Nota.* Elaboración propia.
 
 **Figura 81:** *Wireframe de la aplicación web, pantalla 53*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe53.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe53.png)
 *Nota.* Elaboración propia.
 
 **Figura 82:** *Wireframe de la aplicación web, pantalla 54*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe54.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe54.png)
 *Nota.* Elaboración propia.
 
 **Figura 83:** *Wireframe de la aplicación web, pantalla 55*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe55.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe55.png)
 *Nota.* Elaboración propia.
 
 **Figura 84:** *Wireframe de la aplicación web, pantalla 56*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe56.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe56.png)
 *Nota.* Elaboración propia.
 
 **Figura 85:** *Wireframe de la aplicación web, pantalla 57*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe57.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe57.png)
 *Nota.* Elaboración propia.
 
 **Figura 86:** *Wireframe de la aplicación web, pantalla 58*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe58.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe58.png)
 *Nota.* Elaboración propia.
 
 **Figura 87:** *Wireframe de la aplicación web, pantalla 59*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe59.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe59.png)
 *Nota.* Elaboración propia.
 
 **Figura 88:** *Wireframe de la aplicación web, pantalla 60*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe60.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe60.png)
 *Nota.* Elaboración propia.
 
 **Figura 89:** *Wireframe de la aplicación web, pantalla 61*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe61.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe61.png)
 *Nota.* Elaboración propia.
 
 **Figura 90:** *Wireframe de la aplicación web, pantalla 62*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe62.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe62.png)
 *Nota.* Elaboración propia.
 
 **Figura 91:** *Wireframe de la aplicación web, pantalla 63*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe63.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe63.png)
 *Nota.* Elaboración propia.
 
 **Figura 92:** *Wireframe de la aplicación web, pantalla 64*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe64.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe64.png)
 *Nota.* Elaboración propia.
 
 **Figura 93:** *Wireframe de la aplicación web, pantalla 65*
-![Web Applications Wireframes](assets\Chapter-4\web-wireframes\wireframe65.png)
+![Web Applications Wireframes](assets/Chapter-4/web-wireframes/wireframe65.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Figma: https://www.figma.com/design/KJsdWA2t4Ua97beOmCOeFE/Flowboard---Wireframes-Web-Application?node-id=96-2&t=N05vJZU3xiScKWNa-1
@@ -2124,27 +2137,27 @@ Elaborado en Figma: https://www.figma.com/design/KJsdWA2t4Ua97beOmCOeFE/Flowboar
 Los wireflows encadenan los wireframes en el orden en que el usuario los recorre durante una tarea concreta, con la flecha indicando la interacción que produce el paso de una pantalla a la siguiente. Se documentaron los recorridos de los dos segmentos: alta de un colaborador, carga de boletas, registro de cese, primer ingreso, solicitud de vacaciones, justificación de una inasistencia y resolución de una solicitud.
 
 **Figura 94:** *Web Applications Wireflow Diagrams*
-![Web Applications Wireflow Diagrams](assets\Chapter-4\web-wireflows\wireflow1.png)
+![Web Applications Wireflow Diagrams](assets/Chapter-4/web-wireflows/wireflow1.png)
 *Nota.* Elaboración propia.
 
 **Figura 95:** *Web Applications Wireflow Diagrams*
-![Web Applications Wireflow Diagrams](assets\Chapter-4\web-wireflows\wireflow2.png)
+![Web Applications Wireflow Diagrams](assets/Chapter-4/web-wireflows/wireflow2.png)
 *Nota.* Elaboración propia.
 
 **Figura 96:** *Web Applications Wireflow Diagrams*
-![Web Applications Wireflow Diagrams](assets\Chapter-4\web-wireflows\wireflow3.png)
+![Web Applications Wireflow Diagrams](assets/Chapter-4/web-wireflows/wireflow3.png)
 *Nota.* Elaboración propia.
 
 **Figura 97:** *Web Applications Wireflow Diagrams*
-![Web Applications Wireflow Diagrams](assets\Chapter-4\web-wireflows\wireflow4.png)
+![Web Applications Wireflow Diagrams](assets/Chapter-4/web-wireflows/wireflow4.png)
 *Nota.* Elaboración propia.
 
 **Figura 98:** *Web Applications Wireflow Diagrams*
-![Web Applications Wireflow Diagrams](assets\Chapter-4\web-wireflows\wireflow5.png)
+![Web Applications Wireflow Diagrams](assets/Chapter-4/web-wireflows/wireflow5.png)
 *Nota.* Elaboración propia.
 
 **Figura 99:** *Web Applications Wireflow Diagrams*
-![Web Applications Wireflow Diagrams](assets\Chapter-4\web-wireflows\wireflow6.png)
+![Web Applications Wireflow Diagrams](assets/Chapter-4/web-wireflows/wireflow6.png)
 *Nota.* Elaboración propia.
 
 Elaborado en FigJam: https://www.figma.com/design/KJsdWA2t4Ua97beOmCOeFE/Flowboard---Wireframes-Web-Application?node-id=156-2&t=6ei2dT93YWQk22I5-1
@@ -2155,263 +2168,263 @@ Elaborado en FigJam: https://www.figma.com/design/KJsdWA2t4Ua97beOmCOeFE/Flowboa
 Los mock-ups son la versión de alta fidelidad de los 64 wireframes, más la pantalla de confirmación de acciones irreversibles, lo que suma 65 pantallas de WA-01 a WA-65. Aplican la semilla cromática azul pizarra, la tipografía Inter y los componentes de Angular Material, y respetan los contrastes verificados en la sección 4.1.
 
 **Figura 100:** *Mock-up de la aplicación web, pantalla 1*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups1.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups1.png)
 *Nota.* Elaboración propia.
 
 **Figura 101:** *Mock-up de la aplicación web, pantalla 2*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups2.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups2.png)
 *Nota.* Elaboración propia.
 
 **Figura 102:** *Mock-up de la aplicación web, pantalla 3*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups3.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups3.png)
 *Nota.* Elaboración propia.
 
 **Figura 103:** *Mock-up de la aplicación web, pantalla 4*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups4.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups4.png)
 *Nota.* Elaboración propia.
 
 **Figura 104:** *Mock-up de la aplicación web, pantalla 5*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups5.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups5.png)
 *Nota.* Elaboración propia.
 
 **Figura 105:** *Mock-up de la aplicación web, pantalla 6*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups6.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups6.png)
 *Nota.* Elaboración propia.
 
 **Figura 106:** *Mock-up de la aplicación web, pantalla 7*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups7.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups7.png)
 *Nota.* Elaboración propia.
 
 **Figura 107:** *Mock-up de la aplicación web, pantalla 8*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups8.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups8.png)
 *Nota.* Elaboración propia.
 
 **Figura 108:** *Mock-up de la aplicación web, pantalla 9*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups9.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups9.png)
 *Nota.* Elaboración propia.
 
 **Figura 109:** *Mock-up de la aplicación web, pantalla 10*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups10.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups10.png)
 *Nota.* Elaboración propia.
 
 **Figura 110:** *Mock-up de la aplicación web, pantalla 11*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups11.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups11.png)
 *Nota.* Elaboración propia.
 
 **Figura 111:** *Mock-up de la aplicación web, pantalla 12*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups12.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups12.png)
 *Nota.* Elaboración propia.
 
 **Figura 112:** *Mock-up de la aplicación web, pantalla 13*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups13.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups13.png)
 *Nota.* Elaboración propia.
 
 **Figura 113:** *Mock-up de la aplicación web, pantalla 14*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups14.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups14.png)
 *Nota.* Elaboración propia.
 
 **Figura 114:** *Mock-up de la aplicación webMock-up de la aplicaci?n web, pantalla 15*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups15.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups15.png)
 *Nota.* Elaboración propia.
 
 **Figura 115:** *Mock-up de la aplicación web, pantalla 16*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups16.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups16.png)
 *Nota.* Elaboración propia.
 
 **Figura 116:** *Mock-up de la aplicación web, pantalla 17*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups17.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups17.png)
 *Nota.* Elaboración propia.
 
 **Figura 117:** *Mock-up de la aplicación web, pantalla 18*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups18.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups18.png)
 *Nota.* Elaboración propia.
 
 **Figura 118:** *Mock-up de la aplicación web, pantalla 19*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups19.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups19.png)
 *Nota.* Elaboración propia.
 
 **Figura 119:** *Mock-up de la aplicación web, pantalla 20*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups20.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups20.png)
 *Nota.* Elaboración propia.
 
 **Figura 120:** *Mock-up de la aplicación web, pantalla 21*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups21.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups21.png)
 *Nota.* Elaboración propia.
 
 **Figura 121:** *Mock-up de la aplicación web, pantalla 22*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups22.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups22.png)
 *Nota.* Elaboración propia.
 
 **Figura 122:** *Mock-up de la aplicación web, pantalla 23*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups23.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups23.png)
 *Nota.* Elaboración propia.
 
-**Figura 123v, pantalla 24*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups24.png)
+**Figura 123:** *Mock-up de la aplicación web, pantalla 24*
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups24.png)
 *Nota.* Elaboración propia.
 
 **Figura 124:** *Mock-up de la aplicación web, pantalla 25*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups25.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups25.png)
 *Nota.* Elaboración propia.
 
 **Figura 125:** *Mock-up de la aplicación web, pantalla 26*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups26.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups26.png)
 *Nota.* Elaboración propia.
 
 **Figura 126:** *Mock-up de la aplicación web, pantalla 27*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups27.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups27.png)
 *Nota.* Elaboración propia.
 
 **Figura 127:** *Mock-up de la aplicación web, pantalla 28*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups28.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups28.png)
 *Nota.* Elaboración propia.
 
 **Figura 128:** *Mock-up de la aplicación web, pantalla 29*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups29.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups29.png)
 *Nota.* Elaboración propia.
 
 **Figura 129:** *Mock-up de la aplicación web, pantalla 30*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups30.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups30.png)
 *Nota.* Elaboración propia.
 
 **Figura 130:** *Mock-up de la aplicación web, pantalla 31*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups31.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups31.png)
 *Nota.* Elaboración propia.
 
 **Figura 131:** *Mock-up de la aplicación web, pantalla 32*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups32.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups32.png)
 *Nota.* Elaboración propia.
 
 **Figura 132:** *Mock-up de la aplicación web, pantalla 33*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups33.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups33.png)
 *Nota.* Elaboración propia.
 
 **Figura 133:** *Mock-up de la aplicación web, pantalla 34*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups34.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups34.png)
 *Nota.* Elaboración propia.
 
 **Figura 134:** *Mock-up de la aplicación web, pantalla 35*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups35.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups35.png)
 *Nota.* Elaboración propia.
 
 **Figura 135:** *Mock-up de la aplicación web, pantalla 36*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups36.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups36.png)
 *Nota.* Elaboración propia.
 
 **Figura 136:** *Mock-up de la aplicación web, pantalla 37*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups37.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups37.png)
 *Nota.* Elaboración propia.
 
 **Figura 137:** *Mock-up de la aplicación web, pantalla 38*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups38.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups38.png)
 *Nota.* Elaboración propia.
 
 **Figura 138:** *Mock-up de la aplicación web, pantalla 39*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups39.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups39.png)
 *Nota.* Elaboración propia.
 
 **Figura 139:** *Mock-up de la aplicación web, pantalla 40*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups40.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups40.png)
 *Nota.* Elaboración propia.
 
 **Figura 140:** *Mock-up de la aplicación web, pantalla 41*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups41.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups41.png)
 *Nota.* Elaboración propia.
 
 **Figura 141:** *Mock-up de la aplicación web, pantalla 42*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups42.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups42.png)
 *Nota.* Elaboración propia.
 
 **Figura 142:** *Mock-up de la aplicación web, pantalla 43*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups43.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups43.png)
 *Nota.* Elaboración propia.
 
 **Figura 143:** *Mock-up de la aplicación web, pantalla 44*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups44.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups44.png)
 *Nota.* Elaboración propia.
 
 **Figura 144:** *Mock-up de la aplicación web, pantalla 45*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups45.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups45.png)
 *Nota.* Elaboración propia.
 
 **Figura 145:** *Mock-up de la aplicación web, pantalla 46*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups46.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups46.png)
 *Nota.* Elaboración propia.
 
 **Figura 146:** *Mock-up de la aplicación web, pantalla 47*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups47.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups47.png)
 *Nota.* Elaboración propia.
 
 **Figura 147:** *Mock-up de la aplicación web, pantalla 48*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups48.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups48.png)
 *Nota.* Elaboración propia.
 
 **Figura 148:** *Mock-up de la aplicación web, pantalla 49*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups49.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups49.png)
 *Nota.* Elaboración propia.
 
 **Figura 149:** *Mock-up de la aplicación web, pantalla 50*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups50.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups50.png)
 *Nota.* Elaboración propia.
 
 **Figura 150:** *Mock-up de la aplicación web, pantalla 51*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups51.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups51.png)
 *Nota.* Elaboración propia.
 
 **Figura 151:** *Mock-up de la aplicación web, pantalla 52*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups52.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups52.png)
 *Nota.* Elaboración propia.
 
 **Figura 152:** *Mock-up de la aplicación web, pantalla 53*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups53.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups53.png)
 *Nota.* Elaboración propia.
 
 **Figura 153:** *Mock-up de la aplicación web, pantalla 54*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups54.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups54.png)
 *Nota.* Elaboración propia.
 
 **Figura 154:** *Mock-up de la aplicación web, pantalla 55*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups55.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups55.png)
 *Nota.* Elaboración propia.
 
 **Figura 155:** *Mock-up de la aplicación web, pantalla 56*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups56.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups56.png)
 *Nota.* Elaboración propia.
 
 **Figura 156:** *Mock-up de la aplicación web, pantalla 57*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups57.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups57.png)
 *Nota.* Elaboración propia.
 
 **Figura 157:** *Mock-up de la aplicación web, pantalla 58*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups58.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups58.png)
 *Nota.* Elaboración propia.
 
 **Figura 158:** *Mock-up de la aplicación web, pantalla 59*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups59.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups59.png)
 *Nota.* Elaboración propia.
 
 **Figura 159:** *Mock-up de la aplicación web, pantalla 60*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups60.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups60.png)
 *Nota.* Elaboración propia.
 
 **Figura 160:** *Mock-up de la aplicación web, pantalla 61*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups61.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups61.png)
 *Nota.* Elaboración propia.
 
 **Figura 161:** *Mock-up de la aplicación web, pantalla 62*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups62.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups62.png)
 *Nota.* Elaboración propia.
 
 **Figura 162:** *Mock-up de la aplicación web, pantalla 63*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups63.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups63.png)
 *Nota.* Elaboración propia.
 
 **Figura 163:** *Mock-up de la aplicación web, pantalla 64*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups64.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups64.png)
 *Nota.* Elaboración propia.
 
 **Figura 164:** *Mock-up de la aplicación web, pantalla 65*
-![Web Applications Mock-ups](assets\Chapter-4\web-mockups/web-mockups65.png)
+![Web Applications Mock-ups](assets/Chapter-4/web-mockups/web-mockups65.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Figma: https://www.figma.com/design/enPdopE6jbleKgX3BrgiiP/Flowboard---Mockups?node-id=0-1&t=QcPEPa0dk6D6QFZ6-1
@@ -2435,27 +2448,27 @@ Los user flow diagrams describen, para cada objetivo de usuario, la secuencia de
 *Nota.* Elaboración propia.
 
 **Figura 165:** *Web Applications User Flow Diagrams*
-![Web Applications User Flow Diagrams](assets\Chapter-4\web-userflows\userflow1.png)
+![Web Applications User Flow Diagrams](assets/Chapter-4/web-userflows/userflow1.png)
 *Nota.* Elaboración propia.
 
 **Figura 166:** *Web Applications User Flow Diagrams*
-![Web Applications User Flow Diagrams](assets\Chapter-4\web-userflows\userflow2.png)
+![Web Applications User Flow Diagrams](assets/Chapter-4/web-userflows/userflow2.png)
 *Nota.* Elaboración propia.
 
 **Figura 167:** *Web Applications User Flow Diagrams*
-![Web Applications User Flow Diagrams](assets\Chapter-4\web-userflows\userflow3.png)
+![Web Applications User Flow Diagrams](assets/Chapter-4/web-userflows/userflow3.png)
 *Nota.* Elaboración propia.
 
 **Figura 168:** *Web Applications User Flow Diagrams*
-![Web Applications User Flow Diagrams](assets\Chapter-4\web-userflows\userflow4.png)
+![Web Applications User Flow Diagrams](assets/Chapter-4/web-userflows/userflow4.png)
 *Nota.* Elaboración propia.
 
 **Figura 169:** *Web Applications User Flow Diagrams*
-![Web Applications User Flow Diagrams](assets\Chapter-4\web-userflows\userflow5.png)
+![Web Applications User Flow Diagrams](assets/Chapter-4/web-userflows/userflow5.png)
 *Nota.* Elaboración propia.
 
 **Figura 170:** *User flow diagrams de la Web Application, flujos UF-01 a UF-07*
-![Web Applications User Flow Diagrams](assets\Chapter-4\web-userflows\userflow6.png)
+![Web Applications User Flow Diagrams](assets/Chapter-4/web-userflows/userflow6.png)
 *Nota.* Elaboración propia.
 
 Elaborado en FigJam: https://www.figma.com/design/enPdopE6jbleKgX3BrgiiP/Flowboard---Mockups?node-id=67-2&t=QcPEPa0dk6D6QFZ6-1
@@ -2481,7 +2494,7 @@ El prototipo navegable se construyó sobre los mock-ups, reordenados por flujo e
 Criterios de interacción aplicados: el menú lateral está conectado en todas las pantallas y el menú que se muestra depende del rol de la cuenta; la campana abre el panel de avisos y el bloque de identidad abre el menú de usuario; las filas de las tablas principales abren su detalle; y los estados de error, los vacíos y los bloqueos por regla de negocio se alcanzan desde una interacción plausible y no quedan sueltos. Todas las conexiones usan una transición de disolución de 0.15 segundos.
 
 **Figura 171:** *Prototipo navegable de la Web Application*
-![Web Applications Prototyping](assets\Chapter-4\prototyping.png)
+![Web Applications Prototyping](assets/Chapter-4/prototyping.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Figma: https://www.figma.com/design/enPdopE6jbleKgX3BrgiiP/Flowboard---Mockups?node-id=40-2&t=QcPEPa0dk6D6QFZ6-1
@@ -2511,11 +2524,11 @@ Regla de integración aplicada en todo el modelo: un contexto nunca guarda un ob
 El Design-Level Event Storming profundiza el Big Picture de la sección 2.4 y baja al detalle de agregados, comandos, políticas y modelos de lectura dentro de cada bounded context. Sobre él se construyó el Context Map, que declara el patrón de relación entre contextos.
 
 **Figura 172:** *Context Map de los siete bounded contexts de Flowboard*
-![Design-Level Event Storming](assets\Chapter-4\design-level-event-storming.png)
+![Design-Level Event Storming](assets/Chapter-4/design-level-event-storming.png)
 *Nota.* Elaboración propia.
 
 **Figura 173:** *Design-Level Event Storming por bounded context*
-![Context Map de Flowboard](assets\Chapter-4\bounded-context.png)
+![Context Map de Flowboard](assets/Chapter-4/bounded-context.png)
 *Nota.* Elaboración propia.
 
 Elaborado en Miro, tablero de Design-Level Event Storming: https://miro.com/app/board/uXjVHpKyn4g=/?share_link_id=844689573695
@@ -2527,7 +2540,7 @@ Elaborado en Miro, tablero de Big Picture Event Storming: https://miro.com/app/b
 El diagrama de contexto, primer nivel del modelo C4, sitúa a Flowboard frente a sus actores y a los sistemas externos con los que se comunica: el personal de Recursos Humanos, el colaborador con su subperfil de aprobador, el proveedor transaccional de correo que entrega las notificaciones y el servicio de feriados nacionales que alimenta el cómputo de días hábiles.
 
 **Figura 174:** *Software Architecture Context Diagram. Elaboración propia con Structurizr*
-![Diagrama de contexto C4 de Flowboard](assets\Chapter-4\diagrama-context.png)
+![Diagrama de contexto C4 de Flowboard](assets/Chapter-4/diagrama-context.png)
 *Nota.* Elaboración propia.
 
 ### 4.6.3. Software Architecture Container Diagrams
@@ -2535,7 +2548,7 @@ El diagrama de contexto, primer nivel del modelo C4, sitúa a Flowboard frente a
 El diagrama de contenedores, segundo nivel del modelo C4, descompone el sistema en las piezas desplegables: el Landing Page estático, la Web Application en Angular, el RESTful API en Spring Boot y la base de datos MySQL, junto con los servicios externos que consume el API.
 
 **Figura 175:** *Software Architecture Container Diagram. Elaboración propia con Structurizr*
-![Diagrama de contenedores C4 de Flowboard](assets\Chapter-4\diagrama-container.png)
+![Diagrama de contenedores C4 de Flowboard](assets/Chapter-4/diagrama-container.png)
 *Nota.* Elaboración propia.
 
 ### 4.6.4. Software Architecture Components Diagrams
@@ -2543,31 +2556,31 @@ El diagrama de contenedores, segundo nivel del modelo C4, descompone el sistema 
 El tercer nivel del modelo C4 descompone el contenedor del RESTful API en componentes, uno por bounded context. Cada diagrama muestra la separación entre la capa de interfaz, la capa de aplicación, la capa de dominio y la capa de infraestructura, que es la organización que exige el diseño orientado al dominio.
 
 **Figura 176:** *Components Diagram del bounded context IAM. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto IAM](assets\Chapter-4\diagrama-components-iam.png)
+![Diagrama de componentes del contexto IAM](assets/Chapter-4/diagrama-components-iam.png)
 *Nota.* Elaboración propia.
 
 **Figura 177:** *Components Diagram del bounded context Workspace. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto Workspace](assets\Chapter-4\diagrama-components-workspace.png)
+![Diagrama de componentes del contexto Workspace](assets/Chapter-4/diagrama-components-workspace.png)
 *Nota.* Elaboración propia.
 
 **Figura 178:** *Components Diagram del bounded context Attendance. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto Attendance](assets\Chapter-4\diagrama-components-attendance.png)
+![Diagrama de componentes del contexto Attendance](assets/Chapter-4/diagrama-components-attendance.png)
 *Nota.* Elaboración propia.
 
 **Figura 179:** *Components Diagram del bounded context Request. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto Request](assets\Chapter-4\diagrama-components-request.png)
+![Diagrama de componentes del contexto Request](assets/Chapter-4/diagrama-components-request.png)
 *Nota.* Elaboración propia.
 
 **Figura 180:** *Components Diagram del bounded context Benefits. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto Benefits](assets\Chapter-4\diagrama-components-benefits.png)
+![Diagrama de componentes del contexto Benefits](assets/Chapter-4/diagrama-components-benefits.png)
 *Nota.* Elaboración propia.
 
 **Figura 181:** *Components Diagram del bounded context Payroll. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto Payroll](assets\Chapter-4\diagrama-components-payroll.png)
+![Diagrama de componentes del contexto Payroll](assets/Chapter-4/diagrama-components-payroll.png)
 *Nota.* Elaboración propia.
 
 **Figura 182:** *Components Diagram del bounded context Wellbeing. Elaboración propia con Structurizr*
-![Diagrama de componentes del contexto Wellbeing](assets\Chapter-4\diagrama-components-wellbeing.png)
+![Diagrama de componentes del contexto Wellbeing](assets/Chapter-4/diagrama-components-wellbeing.png)
 *Nota.* Elaboración propia.
 
 ## 4.7. Software Object-Oriented Design
@@ -2579,35 +2592,35 @@ La unicidad, en cambio, no se valida dentro del objeto de valor, porque requiere
 ### 4.7.1. Class Diagrams
 
 **Figura 183:** *Shared kernel: objetos de valor e identificadores compartidos entre contextos*
-![Diagrama de clases del shared kernel](assets\Chapter-4\diagrama-class-shared.png)
+![Diagrama de clases del shared kernel](assets/Chapter-4/diagrama-class-shared.png)
 *Nota.* Elaboración propia.
 
 **Figura 184:** *Domain Layer Class Diagram del bounded context IAM*
-![Diagrama de clases del contexto IAM](assets\Chapter-4\diagrama-class-iam.png)
+![Diagrama de clases del contexto IAM](assets/Chapter-4/diagrama-class-iam.png)
 *Nota.* Elaboración propia.
 
 **Figura 185:** *Domain Layer Class Diagram del bounded context Workspace*
-![Diagrama de clases del contexto Workspace](assets\Chapter-4\diagrama-class-workspace.png)
+![Diagrama de clases del contexto Workspace](assets/Chapter-4/diagrama-class-workspace.png)
 *Nota.* Elaboración propia.
 
 **Figura 186:** *Domain Layer Class Diagram del bounded context Attendance*
-![Diagrama de clases del contexto Attendance](assets\Chapter-4\diagrama-class-attendance.png)
+![Diagrama de clases del contexto Attendance](assets/Chapter-4/diagrama-class-attendance.png)
 *Nota.* Elaboración propia.
 
 **Figura 187:** *Domain Layer Class Diagram del bounded context Request*
-![Diagrama de clases del contexto Request](assets\Chapter-4\diagrama-class-request.png)
+![Diagrama de clases del contexto Request](assets/Chapter-4/diagrama-class-request.png)
 *Nota.* Elaboración propia.
 
 **Figura 188:** *Domain Layer Class Diagram del bounded context Benefits*
-![Diagrama de clases del contexto Benefits](assets\Chapter-4\diagrama-class-benefits.png)
+![Diagrama de clases del contexto Benefits](assets/Chapter-4/diagrama-class-benefits.png)
 *Nota.* Elaboración propia.
 
 **Figura 189:** *Domain Layer Class Diagram del bounded context Payroll*
-![Diagrama de clases del contexto Payroll](assets\Chapter-4\diagrama-class-payroll.png)
+![Diagrama de clases del contexto Payroll](assets/Chapter-4/diagrama-class-payroll.png)
 *Nota.* Elaboración propia.
 
 **Figura 190:** *Domain Layer Class Diagram del bounded context Wellbeing*
-![Diagrama de clases del contexto Wellbeing](assets\Chapter-4\diagrama-class-wellbeing.png)
+![Diagrama de clases del contexto Wellbeing](assets/Chapter-4/diagrama-class-wellbeing.png)
 *Nota.* Elaboración propia.
 
 ## 4.8. Database Design
@@ -2619,35 +2632,35 @@ Attendance, Request, Benefits y Payroll no guardan el área del colaborador. Los
 ### 4.8.1. Database Diagrams
 
 **Figura 191:** *Diagrama completo de la base de datos de Flowboard*
-![Diagrama completo de la base de datos de Flowboard](assets\Chapter-4\diagrama-database.png)
+![Diagrama completo de la base de datos de Flowboard](assets/Chapter-4/diagrama-database.png)
 *Nota.* Elaboración propia.
 
 **Figura 192:** *Database Design Diagram del bounded context IAM*
-![Diagrama de base de datos del contexto IAM](assets\Chapter-4\diagrama-database-iam.png)
+![Diagrama de base de datos del contexto IAM](assets/Chapter-4/diagrama-database-iam.png)
 *Nota.* Elaboración propia.
 
 **Figura 193:** *Database Design Diagram del bounded context Workspace*
-![Diagrama de base de datos del contexto Workspace](assets\Chapter-4\diagrama-database-workspace.png)
+![Diagrama de base de datos del contexto Workspace](assets/Chapter-4/diagrama-database-workspace.png)
 *Nota.* Elaboración propia.
 
 **Figura 194:** *Database Design Diagram del bounded context Attendance*
-![Diagrama de base de datos del contexto Attendance](assets\Chapter-4\diagrama-database-attendance.png)
+![Diagrama de base de datos del contexto Attendance](assets/Chapter-4/diagrama-database-attendance.png)
 *Nota.* Elaboración propia.
 
 **Figura 195:** *Database Design Diagram del bounded context Request*
-![Diagrama de base de datos del contexto Request](assets\Chapter-4\diagrama-database-request.png)
+![Diagrama de base de datos del contexto Request](assets/Chapter-4/diagrama-database-request.png)
 *Nota.* Elaboración propia.
 
 **Figura 196:** *Database Design Diagram del bounded context Benefits*
-![Diagrama de base de datos del contexto Benefits](assets\Chapter-4\diagrama-database-benefits.png)
+![Diagrama de base de datos del contexto Benefits](assets/Chapter-4/diagrama-database-benefits.png)
 *Nota.* Elaboración propia.
 
 **Figura 197:** *Database Design Diagram del bounded context Payroll*
-![Diagrama de base de datos del contexto Payroll](assets\Chapter-4\diagrama-database-payroll.png)
+![Diagrama de base de datos del contexto Payroll](assets/Chapter-4/diagrama-database-payroll.png)
 *Nota.* Elaboración propia.
 
 **Figura 198:** *Database Design Diagram del bounded context Wellbeing*
-![Diagrama de base de datos del contexto Wellbeing](assets\Chapter-4\diagrama-database-wellbeing.png)
+![Diagrama de base de datos del contexto Wellbeing](assets/Chapter-4/diagrama-database-wellbeing.png)
 *Nota.* Elaboración propia.
 
 <div style="page-break-after: always;"></div>
@@ -2788,7 +2801,7 @@ Sprint 1:
 
 
 **Figura 199:** *Sprint Backlog 1 en Trello*
-![Sprint Backlog 1 en Trello](assets\Chapter-5\trello-spring1.png)
+![Sprint Backlog 1 en Trello](assets/Chapter-5/trello-spring1.png)
 *Nota.* Elaboración propia.
 
 Enlace de Trello: [<u>https://trello.com/invite/b/69e5a9031a5d590f2f21d1f1/ATTI1d753b0f15ea5eb550b8b54b1b312e432D9412CC/flowboard</u>](https://trello.com/invite/b/69e5a9031a5d590f2f21d1f1/ATTI1d753b0f15ea5eb550b8b54b1b312e432D9412CC/flowboard)
@@ -2829,23 +2842,23 @@ Para lograrlo, se desarrolló la Landing Page mediante una arquitectura de Front
 Como resultado del Sprint, se obtuvo una versión ejecutable de la Landing Page de Flowboard que permite validar visual y funcionalmente las User Stories planificadas para esta primera iteración, manteniendo una correcta adaptación tanto para dispositivos de escritorio como para dispositivos móviles.
 
 **Figura 200:** *Landing Page, sección principal*
-![Landing Page, sección principal](assets\Chapter-5\landing-01-hero.png)
+![Landing Page, sección principal](assets/Chapter-5/landing-01-hero.png)
 *Nota.* Elaboración propia.
 
 **Figura 201:** *Landing Page, funcionalidades*
-![Landing Page, funcionalidades](assets\Chapter-5\landing-02-features.png)
+![Landing Page, funcionalidades](assets/Chapter-5/landing-02-features.png)
 *Nota.* Elaboración propia.
 
 **Figura 202:** *Landing Page, llamados a la acción por segmento*
-![Landing Page, llamados a la acción por segmento](assets\Chapter-5\landing-03-segmentos.png)
+![Landing Page, llamados a la acción por segmento](assets/Chapter-5/landing-03-segmentos.png)
 *Nota.* Elaboración propia.
 
 **Figura 203:** *Landing Page, términos y privacidad*
-![Landing Page, términos y privacidad](assets\Chapter-5\landing-04-legal.png)
+![Landing Page, términos y privacidad](assets/Chapter-5/landing-04-legal.png)
 *Nota.* Elaboración propia.
 
 **Figura 204:** *Landing Page, vista responsive*
-![Landing Page, vista responsive](assets\Chapter-5\landing-05-responsive.png)
+![Landing Page, vista responsive](assets/Chapter-5/landing-05-responsive.png)
 *Nota.* Elaboración propia.
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
@@ -2871,19 +2884,19 @@ En este primer Sprint, el Deployment se centró en la Landing Page, al ser el pr
 Repositorio del proyecto en GitHub :
 
 **Figura 205:** *Repositorio del proyecto en GitHub*
-![Repositorio del proyecto en GitHub](assets\Chapter-5\repo-github.png)
+![Repositorio del proyecto en GitHub](assets/Chapter-5/repo-github.png)
 *Nota.* Elaboración propia.
 
 Estructura de archivos del proyecto:
 
 **Figura 206:** *Estructura de archivos del proyecto*
-![Estructura de archivos del proyecto](assets\Chapter-5\archivos.png)
+![Estructura de archivos del proyecto](assets/Chapter-5/archivos.png)
 *Nota.* Elaboración propia.
 
 Implementación de la Landing Page:
 
 **Figura 207:** *landing page*
-![landing page](assets\Chapter-4\landing-mockups.png)
+![landing page](assets/Chapter-4/landing-mockups.png)
 *Nota.* Elaboración propia.
 
 
@@ -2897,7 +2910,7 @@ Durante este primer Sprint, el equipo se enfocó en transformar los diseños y r
 - Integración y despliegue: La publicación mediante GitHub Pages permitió al equipo visualizar el resultado del trabajo en un entorno público y comprobar de manera conjunta el funcionamiento de las funcionalidades implementadas, facilitando la identificación de ajustes antes de consolidar la versión correspondiente al Sprint.
 
 **Figura 208:** *Analíticos de colaboración del Sprint 1*
-![Analíticos de colaboración del Sprint 1](assets\Chapter-5\analiticos-colaboracion-sprint1.png)
+![Analíticos de colaboración del Sprint 1](assets/Chapter-5/analiticos-colaboracion-sprint1.png)
 *Nota.* Elaboración propia.
 
 ### 5.2.2. Sprint 2
@@ -3082,7 +3095,7 @@ El objetivo principal del Sprint 2 fue desarrollar el Frontend Web Application d
 
 **Figura 209:** *Sprint Backlog 2 en Trello*
 
-![Sprint Backlog 2 en Trello](assets\Chapter-5\sprint2-trello-backlog.png)
+![Sprint Backlog 2 en Trello](assets/Chapter-5/sprint2-trello-backlog.png)
 
 *Nota.* Elaboración propia.
 
@@ -3318,51 +3331,51 @@ Durante este Sprint, el equipo de Performily se enfocó en construir la primera 
 La aplicación se desarrolló con Angular y Angular Material, usa Angular Signals para manejar el estado y NGX-Translate para cambiar entre inglés y español. Como el backend todavía no está integrado, la aplicación consume una API simulada con JSON Server, que sirve los recursos de cada bounded context con datos de prueba. Como resultado del Sprint, se obtuvo una aplicación ejecutable que permite validar las User Stories planificadas, con vistas distintas según el rol del usuario (Recursos Humanos o colaborador).
 
 **Figura 210:** *Web Application, inicio de sesión*
-![Web Application, inicio de sesión](assets\Chapter-5\webapp-01-login.png)
+![Web Application, inicio de sesión](assets/Chapter-5/webapp-01-login.png)
 *Nota.* Elaboración propia.
 
 **Figura 211:** *Web Application, gestión de colaboradores - vista recursos humanos*
-![Web Application, gestión de colaboradores](assets\Chapter-5\webapp-02-colaboradores.png)
+![Web Application, gestión de colaboradores](assets/Chapter-5/webapp-02-colaboradores.png)
 *Nota.* Elaboración propia.
 
 **Figura 212:** *Web Application, organigrama - vista recursos humanos*
-![Web Application, organigrama](assets\Chapter-5\webapp-03-organigrama.png)
+![Web Application, organigrama](assets/Chapter-5/webapp-03-organigrama.png)
 *Nota.* Elaboración propia.
 
 **Figura 213:** *Web Application, asistencia - vista recursos humanos*
-![Web Application, asistencia](assets\Chapter-5\webapp-04-asistencia.png)
+![Web Application, asistencia](assets/Chapter-5/webapp-04-asistencia.png)
 *Nota.* Elaboración propia.
 
 **Figura 214:** *Web Application, solicitudes - vista recursos humanos*
-![Web Application, solicitudes](assets\Chapter-5\webapp-05-solicitudes.png)
+![Web Application, solicitudes](assets/Chapter-5/webapp-05-solicitudes.png)
 *Nota.* Elaboración propia.
 
 **Figura 215:** *Web Application, beneficios y saldo de vacaciones - vista recursos humanos*
-![Web Application, beneficios y saldo de vacaciones](assets\Chapter-5\webapp-06-beneficios.png)
+![Web Application, beneficios y saldo de vacaciones](assets/Chapter-5/webapp-06-beneficios.png)
 *Nota.* Elaboración propia.
 
 **Figura 216:** *Web Application, boletas de pago - vista recursos humanos*
-![Web Application, boletas de pago](assets\Chapter-5\webapp-07-boletas.png)
+![Web Application, boletas de pago](assets/Chapter-5/webapp-07-boletas.png)
 *Nota.* Elaboración propia.
 
 **Figura 217:** *Web Application, bienestar laboral - vista recursos humanos*
-![Web Application, bienestar laboral](assets\Chapter-5\webapp-08-bienestar.png)
+![Web Application, bienestar laboral](assets/Chapter-5/webapp-08-bienestar.png)
 *Nota.* Elaboración propia.
 
 **Figura 218:** *Web Application, mi perfil - vista colaborador*
-![Web Application, mi perfil](assets\Chapter-5\webapp-09-miperfil.png)
+![Web Application, mi perfil](assets/Chapter-5/webapp-09-miperfil.png)
 *Nota.* Elaboración propia.
 
 **Figura 219:** *Web Application, mi asistencia - vista colaborador*
-![Web Application, mi perfil](assets\Chapter-5\webapp-10-miasistencia.png)
+![Web Application, mi perfil](assets/Chapter-5/webapp-10-miasistencia.png)
 *Nota.* Elaboración propia.
 
 **Figura 220:** *Web Application, mis solicitudes - vista colaborador*
-![Web Application, mi perfil](assets\Chapter-5\webapp-11-missolicitudes.png)
+![Web Application, mi perfil](assets/Chapter-5/webapp-11-missolicitudes.png)
 *Nota.* Elaboración propia.
 
 **Figura 221:** *Web Application, mis boletas de pago - vista colaborador*
-![Web Application, mi perfil](assets\Chapter-5\webapp-12-mispagos.png)
+![Web Application, mi perfil](assets/Chapter-5/webapp-12-mispagos.png)
 *Nota.* Elaboración propia.
 
 Enlace del video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412663_upc_edu_pe/IQDb8yPUowDFSaGrBnvrkFf0Afxr58NfBXlBs_hkO9sp_yA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iToPQb
@@ -3408,7 +3421,7 @@ El primer paso fue desplegar la API simulada. Para esto se creó un archivo llam
 
 **Figura 222:** *Archivo package.json de la API simulada*
 
-![Archivo package.json de la API simulada](assets\Chapter-5\deploy-01-package-json.png)
+![Archivo package.json de la API simulada](assets/Chapter-5/deploy-01-package-json.png)
 
 *Nota.* Elaboración propia.
 
@@ -3416,7 +3429,7 @@ Luego, se ingresó a Render con la cuenta conectada a GitHub y se seleccionó la
 
 **Figura 223:** *Opción Create new service en Render*
 
-![Opción Create new service en Render](assets\Chapter-5\deploy-02-render-create-service.png)
+![Opción Create new service en Render](assets/Chapter-5/deploy-02-render-create-service.png)
 
 *Nota.* Elaboración propia.
 
@@ -3424,7 +3437,7 @@ Al hacer clic se mostraron los diferentes tipos de servicio que se pueden crear 
 
 **Figura 224:** *Selección del tipo Web Service en Render*
 
-![Selección del tipo Web Service en Render](assets\Chapter-5\deploy-03-render-web-service.png)
+![Selección del tipo Web Service en Render](assets/Chapter-5/deploy-03-render-web-service.png)
 
 *Nota.* Elaboración propia.
 
@@ -3432,7 +3445,7 @@ Después, Render permitió seleccionar un repositorio de GitHub y se eligió el 
 
 **Figura 225:** *Selección del repositorio en Render*
 
-![Selección del repositorio en Render](assets\Chapter-5\deploy-04-render-repository.png)
+![Selección del repositorio en Render](assets/Chapter-5/deploy-04-render-repository.png)
 
 *Nota.* Elaboración propia.
 
@@ -3440,7 +3453,7 @@ En la página de configuración se colocó el nombre del servicio, flowboard-fak
 
 **Figura 226:** *Configuración del servicio flowboard-fake-api en Render*
 
-![Configuración del servicio flowboard-fake-api en Render](assets\Chapter-5\deploy-05-render-config.png)
+![Configuración del servicio flowboard-fake-api en Render](assets/Chapter-5/deploy-05-render-config.png)
 
 *Nota.* Elaboración propia.
 
@@ -3448,7 +3461,7 @@ Luego se seleccionó el plan gratuito. En esta oportunidad no se utilizaron vari
 
 **Figura 227:** *Botón Deploy Web Service en Render*
 
-![Botón Deploy Web Service en Render](assets\Chapter-5\deploy-06-render-deploy.png)
+![Botón Deploy Web Service en Render](assets/Chapter-5/deploy-06-render-deploy.png)
 
 *Nota.* Elaboración propia.
 
@@ -3456,7 +3469,7 @@ Render empezó a construir el servicio, la construcción terminó correctamente 
 
 **Figura 228:** *Servicio desplegado en Render con su URL*
 
-![Servicio desplegado en Render con su URL](assets\Chapter-5\deploy-07-render-deployed.png)
+![Servicio desplegado en Render con su URL](assets/Chapter-5/deploy-07-render-deployed.png)
 
 *Nota.* Elaboración propia.
 
@@ -3464,7 +3477,7 @@ El segundo paso fue desplegar la Web Application. Primero, en los archivos envir
 
 **Figura 229:** *Archivo environment.ts con el enlace de Render*
 
-![Archivo environment.ts con el enlace de Render](assets\Chapter-5\deploy-08-environment.png)
+![Archivo environment.ts con el enlace de Render](assets/Chapter-5/deploy-08-environment.png)
 
 *Nota.* Elaboración propia.
 
@@ -3472,7 +3485,7 @@ Luego se creó en la raíz del proyecto un archivo llamado vercel.json con la fu
 
 **Figura 230:** *Archivo vercel.json*
 
-![Archivo vercel.json](assets\Chapter-5\deploy-09-vercel-json.png)
+![Archivo vercel.json](assets/Chapter-5/deploy-09-vercel-json.png)
 
 *Nota.* Elaboración propia.
 
@@ -3480,7 +3493,7 @@ Después, en Vercel se seleccionó la opción Create new.
 
 **Figura 231:** *Opción Create new en Vercel*
 
-![Opción Create new en Vercel](assets\Chapter-5\deploy-10-vercel-create.png)
+![Opción Create new en Vercel](assets/Chapter-5/deploy-10-vercel-create.png)
 
 *Nota.* Elaboración propia.
 
@@ -3488,7 +3501,7 @@ Como en Render, Vercel también tenía la sesión iniciada con GitHub, por lo qu
 
 **Figura 232:** *Selección del repositorio en Vercel*
 
-![Selección del repositorio en Vercel](assets\Chapter-5\deploy-11-vercel-repository.png)
+![Selección del repositorio en Vercel](assets/Chapter-5/deploy-11-vercel-repository.png)
 
 *Nota.* Elaboración propia.
 
@@ -3496,7 +3509,7 @@ Luego se hicieron las configuraciones del proyecto: la carpeta raíz, el framewo
 
 **Figura 233:** *Configuración del proyecto en Vercel*
 
-![Configuración del proyecto en Vercel](assets\Chapter-5\deploy-12-vercel-config.png)
+![Configuración del proyecto en Vercel](assets/Chapter-5/deploy-12-vercel-config.png)
 
 *Nota.* Elaboración propia.
 
@@ -3504,7 +3517,7 @@ Finalmente, se presionó el botón para crear el proyecto y Vercel mostró el me
 
 **Figura 234:** *Mensaje de despliegue exitoso en Vercel*
 
-![Mensaje de despliegue exitoso en Vercel](assets\Chapter-5\deploy-13-vercel-success.png)
+![Mensaje de despliegue exitoso en Vercel](assets/Chapter-5/deploy-13-vercel-success.png)
 
 *Nota.* Elaboración propia.
 
@@ -3512,7 +3525,7 @@ Además, en la pestaña Overview el estado del despliegue aparece como Ready.
 
 **Figura 235:** *Estado Ready en la pestaña Overview de Vercel*
 
-![Estado Ready en la pestaña Overview de Vercel](assets\Chapter-5\deploy-14-vercel-overview.png)
+![Estado Ready en la pestaña Overview de Vercel](assets/Chapter-5/deploy-14-vercel-overview.png)
 
 *Nota.* Elaboración propia.
 
@@ -3520,7 +3533,7 @@ Al ingresar al enlace que entregó Vercel, https://flowboard-web-application.ver
 
 **Figura 236:** *Web Application desplegada en Vercel*
 
-![Web Application desplegada en Vercel](assets\Chapter-5\deploy-15-web-application.png)
+![Web Application desplegada en Vercel](assets/Chapter-5/deploy-15-web-application.png)
 
 *Nota.* Elaboración propia.
 
@@ -3528,7 +3541,7 @@ Para comprobar que ambos servicios están conectados, se abrió la consola del n
 
 **Figura 237:** *Solicitud GET hacia la API simulada en Render*
 
-![Solicitud GET hacia la API simulada en Render](assets\Chapter-5\deploy-16-get-request.png)
+![Solicitud GET hacia la API simulada en Render](assets/Chapter-5/deploy-16-get-request.png)
 
 *Nota.* Elaboración propia.
 
@@ -3543,13 +3556,13 @@ Durante este Sprint, el equipo se enfocó en transformar los diseños y requerim
 - Trabajo colaborativo y control de versiones: El uso de GitHub, con una rama develop y ramas de feature por persona, permitió desarrollar los módulos en paralelo e integrar los cambios de forma progresiva.
 - Comunicación: Los tiempos de entrega no tan justos y la comunicación constante dentro del equipo permitieron revisar el trabajo antes de integrarlo.
 
-**Figura 220:** *Analíticos de colaboración del Sprint 2: vista Contributors.*
-![Analíticos de colaboración del Sprint 2](assets\Chapter-5\team-colaboration-sprint-2.png)
+**Figura 238:** *Analíticos de colaboración del Sprint 2: vista Contributors.*
+![Analíticos de colaboración del Sprint 2](assets/Chapter-5/team-colaboration-sprint-2.png)
 *Nota.* Captura de la pestaña Insights del repositorio del web application. 
 Elaboración propia.
 
-**Figura 221:** *Commits del grupo en el repositorio del web application: vista Commits.*
-![imagen](assets\Chapter-5\commits.png)
+**Figura 239:** *Commits del grupo en el repositorio del web application: vista Commits.*
+![imagen](assets/Chapter-5/commits.png)
 *Nota.* Captura de la pestaña Insights del repositorio del informe.
 Elaboración propia.
 
@@ -3594,7 +3607,7 @@ Sprint 3:
 
 #### 5.2.3.3. Sprint Backlog 3
 
-El objetivo principal del Sprint 3 fue desarrollar el RESTful API de Flowboard y conectarlo con el Frontend Web Application. Las 6 User Stories del Epic EP09 (21 Story Points) son las que se declaran en este sprint. Los 157 Story Points de las User Stories funcionales de los Epics EP01 a EP07 ya se contabilizaron en el Sprint 2, por lo que en este sprint no se vuelven a contar. Sus tareas se presentan como tareas generales de cada bounded context, porque completan su capa de servicios con el backend y con la integración de la aplicación. A continuación se presentan las historias y tareas con la estimación en horas, el responsable y el estado en que quedaron al cerrar el sprint.
+El objetivo principal del Sprint 3 fue desarrollar el RESTful API de Flowboard y conectarlo con el Frontend Web Application. Las 6 User Stories del Epic EP09 (21 Story Points) son las que se declaran en este sprint. Los 157 Story Points de las User Stories funcionales de los Epics EP01 a EP07 ya se contabilizaron en el Sprint 2, por lo que en este sprint no se vuelven a contar, pero sus tareas sí se registran y se vinculan con el rango de User Stories del bounded context al que pertenecen, porque completan su capa de servicios con el backend y su integración con la aplicación. Las tareas que no dependen de una User Story en particular, como el shared kernel del API, se registran como tareas transversales. Cada tarea está estimada entre 4 y 8 horas. A continuación se presentan las historias y tareas con la estimación en horas, el responsable y el estado en que quedaron al cerrar el sprint.
 
 **Tabla 29:** *Sprint Backlog 3: User Stories y tareas*
 
@@ -3602,78 +3615,56 @@ El objetivo principal del Sprint 3 fue desarrollar el RESTful API de Flowboard y
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | User Story |  | Work-Item / Task |  |  |  |  |  |
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status (To-do / InProcess / To-Review / Done) |
-| TS01 | Documentación del API con OpenAPI | T128 | Configurar OpenAPI y Swagger UI | Instalar springdoc y definir la información general del API y su documentación en /v3/api-docs. | 3 | Oscar | Done |
+| TS01 | Documentación del API con OpenAPI | T128 | Configurar OpenAPI y documentar los códigos de respuesta | Instalar springdoc, definir la información general del API en /v3/api-docs y declarar los códigos 400, 404, 409 y 422 de cada operación. | 5 | Oscar | Done |
 |  |  | T129 | Documentar los endpoints del bounded context Workspace | Agregar las anotaciones de OpenAPI (tag, operación y respuestas) a los controladores de empleados, áreas y cargos. | 4 | Oscar | Done |
-|  |  | T130 | Apuntar Swagger UI al servidor que lo expone | Corregir la URL del servidor para que las pruebas desde Swagger UI funcionen en el entorno desplegado. | 1 | Diego | Done |
-| TS02 | Autenticación y autorización del API | T131 | Definir las entidades UserAccount y RevokedToken | Modelar la cuenta de usuario y los tokens revocados, con sus repositorios. | 3 | Darío | Done |
+| TS02 | Autenticación y autorización del API | T131 | Definir las cuentas, los tokens revocados y la configuración de seguridad | Modelar UserAccount y RevokedToken con sus repositorios, y leer la clave de firma del token y los orígenes CORS desde la configuración. | 5 | Darío | Done |
 |  |  | T132 | Implementar la seguridad con JWT | Agregar Spring Security y el filtro que valida el token en cada petición. | 5 | Darío | Done |
-|  |  | T133 | Implementar login, cambio de contraseña y cierre de sesión | Servicios y endpoints de autenticación, con el cierre de sesión que revoca el token. | 3 | Darío | Done |
-|  |  | T134 | Implementar la gestión de cuentas por Recursos Humanos | Listar cuentas, cambiar el rol y restablecer la contraseña con una clave temporal. | 3 | Darío | Done |
-|  |  | T135 | Configurar la clave de firma del token y CORS | Leer la clave del token desde la configuración y definir los orígenes permitidos. | 2 | Darío | Done |
-|  |  | T136 | Leer los orígenes CORS desde cors.allowed-origins | Reemplazar el origen fijo por la propiedad configurable para el entorno desplegado. | 1 | Oscar | Done |
-|  |  | T137 | Sembrar una cuenta por cada colaborador activo | Crear las cuentas al iniciar el API a partir de los colaboradores activos. | 2 | Oscar | Done |
-|  |  | T138 | Consultar el estado del colaborador mediante la fachada de Workspace | Reemplazar la consulta directa a la tabla por la fachada de Workspace. | 2 | Oscar | Done |
-| TS03 | Respuesta de error estandarizada | T139 | Crear el manejador global de excepciones | Capturar las excepciones del API y devolverlas con una estructura única. | 3 | Oscar | Done |
-|  |  | T140 | Crear los ensambladores de respuesta compartidos | Unificar la construcción de las respuestas de éxito y de error. | 2 | Oscar | Done |
-|  |  | T141 | Documentar los códigos de respuesta por endpoint | Declarar los códigos 400, 404, 409 y 422 de cada operación en OpenAPI. | 2 | Oscar | Done |
-| TS04 | Paginación, filtrado y ordenamiento | T142 | Implementar filtros por parámetros de consulta | Permitir filtrar el listado de colaboradores por búsqueda, área, estado y cargo, ordenado por apellido. | 3 | Oscar | Done |
-| TS05 | Internacionalización de los mensajes del API | T143 | Configurar los mensajes y el idioma del API | Definir los archivos de mensajes y la configuración de idioma para responder en inglés y español. | 3 | Oscar | Done |
-|  |  | T144 | Agregar los mensajes de error de Payroll en español | Traducir los mensajes de valores inválidos, boletas y períodos. | 2 | Diana | Done |
-| TS06 | Despliegue de los productos digitales | T145 | Crear el Dockerfile del web service | Empaquetar el API en una imagen para desplegarla en Render. | 2 | Oscar | Done |
-|  |  | T146 | Crear la base de datos MySQL en Aiven | Crear el servicio MySQL del plan gratuito y obtener sus datos de conexión. | 2 | Oscar | Done |
-|  |  | T147 | Configurar el web service en Render | Conectar el repositorio, elegir Docker y la rama main, y definir la ruta de verificación de salud. | 3 | Oscar | Done |
-|  |  | T148 | Definir las variables de entorno del despliegue | Configurar el perfil, la conexión a la base de datos, los orígenes CORS y la estrategia de Hibernate. | 2 | Oscar | Done |
-|  |  | T149 | Apuntar la Web Application desplegada al API real | Cambiar la URL base de producción del frontend hacia el web service. | 2 | Diego | Done |
-|  | Tarea general (Workspace) | T150 | Modelar el dominio de Workspace | Value objects, entidades de área, cargo, asignación y documento, y el agregado Employee con sus eventos. | 5 | Oscar | Done |
-|  | Tarea general (Workspace) | T151 | Definir comandos, consultas y repositorios | Comandos y consultas del contexto y las interfaces de repositorio del dominio. | 3 | Oscar | Done |
-|  | Tarea general (Workspace) | T152 | Implementar la persistencia con JPA | Adaptadores que guardan y consultan las entidades en la base de datos. | 4 | Oscar | Done |
-|  | Tarea general (Workspace) | T153 | Implementar los servicios de comandos y consultas y la fachada | Servicios de aplicación y la fachada que usan los demás contextos. | 5 | Oscar | Done |
-|  | Tarea general (Workspace) | T154 | Crear controladores, recursos y ensambladores | Endpoints REST de empleados, áreas y cargos. | 5 | Oscar | Done |
-|  | Tarea general (Workspace) | T155 | Agregar reactivación, edición de documento y contrato, y edición de áreas y cargos | Endpoints adicionales que necesitaba la Web Application. | 3 | Oscar | Done |
-|  | Tarea general (Workspace) | T156 | Conectar la Web Application de Workspace con el web service | Reemplazar la API simulada por el API real en el contexto Workspace. | 4 | Oscar | Done |
-|  | Tarea general (Shared) | T157 | Crear el shared kernel del API | Value objects y tipos de resultado compartidos por los contextos. | 3 | Oscar | Done |
-|  | Tarea general (Shared) | T158 | Configurar la persistencia compartida | Infraestructura JPA y estrategia de nombres de tablas en snake_case y plural. | 3 | Oscar | Done |
-|  | Tarea general (Shared) | T159 | Reorganizar los paquetes de dominio de Benefits | Mover comandos y consultas bajo domain/model para respetar la estructura. | 1 | Oscar | Done |
-|  | Tarea general (IAM) | T160 | Conectar login, cuentas y cambio de contraseña con el API real | Reemplazar la API simulada en los flujos de identidad y acceso del frontend. | 4 | Oscar | Done |
-|  | Tarea general (Attendance) | T161 | Modelar el dominio de Attendance | Value objects, entidades Punch y WorkSchedule, agregado AttendanceRecord, comandos, consultas y eventos. | 5 | Darío | Done |
-|  | Tarea general (Attendance) | T162 | Implementar la persistencia con JPA | Entidades, repositorios y adaptadores de asistencia y horarios. | 4 | Darío | Done |
-|  | Tarea general (Attendance) | T163 | Implementar los servicios de asistencia | Servicios de comandos y consultas, el cierre diario y el manejo de colaboradores cesados. | 4 | Darío | Done |
-|  | Tarea general (Attendance) | T164 | Crear controladores, recursos y ensambladores | Endpoints de marcaciones, asistencia, reportes y horarios. | 4 | Darío | Done |
-|  | Tarea general (Attendance) | T165 | Integrar el frontend de Attendance con el backend | Reemplazar la API simulada en el contexto Attendance. | 3 | Darío | Done |
-|  | Tarea general (Request) | T166 | Modelar el dominio de Request | Value objects, entidades de tipo, campo e historial, agregado Request y eventos. | 5 | Diego | Done |
-|  | Tarea general (Request) | T167 | Definir comandos, consultas y repositorios | Comandos, consultas e interfaces de repositorio del contexto. | 3 | Diego | Done |
-|  | Tarea general (Request) | T168 | Implementar la persistencia con JPA | Adaptadores que guardan solicitudes y tipos de solicitud. | 4 | Diego | Done |
-|  | Tarea general (Request) | T169 | Implementar los servicios y la capa anticorrupción hacia Workspace | Servicios de comandos y consultas y ACL para obtener solicitantes y aprobadores. | 5 | Diego | Done |
-|  | Tarea general (Request) | T170 | Implementar los manejadores de eventos de Workspace | Reaccionar a los eventos de colaboradores para mantener las solicitudes consistentes. | 2 | Diego | Done |
-|  | Tarea general (Request) | T171 | Crear controladores, recursos y ensambladores | Endpoints de solicitudes, tipos de solicitud y acciones de aprobación. | 4 | Diego | Done |
-|  | Tarea general (Request) | T172 | Sembrar los tipos de solicitud por defecto | Cargar el catálogo inicial de tipos de solicitud al iniciar el API. | 2 | Diego | Done |
-|  | Tarea general (Request) | T173 | Integrar el frontend de Request con el web service | Alinear recursos, store y acciones de solicitudes con el contrato del API. | 5 | Diego | Done |
-|  | Tarea general (Request) | T174 | Resolver con el rol de IAM las solicitudes enrutadas a Recursos Humanos | Usar el rol de la sesión para saber quién atiende esas solicitudes. | 2 | Diego | Done |
-|  | Tarea general (Benefits) | T175 | Modelar el dominio de Benefits | Agregados BenefitAssignment y VacationBalance, entidades y value objects. | 5 | Salym | Done |
-|  | Tarea general (Benefits) | T176 | Definir comandos, consultas, repositorios y política de acumulación | Comandos y consultas del contexto y la política de acumulación de vacaciones. | 4 | Salym | Done |
-|  | Tarea general (Benefits) | T177 | Implementar los servicios, la ACL hacia Workspace y la fachada | Servicios de aplicación, ACL y la fachada del contexto. | 5 | Salym | Done |
-|  | Tarea general (Benefits) | T178 | Implementar la persistencia, la acumulación mensual y los datos iniciales | Adaptadores JPA, el programador de acumulación mensual y el catálogo inicial. | 5 | Salym | Done |
-|  | Tarea general (Benefits) | T179 | Crear controladores, recursos y ensambladores | Endpoints de tipos de beneficio, asignaciones y saldos de vacaciones. | 4 | Salym | Done |
-|  | Tarea general (Benefits) | T180 | Completar los comandos y consultas faltantes del dominio | Corregir el modelo con los comandos y consultas que no estaban definidos. | 1 | Salym | Done |
-|  | Tarea general (Benefits) | T181 | Conectar el contexto Benefits de la Web Application con el web service | Reemplazar la API simulada en beneficios y vacaciones. | 4 | Salym | Done |
-|  | Tarea general (Benefits) | T182 | Aplicar mejoras de UI/UX en Benefits | Ajustar las vistas según la revisión de interfaz y experiencia de uso. | 2 | Salym | Done |
-|  | Tarea general (Payroll) | T183 | Modelar el dominio de Payroll | Value objects, entidad de período, agregado Payslip, comandos, consultas y eventos. | 5 | Diana | Done |
-|  | Tarea general (Payroll) | T184 | Implementar la persistencia con JPA | Entidades, objetos embebidos, repositorios y adaptadores. | 4 | Diana | Done |
-|  | Tarea general (Payroll) | T185 | Implementar los servicios, el almacenamiento de archivos y la ACL hacia Workspace | Servicios de períodos y boletas, puerto de almacenamiento y ACL. | 5 | Diana | Done |
-|  | Tarea general (Payroll) | T186 | Crear controladores, recursos y ensambladores | Endpoints de períodos de pago y boletas. | 4 | Diana | Done |
-|  | Tarea general (Payroll) | T187 | Usar la URL del web service en las APIs de Payroll | Reemplazar la API simulada en el contexto Payroll del frontend. | 3 | Diana | Done |
-|  | Tarea general (Wellbeing) | T188 | Modelar el dominio de Wellbeing | Value objects, agregado Office, modelos de dispositivo y lectura, comandos y consultas. | 5 | Diana | Done |
-|  | Tarea general (Wellbeing) | T189 | Implementar la persistencia con JPA | Entidades, umbrales embebidos, repositorios y adaptadores. | 4 | Diana | Done |
-|  | Tarea general (Wellbeing) | T190 | Implementar los servicios de comandos y consultas | Servicios del contexto y las vistas de consulta. | 4 | Diana | Done |
-|  | Tarea general (Wellbeing) | T191 | Crear controladores, recursos y ensambladores | Endpoints de espacios, dispositivos, umbrales e histórico de lecturas. | 4 | Diana | Done |
-|  | Tarea general (Wellbeing) | T192 | Sembrar el inventario y simular las lecturas ambientales | Cargar los dispositivos al iniciar y generar lecturas programadas. | 4 | Diana | Done |
-|  | Tarea general (Wellbeing) | T193 | Integrar el frontend de Wellbeing con el web service | Reemplazar la API simulada y recargar los datos después de cada cambio. | 4 | Diana | Done |
+|  |  | T133 | Implementar la autenticación y la gestión de cuentas | Servicios y endpoints de login, cambio de contraseña y cierre de sesión que revoca el token, y la gestión de cuentas por Recursos Humanos (listar, cambiar rol y restablecer contraseña). | 6 | Darío | Done |
+|  |  | T136 | Preparar las cuentas para el entorno desplegado | Leer los orígenes CORS desde cors.allowed-origins, sembrar una cuenta por cada colaborador activo y consultar su estado mediante la fachada de Workspace. | 5 | Oscar | Done |
+| TS03 | Respuesta de error estandarizada | T139 | Crear el manejador global de excepciones y los ensambladores de respuesta | Capturar las excepciones del API y devolverlas con una estructura única, y unificar la construcción de las respuestas de éxito y de error. | 5 | Oscar | Done |
+| TS04 | Paginación, filtrado y ordenamiento | T142 | Implementar filtros y ordenamiento por parámetros de consulta | Permitir filtrar el listado de colaboradores por búsqueda, área, estado y cargo, ordenarlo por apellido y probar las combinaciones desde Swagger UI. | 4 | Oscar | Done |
+| TS05 | Internacionalización de los mensajes del API | T143 | Configurar los mensajes y el idioma del API | Definir los archivos de mensajes en inglés y español, la resolución del idioma por la cabecera Accept-Language y las traducciones de los mensajes compartidos. | 4 | Oscar | Done |
+| TS06 | Despliegue de los productos digitales | T145 | Crear el Dockerfile y la base de datos MySQL | Empaquetar el API en una imagen para Render y crear el servicio MySQL en Aiven con sus datos de conexión. | 4 | Oscar | Done |
+|  |  | T147 | Configurar el web service en Render | Conectar el repositorio, elegir Docker y la rama main, definir la ruta de verificación de salud y las variables de entorno (perfil, base de datos, CORS e Hibernate). | 5 | Oscar | Done |
+|  |  | T149 | Apuntar Swagger UI y la Web Application desplegada al API real | Corregir la URL del servidor de Swagger UI, cambiar la URL base de producción del frontend hacia el web service y verificar ambos en el entorno desplegado. | 4 | Diego | Done |
+| US01 a US07 | Identidad y acceso (IAM) | T160 | Conectar login, cuentas y cambio de contraseña con el API real | Reemplazar la API simulada en los flujos de identidad y acceso del frontend. | 4 | Oscar | Done |
+| US08 a US20 | Gestión del colaborador y la organización (Workspace) | T150 | Modelar el dominio de Workspace con sus comandos, consultas y repositorios | Value objects, entidades de área, cargo, asignación y documento, el agregado Employee con sus eventos, y las interfaces de repositorio. | 8 | Oscar | Done |
+|  |  | T152 | Implementar la persistencia con JPA | Adaptadores que guardan y consultan las entidades en la base de datos. | 4 | Oscar | Done |
+|  |  | T153 | Implementar los servicios de comandos y consultas y la fachada | Servicios de aplicación y la fachada que usan los demás contextos. | 5 | Oscar | Done |
+|  |  | T154 | Crear controladores, recursos y ensambladores | Endpoints REST de empleados, áreas y cargos, con la reactivación, la edición de documento y contrato, y la edición de áreas y cargos que necesitaba la Web Application. | 8 | Oscar | Done |
+|  |  | T156 | Conectar la Web Application de Workspace con el web service | Reemplazar la API simulada por el API real en el contexto Workspace. | 4 | Oscar | Done |
+| US21 a US25 | Control de asistencia (Attendance) | T161 | Modelar el dominio de Attendance | Value objects, entidades Punch y WorkSchedule, agregado AttendanceRecord, comandos, consultas y eventos. | 5 | Darío | Done |
+|  |  | T162 | Implementar la persistencia con JPA | Entidades, repositorios y adaptadores de asistencia y horarios. | 4 | Darío | Done |
+|  |  | T163 | Implementar los servicios de asistencia | Servicios de comandos y consultas, el cierre diario y el manejo de colaboradores cesados. | 4 | Darío | Done |
+|  |  | T164 | Crear los endpoints de Attendance e integrarlos con el frontend | Controladores, recursos y ensambladores de marcaciones, asistencia, reportes y horarios, y reemplazo de la API simulada en el contexto Attendance. | 7 | Darío | Done |
+| US26 a US36 | Gestión de solicitudes (Request) | T166 | Modelar el dominio de Request | Value objects, entidades de tipo, campo e historial, agregado Request y eventos. | 5 | Diego | Done |
+|  |  | T167 | Definir comandos, consultas y repositorios e implementar la persistencia | Comandos, consultas e interfaces de repositorio del contexto, y los adaptadores JPA que guardan solicitudes y tipos de solicitud. | 7 | Diego | Done |
+|  |  | T169 | Implementar los servicios, la capa anticorrupción y los manejadores de eventos | Servicios de comandos y consultas, ACL hacia Workspace para obtener solicitantes y aprobadores, y manejadores de los eventos de colaboradores. | 7 | Diego | Done |
+|  |  | T171 | Crear los endpoints de Request y sembrar los tipos de solicitud | Controladores, recursos y ensambladores de solicitudes, tipos y acciones de aprobación, y el catálogo inicial de tipos de solicitud. | 6 | Diego | Done |
+|  |  | T173 | Integrar el frontend de Request con el web service | Alinear recursos, store y acciones de solicitudes con el contrato del API y usar el rol de IAM para resolver las solicitudes enrutadas a Recursos Humanos. | 7 | Diego | Done |
+| US37 a US42 | Beneficios y vacaciones (Benefits) | T175 | Modelar el dominio de Benefits | Agregados BenefitAssignment y VacationBalance, entidades y value objects. | 5 | Salym | Done |
+|  |  | T176 | Definir comandos, consultas, repositorios y política de acumulación | Comandos y consultas del contexto, incluidos los que faltaban en el modelo, y la política de acumulación de vacaciones. | 5 | Salym | Done |
+|  |  | T177 | Implementar los servicios, la ACL hacia Workspace y la fachada | Servicios de aplicación, ACL y la fachada del contexto. | 5 | Salym | Done |
+|  |  | T178 | Implementar la persistencia, la acumulación mensual y los datos iniciales | Adaptadores JPA, el programador de acumulación mensual y el catálogo inicial. | 5 | Salym | Done |
+|  |  | T179 | Crear controladores, recursos y ensambladores | Endpoints de tipos de beneficio, asignaciones y saldos de vacaciones. | 4 | Salym | Done |
+|  |  | T181 | Conectar Benefits con el web service y aplicar mejoras de UI/UX | Reemplazar la API simulada en beneficios y vacaciones y ajustar las vistas según la revisión de interfaz. | 6 | Salym | Done |
+| US43 a US46 | Boletas y pagos (Payroll) | T183 | Modelar el dominio de Payroll | Value objects, entidad de período, agregado Payslip, comandos, consultas y eventos. | 5 | Diana | Done |
+|  |  | T184 | Implementar la persistencia con JPA | Entidades, objetos embebidos, repositorios y adaptadores. | 4 | Diana | Done |
+|  |  | T185 | Implementar los servicios, el almacenamiento de archivos y la ACL hacia Workspace | Servicios de períodos y boletas, puerto de almacenamiento, ACL y los mensajes de error de Payroll en español. | 7 | Diana | Done |
+|  |  | T186 | Crear los endpoints de Payroll y conectarlos con el frontend | Endpoints de períodos de pago y boletas, y uso de la URL del web service en las APIs de Payroll de la Web Application. | 7 | Diana | Done |
+| US47 a US51 | Bienestar laboral (Wellbeing) | T188 | Modelar el dominio de Wellbeing | Value objects, agregado Office, modelos de dispositivo y lectura, comandos y consultas. | 5 | Diana | Done |
+|  |  | T189 | Implementar la persistencia con JPA | Entidades, umbrales embebidos, repositorios y adaptadores. | 4 | Diana | Done |
+|  |  | T190 | Implementar los servicios de comandos y consultas | Servicios del contexto y las vistas de consulta. | 4 | Diana | Done |
+|  |  | T191 | Crear controladores, recursos y ensambladores | Endpoints de espacios, dispositivos, umbrales e histórico de lecturas. | 4 | Diana | Done |
+|  |  | T192 | Sembrar el inventario y simular las lecturas ambientales | Cargar los dispositivos al iniciar y generar lecturas programadas. | 4 | Diana | Done |
+|  |  | T193 | Integrar el frontend de Wellbeing con el web service | Reemplazar la API simulada y recargar los datos después de cada cambio. | 4 | Diana | Done |
+| — | Tarea transversal (Shared) | T157 | Crear el shared kernel y la persistencia compartida del API | Value objects y tipos de resultado compartidos, infraestructura JPA con nombres de tablas en snake_case y plural, y reorganización de los paquetes de dominio de Benefits. | 7 | Oscar | Done |
 
-*Nota.* Elaboración propia.
+*Nota.* Elaboración propia. Para cumplir con el rango de 4 a 8 horas por tarea, las tareas cortas de un mismo responsable y una misma historia se agruparon en una sola, que conserva el identificador de la primera, y las tareas T142, T143 y T149 se reestimaron a 4 horas al incluir su verificación.
 
-**Figura 238:** *Sprint Backlog 3 en Trello*
+**Figura 240:** *Sprint Backlog 3 en Trello*
 
-![Sprint Backlog 3 en Trello](assets\Chapter-5\sprint3-trello-backlog.png)
+![Sprint Backlog 3 en Trello](assets/Chapter-5/sprint3-trello-backlog.png)
 
 *Nota.* Elaboración propia.
 
@@ -3783,51 +3774,51 @@ En paralelo, a medida que cada módulo del API estuvo disponible, el equipo reem
 
 Durante este Sprint, el equipo de Performily conectó el Frontend Web Application de Flowboard con el RESTful API que se desarrolló. Con este cambio, la aplicación deja de usar la API simulada con JSON Server: los datos que se registran en cada módulo se guardan en la base de datos MySQL y son los mismos para todos los usuarios, y el acceso se controla con el inicio de sesión y el token que entrega el API. Las siguientes capturas muestran la aplicación desplegada funcionando con los datos del API real.
 
-**Figura 239:** *Web Application conectada al API, inicio de sesión*
+**Figura 241:** *Web Application conectada al API, inicio de sesión*
 
-![Web Application conectada al API, inicio de sesión](assets\Chapter-5\sprint3-webapp-01-login.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 240:** *Web Application conectada al API, gestión de colaboradores - vista recursos humanos*
-
-![Web Application conectada al API, gestión de colaboradores - vista recursos humanos](assets\Chapter-5\sprint3-webapp-02-colaboradores.png)
+![Web Application conectada al API, inicio de sesión](assets/Chapter-5/sprint3-webapp-01-login.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 241:** *Web Application conectada al API, organigrama - vista recursos humanos*
+**Figura 242:** *Web Application conectada al API, gestión de colaboradores - vista recursos humanos*
 
-![Web Application conectada al API, organigrama - vista recursos humanos](assets\Chapter-5\sprint3-webapp-03-organigrama.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 242:** *Web Application conectada al API, asistencia - vista recursos humanos*
-
-![Web Application conectada al API, asistencia - vista recursos humanos](assets\Chapter-5\sprint3-webapp-04-asistencia.png)
+![Web Application conectada al API, gestión de colaboradores - vista recursos humanos](assets/Chapter-5/sprint3-webapp-02-colaboradores.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 243:** *Web Application conectada al API, solicitudes - vista recursos humanos*
+**Figura 243:** *Web Application conectada al API, organigrama - vista recursos humanos*
 
-![Web Application conectada al API, solicitudes - vista recursos humanos](assets\Chapter-5\sprint3-webapp-05-solicitudes.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 244:** *Web Application conectada al API, beneficios y saldo de vacaciones - vista recursos humanos*
-
-![Web Application conectada al API, beneficios y saldo de vacaciones - vista recursos humanos](assets\Chapter-5\sprint3-webapp-06-beneficios.png)
+![Web Application conectada al API, organigrama - vista recursos humanos](assets/Chapter-5/sprint3-webapp-03-organigrama.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 245:** *Web Application conectada al API, boletas de pago - vista recursos humanos*
+**Figura 244:** *Web Application conectada al API, asistencia - vista recursos humanos*
 
-![Web Application conectada al API, boletas de pago - vista recursos humanos](assets\Chapter-5\sprint3-webapp-07-boletas.png)
+![Web Application conectada al API, asistencia - vista recursos humanos](assets/Chapter-5/sprint3-webapp-04-asistencia.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 246:** *Web Application conectada al API, bienestar laboral - vista recursos humanos*
+**Figura 245:** *Web Application conectada al API, solicitudes - vista recursos humanos*
 
-![Web Application conectada al API, bienestar laboral - vista recursos humanos](assets\Chapter-5\sprint3-webapp-08-bienestar.png)
+![Web Application conectada al API, solicitudes - vista recursos humanos](assets/Chapter-5/sprint3-webapp-05-solicitudes.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 246:** *Web Application conectada al API, beneficios y saldo de vacaciones - vista recursos humanos*
+
+![Web Application conectada al API, beneficios y saldo de vacaciones - vista recursos humanos](assets/Chapter-5/sprint3-webapp-06-beneficios.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 247:** *Web Application conectada al API, boletas de pago - vista recursos humanos*
+
+![Web Application conectada al API, boletas de pago - vista recursos humanos](assets/Chapter-5/sprint3-webapp-07-boletas.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 248:** *Web Application conectada al API, bienestar laboral - vista recursos humanos*
+
+![Web Application conectada al API, bienestar laboral - vista recursos humanos](assets/Chapter-5/sprint3-webapp-08-bienestar.png)
 
 *Nota.* Elaboración propia.
 
@@ -3963,63 +3954,63 @@ La documentación del API desplegado se encuentra en la siguiente dirección: ht
 
 En Swagger UI, el API aparece con el nombre Flowboard Platform y la especificación OAS 3.1 que se publica en /v3/api-docs. Los endpoints se agrupan por recurso y tienen el candado de los servicios protegidos, y el botón Authorize permite ingresar el token JWT para probarlos. A continuación se muestran los endpoints de cada bounded context.
 
-**Figura 247:** *Swagger UI del RESTful API de Flowboard: información general y endpoints de Positions*
+**Figura 249:** *Swagger UI del RESTful API de Flowboard: información general y endpoints de Positions*
 
-![Swagger UI del RESTful API de Flowboard: información general y endpoints de Positions](assets\Chapter-5\sprint3-swagger-01-info-positions.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 248:** *Swagger UI: endpoints de Payroll Periods y Areas*
-
-![Swagger UI: endpoints de Payroll Periods y Areas](assets\Chapter-5\sprint3-swagger-02-payroll-areas.png)
+![Swagger UI del RESTful API de Flowboard: información general y endpoints de Positions](assets/Chapter-5/sprint3-swagger-01-info-positions.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 249:** *Swagger UI: endpoints de Request Types*
+**Figura 250:** *Swagger UI: endpoints de Payroll Periods y Areas*
 
-![Swagger UI: endpoints de Request Types](assets\Chapter-5\sprint3-swagger-03-request-types.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 250:** *Swagger UI: endpoints de Requests*
-
-![Swagger UI: endpoints de Requests](assets\Chapter-5\sprint3-swagger-04-requests.png)
+![Swagger UI: endpoints de Payroll Periods y Areas](assets/Chapter-5/sprint3-swagger-02-payroll-areas.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 251:** *Swagger UI: endpoints de Benefits y Benefit Types*
+**Figura 251:** *Swagger UI: endpoints de Request Types*
 
-![Swagger UI: endpoints de Benefits y Benefit Types](assets\Chapter-5\sprint3-swagger-05-benefits.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 252:** *Swagger UI: endpoints de Payslips*
-
-![Swagger UI: endpoints de Payslips](assets\Chapter-5\sprint3-swagger-06-payslips.png)
+![Swagger UI: endpoints de Request Types](assets/Chapter-5/sprint3-swagger-03-request-types.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 253:** *Swagger UI: endpoints de Employees*
+**Figura 252:** *Swagger UI: endpoints de Requests*
 
-![Swagger UI: endpoints de Employees](assets\Chapter-5\sprint3-swagger-07-employees.png)
-
-*Nota.* Elaboración propia.
-
-**Figura 254:** *Swagger UI: endpoints de Wellbeing*
-
-![Swagger UI: endpoints de Wellbeing](assets\Chapter-5\sprint3-swagger-08-wellbeing.png)
+![Swagger UI: endpoints de Requests](assets/Chapter-5/sprint3-swagger-04-requests.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 255:** *Swagger UI: endpoints de Vacation Balances, Work Schedules e IAM*
+**Figura 253:** *Swagger UI: endpoints de Benefits y Benefit Types*
 
-![Swagger UI: endpoints de Vacation Balances, Work Schedules e IAM](assets\Chapter-5\sprint3-swagger-09-vacation-iam.png)
+![Swagger UI: endpoints de Benefits y Benefit Types](assets/Chapter-5/sprint3-swagger-05-benefits.png)
 
 *Nota.* Elaboración propia.
 
-**Figura 256:** *Swagger UI: endpoints de Attendance*
+**Figura 254:** *Swagger UI: endpoints de Payslips*
 
-![Swagger UI: endpoints de Attendance](assets\Chapter-5\sprint3-swagger-10-attendance.png)
+![Swagger UI: endpoints de Payslips](assets/Chapter-5/sprint3-swagger-06-payslips.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 255:** *Swagger UI: endpoints de Employees*
+
+![Swagger UI: endpoints de Employees](assets/Chapter-5/sprint3-swagger-07-employees.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 256:** *Swagger UI: endpoints de Wellbeing*
+
+![Swagger UI: endpoints de Wellbeing](assets/Chapter-5/sprint3-swagger-08-wellbeing.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 257:** *Swagger UI: endpoints de Vacation Balances, Work Schedules e IAM*
+
+![Swagger UI: endpoints de Vacation Balances, Work Schedules e IAM](assets/Chapter-5/sprint3-swagger-09-vacation-iam.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 258:** *Swagger UI: endpoints de Attendance*
+
+![Swagger UI: endpoints de Attendance](assets/Chapter-5/sprint3-swagger-10-attendance.png)
 
 *Nota.* Elaboración propia.
 
@@ -4029,49 +4020,49 @@ Durante este Sprint el equipo desplegó el RESTful API de Flowboard y su base de
 
 El primer paso fue crear la base de datos. Se ingresó a Aiven, una plataforma que ofrece bases de datos administradas, y se creó una cuenta.
 
-**Figura 257:** *Registro en Aiven*
+**Figura 259:** *Registro en Aiven*
 
-![Registro en Aiven](assets\Chapter-5\deploy3-01-aiven-registro.png)
+![Registro en Aiven](assets/Chapter-5/deploy3-01-aiven-registro.png)
 
 *Nota.* Elaboración propia.
 
 Después se completó el formulario de inicio con el nombre y el país, y el nombre del proyecto, que se llamó performily-web-service.
 
-**Figura 258:** *Formulario de inicio y nombre del proyecto en Aiven*
+**Figura 260:** *Formulario de inicio y nombre del proyecto en Aiven*
 
-![Formulario de inicio y nombre del proyecto en Aiven](assets\Chapter-5\deploy3-02-aiven-proyecto.png)
+![Formulario de inicio y nombre del proyecto en Aiven](assets/Chapter-5/deploy3-02-aiven-proyecto.png)
 
 *Nota.* Elaboración propia.
 
 Luego, en la página de inicio del proyecto, se eligió la opción Create service.
 
-**Figura 259:** *Página de inicio del proyecto en Aiven*
+**Figura 261:** *Página de inicio del proyecto en Aiven*
 
-![Página de inicio del proyecto en Aiven](assets\Chapter-5\deploy3-03-aiven-get-started.png)
+![Página de inicio del proyecto en Aiven](assets/Chapter-5/deploy3-03-aiven-get-started.png)
 
 *Nota.* Elaboración propia.
 
 Al hacer clic se mostraron los tipos de servicio disponibles y se eligió MySQL.
 
-**Figura 260:** *Selección del tipo de servicio MySQL en Aiven*
+**Figura 262:** *Selección del tipo de servicio MySQL en Aiven*
 
-![Selección del tipo de servicio MySQL en Aiven](assets\Chapter-5\deploy3-04-aiven-tipo-servicio.png)
+![Selección del tipo de servicio MySQL en Aiven](assets/Chapter-5/deploy3-04-aiven-tipo-servicio.png)
 
 *Nota.* Elaboración propia.
 
 En la configuración del servicio se seleccionó el nivel Free, que no tiene costo, con la nube de North America y el plan Free-1-1gb, de 1 CPU, 1 GB de RAM y 1 GB de almacenamiento. Con estas opciones se creó el servicio. Los datos de conexión del servicio (dirección, usuario y contraseña) se usan luego en las variables de entorno del API.
 
-**Figura 261:** *Configuración del servicio MySQL gratuito en Aiven*
+**Figura 263:** *Configuración del servicio MySQL gratuito en Aiven*
 
-![Configuración del servicio MySQL gratuito en Aiven](assets\Chapter-5\deploy3-05-aiven-mysql-free.png)
+![Configuración del servicio MySQL gratuito en Aiven](assets/Chapter-5/deploy3-05-aiven-mysql-free.png)
 
 *Nota.* Elaboración propia.
 
 El segundo paso fue desplegar el API. Para esto el repositorio flowboard-web-service tiene un archivo Dockerfile que empaqueta la aplicación. En Render se creó un nuevo Web Service y se seleccionó el repositorio Performily-OpenSource/flowboard-web-service. Render detectó el uso de Docker y completó algunos campos por sí mismo. Se dejó el nombre flowboard-web-service, el lenguaje Docker, la rama main y la región Virginia (US East).
 
-**Figura 262:** *Configuración del Web Service en Render*
+**Figura 264:** *Configuración del Web Service en Render*
 
-![Configuración del Web Service en Render](assets\Chapter-5\deploy3-06-render-servicio.png)
+![Configuración del Web Service en Render](assets/Chapter-5/deploy3-06-render-servicio.png)
 
 *Nota.* Elaboración propia.
 
@@ -4092,35 +4083,35 @@ Después se agregaron las variables de entorno, que contienen la configuración 
 
 *Nota.* Elaboración propia.
 
-**Figura 263:** *Variables de entorno del Web Service en Render*
+**Figura 265:** *Variables de entorno del Web Service en Render*
 
-![Variables de entorno del Web Service en Render](assets\Chapter-5\deploy3-07-render-variables.png)
+![Variables de entorno del Web Service en Render](assets/Chapter-5/deploy3-07-render-variables.png)
 
 *Nota.* Elaboración propia.
 
 En la sección Advanced se definió la ruta de verificación de salud (Health Check Path) como /v3/api-docs. Render consulta periódicamente esta ruta para comprobar que el servicio está activo, y responde porque es la ruta donde el API publica su especificación OpenAPI. El servicio se creó con el plan gratuito, de 0.1 CPU y 512 MB de RAM, y se inició con la opción Deploy web service.
 
-**Figura 264:** *Ruta de verificación de salud y opciones avanzadas en Render*
+**Figura 266:** *Ruta de verificación de salud y opciones avanzadas en Render*
 
-![Ruta de verificación de salud y opciones avanzadas en Render](assets\Chapter-5\deploy3-08-render-health-check.png)
+![Ruta de verificación de salud y opciones avanzadas en Render](assets/Chapter-5/deploy3-08-render-health-check.png)
 
 *Nota.* Elaboración propia.
 
 Cuando terminó la construcción de la imagen, el servicio quedó en estado Live y Render entregó la dirección pública https://flowboard-web-service.onrender.com. Como se usa el plan gratuito, la instancia se suspende por inactividad y la primera solicitud después de ese tiempo puede demorar 50 segundos o más. Al iniciar, el API prepara las tablas en la base de datos según la estrategia de Hibernate configurada y carga los datos iniciales: una cuenta por cada colaborador activo, el catálogo de beneficios, los tipos de solicitud por defecto y el inventario de dispositivos del módulo de bienestar.
 
-**Figura 265:** *Estado Live del Web Service en Render*
+**Figura 267:** *Estado Live del Web Service en Render*
 
-![Estado Live del Web Service en Render](assets\Chapter-5\sprint3-deploy-render-live.png)
+![Estado Live del Web Service en Render](assets/Chapter-5/sprint3-deploy-render-live.png)
 
 *Nota.* Elaboración propia.
 
-Al ingresar a la dirección que entregó Render, https://flowboard-web-service.onrender.com/swagger-ui/index.html, se muestra la documentación del API funcionando, como se vio en la Figura 247.
+Al ingresar a la dirección que entregó Render, https://flowboard-web-service.onrender.com/swagger-ui/index.html, se muestra la documentación del API funcionando, como se vio en la Figura 249.
 
 Finalmente, se conectó la Web Application desplegada con el API. En el repositorio de la aplicación se configuró la URL de producción del API y se mantuvo la URL de la API simulada para el entorno de desarrollo. Con el cambio, Vercel volvió a desplegar la aplicación. Además, en CORS_ALLOWED_ORIGINS se definió el origen de la Web Application de Vercel para que el API acepte sus peticiones. Para comprobar que ambos servicios están conectados, se abrió la consola del navegador y se cargaron los datos de un colaborador. En la consola se observa la solicitud hacia el API desplegado en Render.
 
-**Figura 266:** *Solicitud hacia el API desplegado en Render*
+**Figura 268:** *Solicitud hacia el API desplegado en Render*
 
-![Solicitud hacia el API desplegado en Render](assets\Chapter-5\sprint3-deploy-network-request.png)
+![Solicitud hacia el API desplegado en Render](assets/Chapter-5/sprint3-deploy-network-request.png)
 
 *Nota.* Elaboración propia.
 
@@ -4137,21 +4128,292 @@ Durante este Sprint, el equipo se enfocó en desarrollar el backend de Flowboard
 - Aporte de los cinco integrantes: La vista Contributors muestra commits de los cinco integrantes en el repositorio del API. La mayor parte se concentró en la semana del 26 de octubre, cuando se desarrollaron Benefits, Attendance, Payroll, Wellbeing e IAM.
 - Despliegue: Se aprendió a separar la configuración del código con variables de entorno y a usar una ruta de verificación de salud para que la plataforma compruebe que el servicio está activo.
 
-**Figura 267:** *Analíticos de colaboración del Sprint 3: vista Contributors del RESTful API.*
+**Figura 269:** *Analíticos de colaboración del Sprint 3: vista Contributors del RESTful API.*
 
-![Analíticos de colaboración del Sprint 3: vista Contributors del RESTful API.](assets\Chapter-5\sprint3-insights-contributors.png)
+![Analíticos de colaboración del Sprint 3: vista Contributors del RESTful API.](assets/Chapter-5/sprint3-insights-contributors.png)
+
+*Nota.* Captura de la pestaña Insights del repositorio del RESTful API. Elaboración propia.
+
+**Figura 270:** *Commits del grupo en el repositorio del RESTful API: vista Commits.*
+
+![Commits del grupo en el repositorio del RESTful API: vista Commits.](assets/Chapter-5/sprint3-insights-commits.png)
 
 *Nota.* Captura de la pestaña Insights del repositorio del RESTful API. Elaboración propia.
 
-**Figura 268:** *Commits del grupo en el repositorio del RESTful API: vista Commits.*
+### 5.2.4. Sprint 4
 
-![Commits del grupo en el repositorio del RESTful API: vista Commits.](assets\Chapter-5\sprint3-insights-commits.png)
+#### 5.2.4.1. Sprint Planning 4
 
-*Nota.* Captura de la pestaña Insights del repositorio del RESTful API. Elaboración propia.
+En esta sección se presenta el resumen de la reunión de planificación del Sprint 4, el último sprint del proyecto. En la reunión el equipo revisó lo que se logró en el Sprint 3, los problemas que salieron en la validación y en la evaluación heurística, y las observaciones de la rúbrica del AV2. Con esa información se definió que el Sprint 4 se enfocaría en completar el Frontend Web Application y dejarlo adaptado al 100% con el RESTful API, en lugar de agregar funcionalidades nuevas.
+
+**Tabla 34:** *Planificación del Sprint 4*
+
+| Sprint # | Sprint 4 |
+| --- | --- |
+| Sprint Planning Background |   |
+| Date | 2026-11-15 |
+| Time | 05:00 PM |
+| Location | Discord (Virtual) |
+| Prepared By | Diaz Villalba, Diego Alonso |
+| Attendees (to planning meeting) | Ávila De La Cruz, Darío Fabián / Diaz Villalba, Diego Alonso / Galvez Meza, Salym Pool / Li Gayoso, Diana Carolina / Vasquez Llave, Oscar Lizandro |
+| Sprint 3 Review Summary | En el Sprint 3 se desarrolló el RESTful API de Flowboard con Spring Boot, con 115 endpoints documentados con OpenAPI y Swagger UI y protegidos con JWT. El API se desplegó en Render con una base de datos MySQL en Aiven, y la Web Application desplegada en Vercel dejó de usar la API simulada. Además, se realizaron cinco entrevistas de validación con los dos segmentos y una evaluación heurística que encontró 10 problemas de usabilidad. |
+| Sprint 3 Retrospective Summary | Como acierto, el equipo destacó que integrar el frontend con el API contexto por contexto permitió detectar a tiempo errores como el origen de CORS y el servidor de Swagger UI. Como oportunidad de mejora, se identificó que algunas vistas seguían pensadas para la API simulada: el inicio de RR. HH. mostraba poca información, el menú lateral ocupaba mucho espacio, el historial de solicitudes no permitía ver el detalle completo y los listados largos no tenían una paginación clara. También se tomaron en cuenta los problemas de la evaluación heurística, como el enlace "Olvidé mi contraseña" que no llevaba a ninguna parte y la campana de notificaciones sin datos, y las observaciones de la rúbrica sobre las secciones del Landing Page y la estimación de las tareas entre 4 y 8 horas. |
+| Sprint Goal & User Stories |   |
+| Sprint 4 Goal | Our focus is on completar el Frontend Web Application de Flowboard y dejarlo adaptado al 100% al RESTful API, mejorando el dashboard de Recursos Humanos, la organización de los menús, la presentación del historial de solicitudes y la paginación de los listados, y completar las secciones del Landing Page. We believe it delivers una versión final de los productos digitales en la que el personal de Recursos Humanos y los colaboradores encuentran más rápido la información que necesitan. This will be confirmed when un usuario de cada rol puede revisar el dashboard, abrir el detalle de una solicitud desde la bandeja o desde su historial y recorrer los listados paginados en la aplicación desplegada, usando solo los datos del API. |
+| Sprint 4 Velocity | El equipo mantuvo su capacidad de trabajo y planificó el sprint en horas: 19 tareas con un total de 102 horas. |
+| Sum of Story Points | 0 Story Points nuevos. Las User Stories que se trabajan en este sprint ya se contabilizaron en los Sprints 1 y 2, y en el Sprint 4 se completan y mejoran sus vistas. |
+
+*Nota.* Elaboración propia.
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección se presenta la distribución de responsabilidades del Sprint 4. Como el trabajo del sprint fue completar la Web Application y el Landing Page, los aspectos que se tomaron en cuenta son el Landing Page y los módulos del frontend por bounded context: IAM, Workspace, Attendance, Request, Benefits, Payroll y Wellbeing, más Shared, donde se concentran el dashboard, el menú lateral, la barra superior y la paginación que usan todos los módulos. Cada integrante mantuvo el liderazgo de los contextos que desarrolló en los sprints anteriores.
+
+**Tabla 35:** *Leadership-and-Collaboration Matrix del Sprint 4*
+
+| Team Member (Last Name, First Name) | GitHub Username | Landing Page | IAM | Workspace | Attendance | Request | Benefits | Payroll | Wellbeing | Shared |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ávila De La Cruz, Darío Fabián | Darioout | C | L | C | L | C | C | C | C | C |
+| Diaz Villalba, Diego Alonso | DiazVillalbaDiego | C | C | C | C | L | C | C | C | C |
+| Galvez Meza, Salym Pool | SalymGalvez21 | C | C | C | C | C | L | C | C | C |
+| Li Gayoso, Diana Carolina | peruvianMiau | C | C | C | C | C | C | L | L | C |
+| Vasquez Llave, Oscar Lizandro | oscarlizandro | L | C | L | C | C | C | C | C | L |
+
+*Nota.* Elaboración propia.
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El objetivo principal del Sprint 4 fue completar el Frontend Web Application y el Landing Page para la versión final del producto. Las tareas de este sprint se vinculan con las User Stories que mejoran, que ya se contabilizaron en sprints anteriores, y las tareas que afectan a todos los módulos, como el menú lateral o la paginación, se registran como tareas transversales. Cada tarea está estimada entre 4 y 8 horas. A continuación se presenta el tablero del sprint en Trello y la tabla con las historias, las tareas, la estimación, el responsable y el estado en que quedaron al cerrar el sprint.
+
+**Figura 271:** *Sprint Backlog 4 en Trello*
+
+![Sprint Backlog 4 en Trello](assets/Chapter-5/sprint4-trello-backlog.png)
+
+*Nota.* Elaboración propia.
+
+Enlace de Trello: https://trello.com/b/WFxtBRBx/flowboard-sprint-backlog-4
+
+**Tabla 36:** *Sprint Backlog 4: User Stories y tareas*
+
+| Sprint # | Sprint 4 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| User Story |  | Work-Item / Task |  |  |  |  |  |
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status (To-do / InProcess / To-Review / Done) |
+| US04 | Cierre de sesión | T194 | Mostrar el correo de la cuenta y mejorar el cierre de sesión | Guardar el correo de la cuenta en la sesión, mostrarlo en el menú de perfil de la barra superior y darle estilo a la opción de cerrar sesión. | 4 | Darío | Done |
+| US06 | Restablecimiento de contraseña | T195 | Crear la vista "Olvidé mi contraseña" | Crear la vista que explica cómo pedir una contraseña temporal a Recursos Humanos, con su ruta, sus textos en inglés y español y el enlace desde el inicio de sesión. | 4 | Darío | Done |
+| US12 | Consulta del organigrama general | T196 | Mostrar el organigrama como un árbol con sangría | Presentar a los subordinados de cada colaborador en forma de árbol con sangría para que la jerarquía se lea con facilidad. | 5 | Oscar | Done |
+| US22 | Consulta del historial de asistencia propio | T197 | Mejorar el diálogo de justificación de asistencia | Reorganizar el diálogo en el que el colaborador justifica un registro de asistencia para que los datos y el motivo se entiendan mejor. | 4 | Darío | Done |
+| US24 | Reporte de asistencia por área | T198 | Rediseñar el dashboard de Recursos Humanos | Agregar el encabezado de página, la franja de indicadores (KPI) y el gráfico de asistencia por día en el inicio de Recursos Humanos. | 8 | Oscar | Done |
+|  |  | T199 | Exportar a CSV los reportes de asistencia | Agregar la exportación a CSV en los registros, el resumen y las horas trabajadas de asistencia. | 6 | Darío | Done |
+| US30 | Seguimiento de solicitudes propias | T200 | Mostrar el detalle de la solicitud en "Mis solicitudes" | Usar el diálogo de detalle en el historial del colaborador, con la cabecera y las acciones fijas y la línea de tiempo de estados. | 6 | Diego | Done |
+| US32 | Bandeja de solicitudes por atender | T201 | Crear el diálogo de detalle de la solicitud en la bandeja | Crear el diálogo que muestra los datos, los campos, los adjuntos y el historial de la solicitud, con las acciones de aprobación, y abrirlo desde la bandeja. | 8 | Diego | Done |
+| US44 | Consulta de boletas propias | T202 | Ajustar el filtro de boletas y traducir la paginación | Ocultar los separadores del selector de períodos y agregar las etiquetas de paginación en inglés y español. | 4 | Diana | Done |
+| US45 | Control del estado de pago | T203 | Paginar las boletas y abrir el visor desde el nombre del colaborador | Usar la paginación compartida en la lista de boletas y abrir el visor de la boleta al hacer clic en el nombre del colaborador. | 5 | Diana | Done |
+| US46 | Reporte de pagos por área y período | T204 | Crear la paginación compacta compartida y aplicarla en los pagos | Crear el componente de paginación compacta con separadores de páginas en Shared y usarlo en el listado de pagos. | 6 | Diana | Done |
+| US54 | Presentación de funcionalidades | T205 | Agregar al Landing Page las secciones del producto y de las entrevistas | Agregar la sección About-the-Product con el video y la sección de entrevistas de validación, con sus estilos. | 6 | Oscar | Done |
+|  |  | T206 | Agregar la sección del equipo y las animaciones | Agregar la sección del equipo con las fotos de los integrantes y el video About-the-Team, y las animaciones de aparición de las nuevas secciones. | 5 | Oscar | Done |
+| US55 | Cambio de idioma del sitio | T207 | Traducir las nuevas secciones del Landing Page | Agregar los textos en español de las secciones del producto, de las entrevistas y del equipo. | 4 | Oscar | Done |
+| — | Tarea transversal (Shared) | T208 | Crear el menú lateral compacto y plegable | Permitir plegar el menú lateral, mostrarlo en modo compacto y traducir los títulos de sus secciones. | 6 | Oscar | Done |
+|  |  | T209 | Simplificar la barra superior | Quitar la búsqueda y la campana de notificaciones sin datos, agregar el camino de navegación y alinear la barra con el menú lateral. | 4 | Oscar | Done |
+|  |  | T210 | Unificar el diseño de las páginas | Usar páginas de ancho completo y unificar las pestañas y los controles de filtro en todos los módulos. | 5 | Oscar | Done |
+|  |  | T211 | Aplicar la paginación compacta en todos los listados | Mostrar la paginación compacta con puntos suspensivos en todas las listas de la aplicación. | 4 | Oscar | Done |
+| — | Tarea transversal (Informe) | T212 | Aplicar las correcciones del AV2 y redactar el Sprint 4 en el informe | Reestimar el Sprint Backlog 3, corregir los nombres y la ubicación de los videos, la numeración de figuras y tablas, y redactar las secciones del Sprint 4. | 8 | Diego | Done |
+
+*Nota.* Elaboración propia.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante este Sprint, el equipo se enfocó en completar el Frontend Web Application y el Landing Page. En la Web Application cada integrante trabajó sobre los módulos que lidera. Primero se simplificó la barra superior y se creó el menú lateral compacto, que cambian la organización de los menús en toda la aplicación. Luego se rediseñó el dashboard de Recursos Humanos, se unificó el diseño de las páginas y se agregó una paginación compacta que se reutiliza en todos los listados. En paralelo, IAM agregó la vista "Olvidé mi contraseña" y mostró el correo de la cuenta en el menú de perfil, Attendance agregó la exportación a CSV, Payroll aplicó la paginación compartida en pagos y boletas, Workspace presentó el organigrama como árbol y Request agregó el diálogo de detalle en la bandeja y en el historial de solicitudes. En el Landing Page se agregaron las secciones del producto, de las entrevistas de validación y del equipo.
+
+En el RESTful API no fue necesario agregar ni modificar endpoints, porque las mejoras usan los servicios que ya se desarrollaron en el Sprint 3. Por eso el repositorio flowboard-web-service no tiene commits en este sprint. A continuación se presentan los commits que evidencian el trabajo realizado durante el Sprint 4.
+
+**Tabla 37:** *Commits del repositorio de la Web Application en el Sprint 4*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| Performily-OpenSource/flowboard-web-application | develop | ca016f5 | fix(attendance): fix employee column header translation | — | 11/11/2026 |
+| Performily-OpenSource/flowboard-web-application | attendance | 732012c | refactor(attendance): Improve justification dialog | — | 24/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | 04caf78 | style(shared): simplify toolbar - remove search and notifications, add breadcrumb and align with sidebar | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | attendance | ec818fb | feat(iam): store account email in session | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | attendance | 7e4c17e | fix(iam): show email and styled sign out | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | attendance | 1ab0bb9 | feat(iam): add forgot-password view | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | attendance | 6b18035 | fix(): simplify toolbar profile menu | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | 33374bc | feat(shared): add collapsible compact sidebar and translate section titles | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | refactor/payroll-II | b188aa6 | feat(shared): add compact pagination with page gaps. | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | refactor/payroll-II | 45fc2e8 | feat(payroll): use shared pagination for payroll list | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | refactor/payroll-II | d267971 | feat(payroll): use shared pagination for payslips | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | refactor/payroll-II | 43c1703 | feat(payroll): make payroll employee names open payslip viewer | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | refactor/payroll-II | 8ebaa55 | feat(payroll): hide spans in payslip filter selector | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | refactor/payroll-II | 7b1aa98 | feat(i18n): add payslip pagination labels | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | cd81b44 | feat(shared): add collapsible compact sidebar with translated section titles | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | 15d81cd | feat(dashboard): redesign HR home with page header, KPI strip and attendance by day chart | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | 5d36617 | style: use full-width pages, unify tabs and filter controls across modules | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | 269a395 | feat(shared): show compact pagination with ellipsis in every list | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | f5023b1 | feat(workspace): show subordinates as an indented tree in the organization chart | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | develop | 9410f55 | style(shared): remove duplicated page-gap rule after merge | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | attendance | 106293f | feat(attendance): export to CSV | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-web-application | request | 058b595 | feat(request): add detail dialog to the request inbox | — | 28/11/2026 |
+| Performily-OpenSource/flowboard-web-application | request | 17d9ff9 | feat(request): fixed header and actions in detail dialog and use it in my requests | — | 28/11/2026 |
+
+*Nota.* Elaboración propia a partir del historial del repositorio https://github.com/Performily-OpenSource/flowboard-web-application.
+
+**Tabla 38:** *Commits del repositorio del Landing Page en el Sprint 4*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| Performily-OpenSource/flowboard-landing-page | feature/about-sections | 892854e | feat(assets): add team member photos | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-landing-page | feature/about-sections | 31aad65 | style: add showcase, video and team member styles and keep header buttons on one line | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-landing-page | feature/about-sections | a730260 | feat(animations): add reveal and hover animations for product, interviews and team sections | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-landing-page | feature/about-sections | 96f2d4d | feat(i18n): add spanish translations for product, interviews and team sections | — | 26/11/2026 |
+| Performily-OpenSource/flowboard-landing-page | feature/about-sections | 71650b5 | feat(index): add about the product, validation interviews and about the team sections | — | 26/11/2026 |
+
+*Nota.* Elaboración propia a partir del historial del repositorio https://github.com/Performily-OpenSource/flowboard-landing-page.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Durante este Sprint, el equipo de Performily completó la versión final del Frontend Web Application y del Landing Page. En la Web Application, el personal de Recursos Humanos ahora ve al ingresar un dashboard con los indicadores principales y la asistencia por día, navega con un menú lateral que se puede plegar y revisa el detalle completo de cada solicitud sin salir de la bandeja. El colaborador puede ver el detalle de sus solicitudes desde su historial y, si olvida su contraseña, encuentra en la aplicación los pasos para pedir una temporal. Los listados largos, como los de boletas y pagos, usan la misma paginación compacta. En el Landing Page se agregaron las secciones del producto con el video About-the-Product, de las entrevistas de validación y del equipo con el video About-the-Team. Las siguientes capturas muestran los productos desplegados con los datos del RESTful API.
+
+**Figura 272:** *Web Application, dashboard de Recursos Humanos con indicadores y asistencia por día*
+
+![Web Application, dashboard de Recursos Humanos](assets/Chapter-5/sprint4-webapp-01-dashboard.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 273:** *Web Application, menú lateral compacto y barra superior simplificada*
+
+![Web Application, menú lateral compacto](assets/Chapter-5/sprint4-webapp-02-menu.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 274:** *Web Application, organigrama en forma de árbol*
+
+![Web Application, organigrama en forma de árbol](assets/Chapter-5/sprint4-webapp-03-organigrama.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 275:** *Web Application, detalle de una solicitud desde la bandeja - vista recursos humanos*
+
+![Web Application, detalle de una solicitud desde la bandeja](assets/Chapter-5/sprint4-webapp-04-detalle-solicitud.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 276:** *Web Application, historial de solicitudes con su detalle - vista colaborador*
+
+![Web Application, historial de solicitudes](assets/Chapter-5/sprint4-webapp-05-mis-solicitudes.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 277:** *Web Application, exportación a CSV de los reportes de asistencia*
+
+![Web Application, exportación a CSV](assets/Chapter-5/sprint4-webapp-06-asistencia-csv.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 278:** *Web Application, boletas de pago con la paginación compacta*
+
+![Web Application, boletas de pago con paginación](assets/Chapter-5/sprint4-webapp-07-boletas.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 279:** *Web Application, vista "Olvidé mi contraseña"*
+
+![Web Application, vista Olvidé mi contraseña](assets/Chapter-5/sprint4-webapp-08-olvide-contrasena.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 280:** *Landing Page, sección About-the-Product*
+
+![Landing Page, sección About-the-Product](assets/Chapter-5/sprint4-landing-01-producto.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 281:** *Landing Page, sección de entrevistas de validación*
+
+![Landing Page, sección de entrevistas de validación](assets/Chapter-5/sprint4-landing-02-entrevistas.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 282:** *Landing Page, sección del equipo con el video About-the-Team*
+
+![Landing Page, sección del equipo](assets/Chapter-5/sprint4-landing-03-equipo.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 283:** *Landing Page, contacto y pie de página*
+
+![Landing Page, contacto y pie de página](assets/Chapter-5/sprint4-landing-04-contacto.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 284:** *Landing Page en vista móvil*
+
+![Landing Page en vista móvil](assets/Chapter-5/sprint4-landing-05-responsive.png)
+
+*Nota.* Elaboración propia.
+
+Enlace del video de navegación del Sprint 4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412663_upc_edu_pe/IQBqvAtCZFXKQql_b9DkXsGqAU369L16A6SXgFrTsXJDJvE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=14Dskl
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En el Sprint 4 el RESTful API mantuvo los 115 endpoints documentados con OpenAPI en el Sprint 3, y no fue necesario agregar ni modificar ninguno, porque las mejoras de la Web Application usan los servicios que ya existían. Por eso no hay commits de documentación en este sprint. En la siguiente tabla se presentan los endpoints que consumen las vistas que se mejoraron en este sprint, con el verbo HTTP, la sintaxis de llamada, sus parámetros y un ejemplo de la respuesta. Todos requieren el token JWT en la cabecera Authorization.
+
+**Tabla 39:** *Endpoints consumidos por las vistas mejoradas en el Sprint 4*
+
+| Vista que lo usa | Verbo | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response |
+| --- | --- | --- | --- | --- | --- |
+| Dashboard de RR. HH. y exportación a CSV | GET | `/api/v1/attendance/employees/{employeeId}?from=2025-01-01&to=2027-12-31` | `employeeId` (path), `from` y `to` (query, fechas en formato AAAA-MM-DD) | `[{"id": 15, "employeeId": 3, "workDate": "2026-11-20", "checkInTime": "2026-11-20T08:58:00", "checkOutTime": "2026-11-20T18:02:00", "workedHours": 8.0, "overtimeHours": 0.0, "status": "ON_TIME", "justificationReason": null}]` | 200 OK con la lista de registros de asistencia del colaborador en el rango. La aplicación agrupa estos registros para el gráfico de asistencia por día y los convierte en filas del archivo CSV. |
+| Organigrama en árbol | GET | `/api/v1/employees/organization-chart` | Ninguno | `[{"employeeId": 1, "fullName": "María Quispe Rojas", "positionTitle": "Jefa de RR.HH.", "areaName": "Recursos Humanos", "subordinates": [{"employeeId": 4, "fullName": "Luis Ramos Vega", "positionTitle": "Analista", "areaName": "Recursos Humanos", "subordinates": []}]}]` | 200 OK con los nodos del organigrama. Cada nodo trae sus subordinados directos, lo que permite dibujar el árbol con sangría. |
+| Detalle de la solicitud en la bandeja | GET | `/api/v1/requests/pending-approval?approverId=2` y `/api/v1/requests/pending-approval/hr-staff` | `approverId` (query, obligatorio en la bandeja del jefe directo) y `requestTypeId` (query, opcional, filtra por tipo) | `[{"id": 1, "requesterId": 3, "requestTypeName": "Vacaciones", "status": "IN_PROGRESS", "startDate": "2026-10-12", "endDate": "2026-10-16", "requestedDays": 5, "approverType": "DIRECT_MANAGER", "fieldValues": [], "attachments": [], "history": [...]}]` | 200 OK con las solicitudes que le toca resolver al usuario. El diálogo de detalle muestra los datos, los campos, los adjuntos y el historial de cada una. |
+| Detalle de la solicitud en "Mis solicitudes" | GET | `/api/v1/requests/me?requesterId=3` | `requesterId` (query, obligatorio) y `status` (query, opcional, filtra por estado) | Misma estructura que el ejemplo anterior | 200 OK con las solicitudes del colaborador autenticado y su historial de estados, que se muestra como línea de tiempo en el diálogo. |
+| Acciones del diálogo de detalle | POST | `/api/v1/requests/{requestId}/approve`, `/reject`, `/return-for-review` y `/cancel` | `requestId` (path) y en el cuerpo `{"actorId": 2, "comment": "Adjunta el descanso médico firmado"}`; el comentario es el motivo en el rechazo y la devolución | Solicitud con el nuevo estado, por ejemplo `{"id": 1, "status": "APPROVED", ...}` | 200 OK con la solicitud actualizada; si la acción no está permitida en el estado actual, el API responde 409 o 422 con la respuesta de error estandarizada. |
+| Pagos y boletas paginados | GET | `/api/v1/payslips?payrollPeriodId=3` y `/api/v1/payslips/me?year=2026` | `payrollPeriodId` y el estado de pago (query, opcionales) en la lista de RR. HH.; `year` (query, opcional) en las boletas propias. La paginación compacta se aplica en la aplicación | `[{"id": 1, "employeeId": 12, "employeeName": "Luis Ramos Vega", "periodLabel": "Agosto 2026", "fileName": "boleta-2026-08.pdf", "netAmount": 3450.00, "netCurrency": "PEN", ...}]` | 200 OK con las boletas. La aplicación las divide en páginas y abre el visor con la URL del archivo al hacer clic en el nombre del colaborador. |
+
+*Nota.* Elaboración propia a partir de los controladores y recursos del repositorio https://github.com/Performily-OpenSource/flowboard-web-service.
+
+La documentación desplegada se mantiene en https://flowboard-web-service.onrender.com/swagger-ui/index.html. Las capturas de la interacción con Swagger UI de los endpoints de Requests, Employees, Payslips y Attendance se presentaron en la sección 5.2.3.6 y siguen vigentes, porque esos endpoints no cambiaron.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 no se crearon cuentas ni recursos nuevos en la nube, porque los tres productos ya estaban desplegados. El trabajo de despliegue consistió en publicar la versión final de cada uno. La Web Application está conectada a Vercel, que despliega de forma automática cada vez que se integran cambios en la rama main, así que al integrar las ramas del sprint se generó el despliegue de la versión final. El Landing Page se publica con GitHub Pages desde la rama main, y al integrar la rama feature/about-sections se publicaron las nuevas secciones. El RESTful API en Render y la base de datos en Aiven se mantuvieron con la misma configuración del Sprint 3, porque no tuvieron cambios.
+
+**Figura 285:** *Despliegue de la versión final de la Web Application en Vercel*
+
+![Despliegue de la versión final en Vercel 1](assets/Chapter-5/sprint4-deploy-01-vercel-1.png)
+![Despliegue de la versión final en Vercel 2](assets/Chapter-5/sprint4-deploy-01-vercel-2.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 286:** *Publicación de la versión final del Landing Page en GitHub Pages*
+
+![Publicación del Landing Page en GitHub Pages](assets/Chapter-5/sprint4-deploy-02-github-pages.png)
+
+*Nota.* Elaboración propia.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante este Sprint, el equipo se enfocó en terminar el producto, y el trabajo dejó aprendizajes sobre cómo cerrar un proyecto entre varias personas.
+
+- Trabajo sobre componentes compartidos: El menú lateral, la barra superior y la paginación afectan a todos los módulos, por lo que se desarrollaron en Shared y cada integrante los reutilizó en su contexto. En el caso de la paginación, Payroll la creó primero y luego se aplicó en todos los listados.
+- Integración de ramas: Cada integrante trabajó en su rama (attendance, refactor/payroll-II y request en la Web Application, y feature/about-sections en el Landing Page) y la integró a develop. Al integrar aparecieron reglas de estilo duplicadas, que se corrigieron con un commit propio.
+- Mejora continua a partir de la validación: Varias tareas del sprint salieron de la evaluación heurística del Sprint 3, como la vista "Olvidé mi contraseña" y la eliminación de la campana de notificaciones sin datos.
+- Aporte de los integrantes: La vista Contributors muestra los commits del sprint en la Web Application y en el Landing Page. La mayor parte se concentró entre el 24 y el 28 de noviembre, cuando se integraron las mejoras de todos los módulos.
+- Oportunidad de mejora: Algunos commits no siguieron del todo Conventional Commits, como los que no indican el ámbito entre paréntesis, y los commits de integración de develop sobre develop. Se recomienda revisar esos mensajes antes de subirlos.
+
+**Figura 287:** *Analíticos de colaboración del Sprint 4: vista Contributors de la Web Application*
+
+![Analíticos de colaboración del Sprint 4: vista Contributors de la Web Application](assets/Chapter-5/sprint4-insights-contributors.png)
+
+*Nota.* Captura de la pestaña Insights del repositorio de la Web Application. Elaboración propia.
+
+**Figura 288:** *Commits del grupo en el repositorio de la Web Application: vista Commits*
+
+![Commits del grupo en el repositorio de la Web Application](assets/Chapter-5/sprint4-insights-commits.png)
+
+*Nota.* Captura de la pestaña Insights del repositorio de la Web Application. Elaboración propia.
 
 ## 5.3. Validation Interviews
 
-Con el Landing Page y la Web Application ya conectadas al RESTful API, el equipo realizó dos validaciones: entrevistas de validación con personas de los dos segmentos objetivo y una evaluación según heurísticas de usabilidad. En esta sección se presentan el diseño de las entrevistas, el registro de las cinco entrevistas realizadas y la evaluación heurística.
+Con el Landing Page y la Web Application ya conectadas al RESTful API, el equipo realizó dos validaciones: entrevistas de validación con personas de los dos segmentos objetivo y una evaluación según heurísticas de usabilidad. En esta sección se presentan el diseño de las entrevistas, el registro de las cinco entrevistas realizadas y la evaluación heurística. Para el TB2 no se realizaron nuevas sesiones de validación, porque el equipo consideró que la versión validada en el Sprint 3 ya cubría casi todo el producto. En su lugar, en el Sprint 4 se atendieron los problemas encontrados, como se muestra al final de la sección 5.3.3.
 
 ### 5.3.1. Diseño de Entrevistas
 
@@ -4173,9 +4435,9 @@ Para el segmento de personal de RR. HH.:
 
 Para los dos segmentos, el flujo de entrada es el Landing Page: el entrevistado hace clic en el botón de su perfil y se verifica que lo lleve a la vista correspondiente de la Web Application.
 
-Para las tareas en la Web Application se usaron cuentas de prueba de cada rol, con la información que carga el RESTful API desplegado. El guion se organiza en bloques de introducción, integración, Landing Page, Web Application por segmento, preguntas para ambos segmentos y cierre, y se muestra en la Tabla 34. Es el mismo guion para todas las entrevistas, y cada integrante lo ajustó al rol del entrevistado y al tiempo de la sesión.
+Para las tareas en la Web Application se usaron cuentas de prueba de cada rol, con la información que carga el RESTful API desplegado. El guion se organiza en bloques de introducción, integración, Landing Page, Web Application por segmento, preguntas para ambos segmentos y cierre, y se muestra en la Tabla 40. Es el mismo guion para todas las entrevistas, y cada integrante lo ajustó al rol del entrevistado y al tiempo de la sesión.
 
-**Tabla 34:** *Guion de las entrevistas de validación*
+**Tabla 40:** *Guion de las entrevistas de validación*
 
 | Bloque | Preguntas y tareas |
 | --- | --- |
@@ -4195,6 +4457,17 @@ Para las tareas en la Web Application se usaron cuentas de prueba de cada rol, c
 Las cinco entrevistas se realizaron entre el 10 y el 11 de noviembre de 2026 y se grabaron en un solo video, que se muestra en el siguiente enlace. En cada entrevista se indica el momento del video en el que empieza.
 
 Enlace del video de las entrevistas de validación: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
+
+El video de las entrevistas de validación tiene los siguientes datos:
+
+- Archivo: upc-pre-202620-1asi0729-7729-performily-validation-sprint-3.mp4
+- Duración: 24:20 min
+
+**Figura 289:** *Cuadro representativo del video de las entrevistas de validación*
+
+![Video de las entrevistas de validación](assets/Chapter-5/app-validation-av2.png)
+
+*Nota.* Elaboración propia.
 
 **Entrevistas con el rol de Recursos Humanos**
 
@@ -4218,9 +4491,9 @@ Duración completa de la entrevista: 4 minutos 44 segundos
 
 Link de la entrevista: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
 
-**Figura 269:** *Captura de la entrevista de validación con el rol de Recursos Humanos, entrevista 1*
+**Figura 290:** *Captura de la entrevista de validación con el rol de Recursos Humanos, entrevista 1*
 
-![Entrevista](assets\Chapter-5\validation-interview-01.png)
+![Entrevista](assets/Chapter-5/validation-interview-01.png)
 
 *Nota.* Captura del video de las entrevistas de validación. Elaboración propia.
 
@@ -4252,9 +4525,9 @@ Duración completa de la entrevista: 4 minutos 56 segundos
 
 Link de la entrevista: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
 
-**Figura 270:** *Captura de la entrevista de validación con el rol de Recursos Humanos, entrevista 2*
+**Figura 291:** *Captura de la entrevista de validación con el rol de Recursos Humanos, entrevista 2*
 
-![Entrevista](assets\Chapter-5\validation-interview-02.png)
+![Entrevista](assets/Chapter-5/validation-interview-02.png)
 
 *Nota.* Captura del video de las entrevistas de validación. Elaboración propia.
 
@@ -4286,9 +4559,9 @@ Duración completa de la entrevista: 4 minutos 53 segundos
 
 Link de la entrevista: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
 
-**Figura 271:** *Captura de la entrevista de validación con el rol de Recursos Humanos, entrevista 3*
+**Figura 292:** *Captura de la entrevista de validación con el rol de Recursos Humanos, entrevista 3*
 
-![Entrevista](assets\Chapter-5\validation-interview-03.png)
+![Entrevista](assets/Chapter-5/validation-interview-03.png)
 
 *Nota.* Captura del video de las entrevistas de validación. Elaboración propia.
 
@@ -4322,9 +4595,9 @@ Duración completa de la entrevista: 4 minutos 52 segundos
 
 Link de la entrevista: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
 
-**Figura 272:** *Captura de la entrevista de validación con el rol de colaborador, entrevista 4*
+**Figura 293:** *Captura de la entrevista de validación con el rol de colaborador, entrevista 4*
 
-![Entrevista](assets\Chapter-5\validation-interview-04.png)
+![Entrevista](assets/Chapter-5/validation-interview-04.png)
 
 *Nota.* Captura del video de las entrevistas de validación. Elaboración propia.
 
@@ -4356,9 +4629,9 @@ Duración completa de la entrevista: 4 minutos 55 segundos
 
 Link de la entrevista: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
 
-**Figura 273:** *Captura de la entrevista de validación con el rol de colaborador, entrevista 5*
+**Figura 294:** *Captura de la entrevista de validación con el rol de colaborador, entrevista 5*
 
-![Entrevista](assets\Chapter-5\validation-interview-05.png)
+![Entrevista](assets/Chapter-5/validation-interview-05.png)
 
 *Nota.* Captura del video de las entrevistas de validación. Elaboración propia.
 
@@ -4372,7 +4645,7 @@ Recomendaría implementar la plataforma, porque en su trabajo ya usan otra plata
 
 **Resultados principales.** La siguiente tabla resume lo que dijeron las cinco personas sobre los temas del guion.
 
-**Tabla 35:** *Resumen de resultados de las entrevistas de validación*
+**Tabla 41:** *Resumen de resultados de las entrevistas de validación*
 
 | Tema | Resultado |
 | --- | --- |
@@ -4393,7 +4666,7 @@ Recomendaría implementar la plataforma, porque en su trabajo ya usan otra plata
 
 La evaluación heurística revisó la usabilidad de la Flowboard Web Application, la aplicación web de la plataforma de gestión de recursos humanos desarrollada con Angular y Angular Material, que atiende a dos roles: el personal de Recursos Humanos y el colaborador. El auditor aplicó heurísticas de usabilidad, de diseño inclusivo y de arquitectura de información, y puntuó cada problema con una escala de severidad de 1 a 4.
 
-**Tabla 36:** *Datos de la evaluación heurística*
+**Tabla 42:** *Datos de la evaluación heurística*
 
 | Dato | Detalle |
 | --- | --- |
@@ -4413,7 +4686,7 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Escala de severidad.** Los problemas se puntuaron con la siguiente escala.
 
-**Tabla 37:** *Escala de severidad de los problemas*
+**Tabla 43:** *Escala de severidad de los problemas*
 
 | Nivel | Descripción |
 | --- | --- |
@@ -4426,7 +4699,7 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Tabla resumen.** En total se encontraron 10 problemas: 2 de severidad 3, 7 de severidad 2 y 1 de severidad 1. Ninguno llegó a la severidad 4.
 
-**Tabla 38:** *Resumen de problemas de usabilidad encontrados*
+**Tabla 44:** *Resumen de problemas de usabilidad encontrados*
 
 | # | Problema | Severidad | Heurística o principio violado |
 | --- | --- | --- | --- |
@@ -4453,9 +4726,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** En la pantalla de inicio de sesión, el enlace "Olvidé mi contraseña" apunta a la ruta /login, que es la misma pantalla donde ya está el usuario. Al hacer clic, la página se queda igual y no pasa nada. Un colaborador que no recuerda su contraseña no tiene ninguna explicación de cómo recuperarla, así que no puede resolver el problema por sí solo.
 
-**Figura 274:** *Pantalla de inicio de sesión con el enlace "Olvidé mi contraseña"*
+**Figura 295:** *Pantalla de inicio de sesión con el enlace "Olvidé mi contraseña"*
 
-![imagen](assets\Chapter-5\heuristic-274.png)
+![imagen](assets/Chapter-5/heuristic-274.png)
 
 *Nota.* Elaboración propia.
 
@@ -4469,9 +4742,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** Cuando el usuario presiona "Ingresar" con el formulario incompleto o con un correo mal escrito, sin ninguna consulta al sistema, aparece el mensaje "El usuario o la contraseña no coinciden. Te quedan 3 intentos antes de que la cuenta se bloquee por seguridad". Es el mismo mensaje para campos vacíos, para credenciales incorrectas y también para cualquier falla del servicio distinta de una cuenta deshabilitada, por ejemplo si no hay conexión. El número 3 es un texto fijo de la traducción, porque la aplicación no calcula los intentos restantes. Esto confunde al usuario, que no entiende qué hizo mal, y le da un dato que puede no ser verdadero.
 
-**Figura 275:** *Mensaje de error del inicio de sesión con los campos vacíos*
+**Figura 296:** *Mensaje de error del inicio de sesión con los campos vacíos*
 
-![imagen](assets\Chapter-5\heuristic-275.png)
+![imagen](assets/Chapter-5/heuristic-275.png)
 
 *Nota.* Elaboración propia.
 
@@ -4485,9 +4758,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** En la pantalla de inicio de sesión, cada texto ("Correo corporativo" y "Contraseña") es una etiqueta (label) puesta antes del campo, pero sin vincularse a él. Por eso un lector de pantalla puede leer el campo sin decir cuál es, y al hacer clic en el texto el cursor no pasa al campo. Una persona con discapacidad visual no tiene la misma información que los demás usuarios.
 
-**Figura 276:** *Etiquetas y campos de la pantalla de inicio de sesión*
+**Figura 297:** *Etiquetas y campos de la pantalla de inicio de sesión*
 
-![imagen](assets\Chapter-5\heuristic-276.png)
+![imagen](assets/Chapter-5/heuristic-276.png)
 
 *Nota.* Elaboración propia.
 
@@ -4501,9 +4774,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** Los campos de texto del inicio de sesión tienen un borde gris claro (#BDC5D2) sobre fondo blanco, con un contraste de 1.74:1. Los campos de Angular Material usan el color de contorno de la aplicación (#C3C6CF), con un contraste de 1.71:1. Esos valores se calcularon con los colores del código, y las pautas WCAG 2.1 (criterio 1.4.11) piden al menos 3:1 para los bordes de los componentes. Una persona con poca visión o con la pantalla bajo la luz del sol casi no distingue dónde está el campo.
 
-**Figura 277:** *Campos de texto del inicio de sesión y de un formulario con Angular Material*
+**Figura 298:** *Campos de texto del inicio de sesión y de un formulario con Angular Material*
 
-![imagen](assets\Chapter-5\heuristic-277.png)
+![imagen](assets/Chapter-5/heuristic-277.png)
 
 *Nota.* Elaboración propia.
 
@@ -4517,9 +4790,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** La barra superior muestra el camino recorrido (por ejemplo, "Empleados / Cuentas"), pero cada parte es solo texto, no un enlace. El usuario podría pensar que puede hacer clic en "Empleados" para regresar y no pasa nada. Algunas pantallas tienen un botón "Volver" propio, pero otras dependen solo del menú lateral.
 
-**Figura 278:** *Barra superior con el camino de navegación en una pantalla de dos niveles*
+**Figura 299:** *Barra superior con el camino de navegación en una pantalla de dos niveles*
 
-![imagen](assets\Chapter-5\heuristic-278.png)
+![imagen](assets/Chapter-5/heuristic-278.png)
 
 *Nota.* Elaboración propia.
 
@@ -4533,9 +4806,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** La barra superior tiene un ícono de campana que abre un menú. Ese menú siempre muestra el mensaje "no hay notificaciones", porque no está conectado a ninguna fuente de avisos. El usuario nunca se entera de avisos como los de solicitudes, boletas y beneficios, y puede pensar que la función funciona y no tiene nada para mostrar.
 
-**Figura 279:** *Menú de la campana de notificaciones*
+**Figura 300:** *Menú de la campana de notificaciones*
 
-![imagen](assets\Chapter-5\heuristic-279.png)
+![imagen](assets/Chapter-5/heuristic-279.png)
 
 *Nota.* Elaboración propia.
 
@@ -4549,9 +4822,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** Al abrir la aplicación, el idioma se fija en inglés, y el documento HTML también tiene configurado el idioma en. La aplicación está pensada para colaboradores de organizaciones peruanas, que hablan español. Aunque el usuario cambie a español con el selector "EN / ES", al recargar o volver a entrar la aplicación vuelve a inglés, porque la elección no se guarda. Hay que cambiarlo en cada visita.
 
-**Figura 280:** *Pantalla de inicio de sesión recién abierta, en inglés*
+**Figura 301:** *Pantalla de inicio de sesión recién abierta, en inglés*
 
-![imagen](assets\Chapter-5\heuristic-280.png)
+![imagen](assets/Chapter-5/heuristic-280.png)
 
 *Nota.* Elaboración propia.
 
@@ -4565,9 +4838,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** Debajo del botón de ingreso, la web dice "Al ingresar aceptas los términos del servicio y la política de privacidad. Tus datos se tratan conforme a la Ley N.° 29733". Todo el texto es un párrafo sin enlaces, así que el usuario acepta algo que no puede leer desde ahí.
 
-**Figura 281:** *Pie de la tarjeta de inicio de sesión con los términos y la política de privacidad*
+**Figura 302:** *Pie de la tarjeta de inicio de sesión con los términos y la política de privacidad*
 
-![imagen](assets\Chapter-5\heuristic-281.png)
+![imagen](assets/Chapter-5/heuristic-281.png)
 
 *Nota.* Elaboración propia.
 
@@ -4581,9 +4854,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** En el menú lateral del personal de Recursos Humanos, "Asistencia" y "Mi asistencia" usan el mismo ícono de reloj, y "Boletas" y "Mis boletas" usan el mismo ícono de recibo. Con 13 opciones en una sola lista, los íconos repetidos hacen más lento distinguir una de otra y quedan solo los textos para diferenciarlas. Es un problema menor porque cada opción tiene su texto.
 
-**Figura 282:** *Menú lateral con el rol de Recursos Humanos*
+**Figura 303:** *Menú lateral con el rol de Recursos Humanos*
 
-![imagen](assets\Chapter-5\heuristic-282.png)
+![imagen](assets/Chapter-5/heuristic-282.png)
 
 *Nota.* Elaboración propia.
 
@@ -4597,9 +4870,9 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 **Problema:** En la tabla de "Mi asistencia", el estado de cada día (a tiempo, tarde, ausente, justificado, incompleto) es un botón con cursor de mano. Para los estados "A tiempo" y "Tarde" no pasa nada al hacer clic, y para los otros se abre la justificación. El usuario no tiene forma de saber cuáles se pueden presionar sin probarlos uno por uno. En la tabla de registros de asistencia de Recursos Humanos, ese mismo estado es solo una etiqueta.
 
-**Figura 283:** *Tabla de "Mi asistencia" con varios estados*
+**Figura 304:** *Tabla de "Mi asistencia" con varios estados*
 
-![imagen](assets\Chapter-5\heuristic-283.png)
+![imagen](assets/Chapter-5/heuristic-283.png)
 
 *Nota.* Elaboración propia.
 
@@ -4607,13 +4880,43 @@ La evaluación heurística revisó la usabilidad de la Flowboard Web Application
 
 *Nota de la evaluación.* Los hallazgos se basan en la revisión de la aplicación y de su código fuente, en la versión local del repositorio flowboard-web-application. Los valores de contraste se calcularon con la fórmula de WCAG usando los colores definidos en el código.
 
+**Seguimiento de los problemas en el Sprint 4.** En el Sprint 4 el equipo atendió parte de los problemas encontrados en esta evaluación. La siguiente tabla resume en qué quedó cada uno al cerrar el proyecto.
+
+**Tabla 45:** *Seguimiento de los problemas de usabilidad en el Sprint 4*
+
+| Problema | Severidad | Estado al cierre | Acción realizada |
+| --- | --- | --- | --- |
+| #1 El enlace "Olvidé mi contraseña" lleva a la misma pantalla | 3 | Corregido | Se creó la vista "Olvidé mi contraseña", que explica cómo pedir una contraseña temporal a Recursos Humanos (tarea T195). |
+| #5 El camino de navegación no se puede usar para regresar | 2 | Mejorado parcialmente | Se rediseñó la barra superior y se alineó el camino de navegación con el menú lateral (tarea T209), pero sus partes todavía no son enlaces. |
+| #6 La campana de notificaciones siempre está vacía | 2 | Corregido | Se quitó la campana de la barra superior hasta que exista una fuente de avisos (tarea T209). |
+| #2, #3, #4, #7, #8, #9 y #10 | 1 a 3 | Pendiente | Se incluyen en las recomendaciones del roadmap de la sección de Conclusiones. |
+
+*Nota.* Elaboración propia.
+
+## 5.4. Video About-the-Product
+
+El Video About-the-Product está dirigido a los visitantes del Landing Page que quieren conocer el modelo de negocio y las características principales de Flowboard, y a los usuarios de las aplicaciones que quieren saber qué tareas pueden resolver con ellas. Presenta el problema de la gestión de recursos humanos en organizaciones en crecimiento, la propuesta de valor para el personal de Recursos Humanos y para los colaboradores, un recorrido por las funcionalidades principales de la aplicación y testimonios de los usuarios que participaron en las entrevistas de validación. El video se elaboró en el Sprint 3 y es la versión final que se presenta en el TB2. También se encuentra incrustado en la sección del producto del Landing Page.
+
+**Figura 305:** *Cuadro representativo del Video About-the-Product*
+
+![Video About-the-Product](assets/Chapter-5/about-the-product-av2.png)
+
+*Nota.* Elaboración propia.
+
+- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-product-sprint-3.mp4
+- URL de Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412663_upc_edu_pe/IQAjVivu2nF1QJUwXPLzgKkEAXN3sLuGcEHjOX9zT_CYbE4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=b963UB
+- URL de YouTube: https://youtu.be/BH6Tr37Q1ZU
+- Duración: 02:19 min
+
 ---
 
 <div style="page-break-after: always;"></div>
 
 # Conclusiones
 
-Este avance corresponde al AV2 y cubre el capítulo V del informe, con el Sprint 1 ejecutado y el Landing Page desplegado, el Sprint 2 en el que se desarrolló el Frontend Web Application de Flowboard y el Sprint 3 en el que se desarrolló el RESTful API, se desplegó en Render y Aiven y se integró con la Web Application. A continuación se presentan las conclusiones del equipo.
+## Conclusiones y recomendaciones
+
+Esta versión corresponde al TB2 y cierra el ciclo de vida del proyecto. Cubre el Sprint 1, en el que se desplegó el Landing Page; el Sprint 2, en el que se desarrolló el Frontend Web Application; el Sprint 3, en el que se desarrolló el RESTful API, se desplegó en Render y Aiven y se integró con la Web Application, y el Sprint 4, en el que se completó la Web Application y el Landing Page para la versión final. A continuación se presentan las conclusiones del equipo y las recomendaciones.
 
 Sobre el problema y el alcance. El levantamiento con seis entrevistados de los dos segmentos confirmó la hipótesis de partida: el dolor del personal de Recursos Humanos no está en el cálculo de la remuneración, sino en la dispersión de la información y en la carga de consultas repetitivas. Esa confirmación permitió delimitar el alcance con tres decisiones explícitas que rigen todo el informe: el módulo de Pagos es de consulta y no de cálculo, la Asistencia es solo registro y no deriva descuentos automáticos, y no se implementa migración ni importación masiva de datos históricos. Sostener esas tres decisiones en los cinco capítulos fue lo que evitó prometer capacidades que el proyecto no construye.
 
@@ -4625,61 +4928,46 @@ Sobre la implementación. El Sprint 1 confirmó que una arquitectura de frontend
 
 Sobre la arquitectura del frontend. La Web Application se organizó por bounded context, y cada uno tiene sus capas de dominio, aplicación, infraestructura y presentación, además de un módulo shared con los componentes comunes. Esta estructura permitió que cada integrante avanzara en su contexto sin pisar el trabajo de los demás. Sin embargo, algunos flujos cruzan contextos, como la validación del saldo de vacaciones al solicitar vacaciones y el ruteo de la solicitud al jefe directo. Para esos casos se usaron capas anticorrupción (ACL) hacia Benefits y hacia Workspace, de manera que el contexto de solicitudes no depende de los modelos internos de los otros.
 
-Sobre el RESTful API. En el Sprint 3 se desarrolló el RESTful API con Spring Boot, organizado en los mismos siete bounded contexts del modelo de dominio y con capas de dominio, aplicación, infraestructura e interfaces. Expone 115 endpoints documentados con OpenAPI y Swagger UI, y se protege con JWT, con el rol de Recursos Humanos y la revocación del token al cerrar sesión. Las tres decisiones de alcance se mantuvieron: el módulo de Pagos sigue siendo de consulta, la Asistencia solo registra y no deriva descuentos, y no se implementó migración masiva de datos. Los flujos que cruzan contextos, como la consulta de Request a Workspace y a Benefits, se resolvieron con capas anticorrupción y fachadas, igual que en el frontend, de modo que ningún contexto depende de los modelos internos de otro.
+En el Sprint 3 se desarrolló el RESTful API con Spring Boot, organizado en los mismos siete bounded contexts del modelo de dominio y con capas de dominio, aplicación, infraestructura e interfaces. Expone 115 endpoints documentados con OpenAPI y Swagger UI, y se protege con JWT, con el rol de Recursos Humanos y la revocación del token al cerrar sesión. Las tres decisiones de alcance se mantuvieron: el módulo de Pagos sigue siendo de consulta, la Asistencia solo registra y no deriva descuentos, y no se implementó migración masiva de datos. Los flujos que cruzan contextos, como la consulta de Request a Workspace y a Benefits, se resolvieron con capas anticorrupción y fachadas, igual que en el frontend, de modo que ningún contexto depende de los modelos internos de otro.
 
 Sobre el despliegue y la integración. El web service se desplegó en Render con Docker y la base de datos MySQL en Aiven, y se configuró mediante variables de entorno, entre ellas la clave de firma del token y los orígenes permitidos por CORS. La Web Application publicada en Vercel pasó a consumir este API y dejó de usar la API simulada con JSON Server, con lo que se cumplió el objetivo del sprint de que la información provenga de la base de datos. El plan gratuito de Render suspende el servicio por inactividad, por lo que la primera solicitud puede demorar más de 50 segundos. El equipo lo tomó en cuenta al preparar la evidencia de ejecución.
 
 Sobre la validación. Las cinco entrevistas de validación, tres con el rol de Recursos Humanos y dos con el rol de colaborador, mostraron que el Landing Page y la Web Application se pueden usar sin manual: las personas identificaron las solicitudes pendientes, registraron un colaborador, revisaron la asistencia, crearon una solicitud de vacaciones y consultaron su saldo. Las dos personas a las que se les preguntó respondieron que sí implementarían la plataforma en su trabajo. También señalaron mejoras, como reducir el texto del Landing Page y ubicar mejor el botón de nuevo colaborador. La evaluación según heurísticas encontró 10 problemas de usabilidad, 2 de severidad 3, 7 de severidad 2 y 1 de severidad 1, entre ellos el enlace "Olvidé mi contraseña", que no lleva a ninguna pantalla nueva, y el mensaje de error del inicio de sesión, que es siempre el mismo. Cada problema quedó registrado con su severidad y su recomendación en la sección 5.3.3.
 
-Sobre lo que queda pendiente. Para la siguiente entrega queda la optimización del backend.
+Sobre el Sprint 4 y la versión final. El Sprint 4 no agregó funcionalidades nuevas, sino que completó las que ya existían: el dashboard de Recursos Humanos, la organización de los menús, el detalle de las solicitudes en la bandeja y en el historial, la paginación de los listados y las secciones del Landing Page. Varias de esas tareas salieron de la evaluación heurística y de la retroalimentación del AV2, lo que confirmó que validar antes de cerrar el producto sirve para decidir en qué invertir el último sprint.
 
-<div style="page-break-after: always;"></div>
+Sobre el Problem Statement y los assumptions. El Problem Statement planteó que los productos existentes no generan una fuente única de información laboral accesible para el área y para el colaborador. Las entrevistas de validación respaldan esa idea: las personas del rol de Recursos Humanos valoraron tener en un solo lugar las solicitudes, la asistencia y el registro de colaboradores, y las personas del rol de colaborador pudieron consultar su saldo de vacaciones y el estado de sus solicitudes sin ayuda. Los User Assumptions también se confirmaron, porque los entrevistados usan plataformas web en su trabajo diario y entendieron la aplicación sin manual. Sin embargo, los Business Assumptions y los Business Outcome Assumptions, como la disposición a pagar o la reducción de costos para la empresa, no se pueden comprobar con una validación de cinco personas y quedan pendientes para un piloto con una organización real.
 
-# Video About-the-Product
+Sobre los Hypothesis Statements y los criterios de éxito. Las hipótesis se plantearon con métricas, como que el 70% de las consultas se resuelvan en autoservicio al tercer mes o que las solicitudes se aprueben en menos de 24 horas. La validación confirmó la parte de cada hipótesis que depende del producto: las funcionalidades existen, funcionan con datos reales del API y los usuarios las pueden usar. Lo que no se pudo medir es el resultado de negocio, porque para eso se necesita que una organización use la plataforma durante varios meses. Por eso el equipo considera que las hipótesis quedan validadas a nivel de uso y pendientes de validar a nivel de resultados.
 
-El Video About-the-Product está dirigido a los visitantes del Landing Page que quieren conocer el modelo de negocio y las características principales de Flowboard, y a los usuarios de las aplicaciones que quieren saber qué tareas pueden resolver con ellas. Presenta el problema de la gestión de recursos humanos en organizaciones en crecimiento, la propuesta de valor para el personal de Recursos Humanos y para los colaboradores, y un recorrido por las funcionalidades principales de la aplicación.
+Como recomendaciones para el roadmap del producto, el equipo plantea lo siguiente. El primer paso es corregir los problemas de la evaluación heurística que quedaron pendientes, en especial el mensaje de error del inicio de sesión, la asociación de las etiquetas con sus campos, el contraste de los bordes y que la aplicación recuerde el idioma elegido. Luego, el segundo paso es implementar las notificaciones de cambio de estado de las solicitudes con una fuente real de avisos, para recuperar la campana que se quitó en el Sprint 4. El tercer paso es agregar pruebas unitarias y de integración al RESTful API, para que los cambios futuros no rompan lo que ya funciona. El cuarto paso es incorporar las sugerencias de las entrevistas, como el visto bueno de quien verifica los descansos médicos antes de que Recursos Humanos resuelva la solicitud. Finalmente, el quinto paso es la migración asistida de datos desde Excel, que se dejó fuera del alcance de este ciclo, y un piloto con una organización real para medir los criterios de éxito del Lean UX Process.
 
-**Figura 178:** *Cuadro representativo del Video About-the-Product*
+## Video About-the-Team
 
-![Video About-the-Product](assets/Chapter-5/about-the-product-av2.png)
+El Video About-the-Team resume el proceso de trabajo del equipo Performily durante el proyecto. Muestra sesiones de trabajo reales del equipo, con narración del proceso, y el testimonio ante cámara de cada integrante sobre las actividades que realizó, los outcomes que alcanzó y las competencias que desarrolló. Es la versión final que se presenta en el TB2 y se encuentra incrustado en la sección del equipo del Landing Page. A continuación se presenta la pauta de secuencias del video.
 
-*Nota.* Elaboración propia.
+**Tabla 46:** *Pauta de secuencias del Video About-the-Team*
 
-- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-product-av2.mp4
-- URL de OneDrive: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412663_upc_edu_pe/IQAjVivu2nF1QJUwXPLzgKkEAXN3sLuGcEHjOX9zT_CYbE4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=b963UB
-- URL de YouTube: https://youtu.be/BH6Tr37Q1ZU
-- Duración: 02:19 min
-
-
-# Video App Validation
-
-El Video App Validation documenta las sesiones de prueba de las aplicaciones con usuarios de los dos segmentos objetivo, personal de Recursos Humanos y colaboradores. En cada sesión el usuario realiza las tareas definidas en la sección 4.3.1 sobre la versión del Sprint 2 y comenta su experiencia; los hallazgos se evalúan con el formato de evaluación según heurísticas de la sección 4.3.3.
-
-**Figura 179:** *Cuadro representativo del Video App Validation*
-
-![Video App Validation](assets/Chapter-5/app-validation-av2.png)
+| Inicio (hh:mm:ss) | Sección |
+| --- | --- |
+| 00:00:00 | Presentación del equipo Performily y del proyecto Flowboard |
+| (completar) | Sesiones de trabajo del equipo con narración del proceso |
+| (completar) | Retrospectiva del equipo |
+| (completar) | Testimonio de Ávila De La Cruz, Darío Fabián |
+| (completar) | Testimonio de Diaz Villalba, Diego Alonso |
+| (completar) | Testimonio de Galvez Meza, Salym Pool |
+| (completar) | Testimonio de Li Gayoso, Diana Carolina |
+| (completar) | Testimonio de Vasquez Llave, Oscar Lizandro |
 
 *Nota.* Elaboración propia.
 
-- Archivo: upc-pre-202620-1asi0729-7729-performily-validation-av2.mp4
-- URL de OneDrive: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V
-- Duración: 24:20 min
-
-<div style="page-break-after: always;"></div>
-
-# Video About-the-Team
-
-El Video About-the-Team resume el proceso de trabajo del equipo Performily durante el proyecto. Muestra sesiones de trabajo reales del equipo, con narración del proceso, y el testimonio ante cámara de cada integrante sobre las actividades que realizó, los outcomes que alcanzó y las competencias que desarrolló.
-
-
-
-**Figura 180:** *Cuadro representativo del Video About-the-Team*
+**Figura 306:** *Cuadro representativo del Video About-the-Team*
 
 ![Video About-the-Team](assets/Chapter-5/about-the-team-av2.png)
 
 *Nota.* Elaboración propia.
 
-- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-team-av2.mp4
+- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-team-sprint-3.mp4
 - URL de Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQAyOP3ftvWpSIoZmAez2fhtAcz32ieBJfEQLxv3piNXrrU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Jwoghb
 - URL de YouTube: https://youtu.be/EL69gyn4-Pw
 - Duración: 04:54 min
@@ -4726,7 +5014,7 @@ World Wide Web Consortium. (2018). *Web Content Accessibility Guidelines (WCAG) 
 
 ## Anexo A. Enlace de los servicios desplegados
 
-**Tabla 24:** *Enlace de los servicios desplegados*
+**Tabla 47:** *Enlace de los servicios desplegados*
 
 | Entrega | Enlace |
 | ----- | ----- |
@@ -4736,7 +5024,7 @@ World Wide Web Consortium. (2018). *Web Content Accessibility Guidelines (WCAG) 
 | Flowboard Web Application | https://flowboard-web-application.vercel.app/login?returnUrl=%2Fhome| 
 
 
-**Nota:** Para iniciar sesion utilice las siguientes credenciales para acceder a la aplicacion: 
+**Nota:** Para iniciar sesión, utilice las siguientes credenciales de prueba de la aplicación:
 ```
 Para rrhh:
     user: lucia.mendoza@flowboard.pe
@@ -4755,7 +5043,7 @@ Para collaborator:
 
 ## Anexo B. Enlaces a los artefactos del proyecto
 
-**Tabla 25:** *Artefactos del proyecto y herramientas utilizadas*
+**Tabla 48:** *Artefactos del proyecto y herramientas utilizadas*
 
 | Artefacto | Herramienta | Enlace |
 | ----- | ----- | ----- |
@@ -4774,7 +5062,7 @@ Para collaborator:
 
 ## Anexo C. Videos de Exposiciones
 
-**Tabla 24:** *Videos de exposición por entrega*
+**Tabla 49:** *Videos de exposición por entrega*
 
 | Entrega | Enlace al video en Microsoft Stream |
 | ----- | ----- |
@@ -4782,6 +5070,7 @@ Para collaborator:
 |TB1, exposición del avance|https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDwmi0IDp6DS6q9VdS4WxZGARjpNre_MsetT69zZCo7S_o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=VreceE|
 | AV2, entrevistas de validación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V |
 | AV2, exposición del avance | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQCuLFzwEBGeQpROCiz6_cFqAYg-XxmPu3BV11dqS3cWWOE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GYQJxh |
+| TB2, exposición final | (agregar el enlace del video de exposición del TB2) |
 
 *Nota.* Elaboración propia.
 
