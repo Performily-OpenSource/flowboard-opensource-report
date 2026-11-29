@@ -4899,14 +4899,14 @@ El Video About-the-Product está dirigido a los visitantes del Landing Page que 
 
 **Figura 305:** *Cuadro representativo del Video About-the-Product*
 
-![Video About-the-Product](assets/Chapter-5/about-the-product-av2.png)
+![Video About-the-Product](assets/Chapter-5/about-the-product-sprint-4.png)
 
 *Nota.* Elaboración propia.
 
-- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-product-sprint-3.mp4
-- URL de Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412663_upc_edu_pe/IQAjVivu2nF1QJUwXPLzgKkEAXN3sLuGcEHjOX9zT_CYbE4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=b963UB
-- URL de YouTube: https://youtu.be/BH6Tr37Q1ZU
-- Duración: 02:19 min
+- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-product-sprint-4.mp4
+- URL de Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410478_upc_edu_pe/IQDra3OnLHBHQa4yEbNs9JtcAZONWGyN-DGrruKBtpcgCzE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YbKf8W 
+- URL de YouTube: https://youtu.be/v_2_HUdh5fg
+- Duración: 01:57 min
 
 ---
 
