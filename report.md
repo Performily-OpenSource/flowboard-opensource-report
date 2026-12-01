@@ -66,7 +66,7 @@
 
 <p align="center">
   Período 202620<br>
-  Noviembre 2026
+  Diciembre 2026
 </p>
 
 <div style="page-break-after: always;"></div>
@@ -4983,10 +4983,10 @@ El Video About-the-Team resume el proceso de trabajo del equipo Performily duran
 
 *Nota.* Elaboración propia.
 
-- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-team-sprint-3.mp4
-- URL de Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQAyOP3ftvWpSIoZmAez2fhtAcz32ieBJfEQLxv3piNXrrU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Jwoghb
-- URL de YouTube: https://youtu.be/EL69gyn4-Pw
-- Duración: 04:54 min
+- Archivo: upc-pre-202620-1asi0729-7729-performily-about-the-team-sprint-4.mp4
+- URL de Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQCUHtFMTZ3BQ4kHYvw5faLTASSpIw5W-3Xx5pHJL6SEbM0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=meThwU
+- URL de YouTube: https://youtu.be/k3jappfsa6w
+- Duración: 04:48 min
 
 <div style="page-break-after: always;"></div>
 
@@ -5086,7 +5086,7 @@ Para collaborator:
 |TB1, exposición del avance|https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDwmi0IDp6DS6q9VdS4WxZGARjpNre_MsetT69zZCo7S_o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=VreceE|
 | AV2, entrevistas de validación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPLjNkQUFHQYdfcoiy9S4YAZ-tw_hA2kv5kgW4ZonpizE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nFLu9V |
 | AV2, exposición del avance | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQCuLFzwEBGeQpROCiz6_cFqAYg-XxmPu3BV11dqS3cWWOE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GYQJxh |
-| TB2, exposición final | (agregar el enlace del video de exposición del TB2) |
+| TB2, exposición final | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQBomQaImW-kT4k5typE_getAQXUQfbUcRRav-7VzmNxtVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ibghdT |
 
 *Nota.* Elaboración propia.
 
